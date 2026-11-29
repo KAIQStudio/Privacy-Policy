@@ -5,11 +5,11 @@ Privacy-Policy
 
 # Car Passport Privacy Policy
 
-**Last Updated: November 24, 2026**
+**Last Updated: November 29, 2026**
 
 ## 1. Introduction
 
-1.1 "Car Passport" (hereinafter referred to as "this App") is an application provided by KAI_Q Studio ("we," "us," or "our") for personal vehicle history and document management. Its features include vehicle profiles, mileage records, maintenance and repair records, service provider information, vehicle documents, ticket records, recorded expenses, on-device text recognition, search, and date reminder records.
+1.1 "Car Passport" (hereinafter referred to as "this App") is an application provided by KAI_Q Studio ("we," "us," or "our") for personal vehicle history and document management. Its features include vehicle profiles, mileage records, maintenance and repair records, service provider information, vehicle documents, ticket records, recorded expenses, search, and date reminder records.
 
 1.2 This Privacy Policy explains how Car Passport accesses, processes, stores, protects, and, where applicable, transmits information when you use the App.
 
@@ -25,27 +25,27 @@ Privacy-Policy
 
 ## 2. Information and Data We Process
 
-2.1 Car Passport follows a local-first approach. Vehicle records, original files, recognized text, recorded expenses, and preferences are stored and processed on your device. Information can leave the App when you select an external file provider, open an original in another application, visit an external service, or send us information. Platform and third-party services may also process information under their own applicable practices.
+2.1 Car Passport follows a local-first approach. Vehicle records, original files, legacy recognition text, recorded expenses, and preferences are stored and processed on your device. Information can leave the App when you select an external file provider, open an original in another application, visit an external service, or send us information. Platform and third-party services may also process information under their own applicable practices.
 
 ### Vehicle Profiles and Service History
 
-Car Passport processes vehicle details that you choose to enter, such as a vehicle name, type, brand, model, year, license plate, vehicle identification number (VIN), mileage, and recorded dates. Optional fields may be left blank.
+Car Passport processes vehicle details that you choose to enter, such as a vehicle name, type, brand, model, year, license plate, vehicle identification number (VIN), mileage, and recorded dates. If you choose a vehicle photo, Car Passport stores a resized copy in its private database. The copy is included in a full backup you create. Optional fields may be left blank. When you open a vehicle form with a validated internet connection, Car Passport checks whether a local catalogue refresh is due. It downloads a public list from the US National Highway Traffic Safety Administration (NHTSA) vPIC service. The request uses a fixed list URL and sends no vehicle selections, manually entered model names, plates, VINs, photos or records. The service can receive ordinary connection metadata such as an IP address and request headers. Built-in vehicle names and saved entries remain available offline.
 
 The App also stores maintenance and repair events, work items, parts, notes, service provider details, recorded payments, and relationships between these records. These support your history, search, and expense summaries.
 
-### Original Documents and On-Device Text Recognition
+### Original Documents and Manual Fields
 
 You may import photographs, receipts, insurance documents, registration records, inspection documents, purchase or warranty documents, ticket documents, and other files. Car Passport retains a copy in its private storage, together with information such as the file name, type, size, and an integrity hash.
 
 Original files may contain names, addresses, telephone numbers, signatures, payment details, policy numbers, VINs, license plates, or image metadata such as location information. Car Passport does not automatically redact this information or remove metadata from retained originals.
 
-Optional optical character recognition (OCR) uses an on-device engine and a bundled English recognition model. Car Passport does not send originals or recognized text to a cloud OCR or generative AI service for recognition. Recognized text and its history are stored separately from fields you confirm. Interface language availability does not mean that OCR supports the same languages or every document format.
+Each document category can store the field names and layouts you customize. Saved documents retain the values you entered. Older records and imported backups may contain recognition text from previous builds.
 
 ### Tickets, Recorded Expenses, and Date Reminders
 
 Car Passport processes ticket details, amounts due, payment entries, dates, status choices, and related documents that you enter. Expense totals use recorded payments and keep different currencies separate. The App does not pay tickets, process your vehicle-related bills, or verify payment with a bank, insurer, repair shop, or public authority.
 
-You may save date reminder records and advance-notice preferences. System notification delivery is not enabled in the current version described here; saving a reminder record does not mean that a notification has been scheduled or will be delivered.
+You may save date reminder records and advance-notice preferences. Notifications are off until you explicitly enable a saved reminder and grant any required Android permission. The default is 09:00 in the device's local time zone and can be changed. Notifications are inexact and may be delayed or suppressed by Android. Past notifications are not replayed. Archiving a vehicle removes its notification consent. Enabling again after archive or a successful data restore requires a new choice.
 
 2.2 The types of information or data that may be processed when you use Car Passport include:
 
@@ -57,21 +57,21 @@ You may save date reminder records and advance-notice preferences. System notifi
 
 (iv) **Documents and Original File Information:** Imported file contents, file names, types, sizes, integrity hashes, document categories, identifiers, expiry dates, notes, and links to other records. Original files may contain sensitive information and embedded metadata.
 
-(v) **Recognized Text and Review Choices:** Saved OCR output, recognition status, recognition history, and information you select or correct during review. OCR output may reproduce personal information present in the original.
+(v) **Document Fields and Legacy Text:** Manually entered fields, category-specific preferences, and any recognition text kept from earlier builds or older backups.
 
 (vi) **Tickets, Payments, and Reminder Records:** Violation details, dates, locations you enter, issuing authorities, ticket numbers, amounts due, due dates, status choices, actual payment entries, currencies, and user-entered reminder dates and advance-notice settings.
 
 (vii) **App Preferences and Local Technical Information:** Language, distance units, currency preferences, appearance, saved interface state, local search data, file recovery information, and limited local operational information needed for storage, integrity checks, and failure recovery.
 
-(viii) **Backup and Restore Data:** Manual backup, restoration, and CSV export are not implemented in the current version described here. This Policy does not represent that an encrypted backup, cloud copy, or restore capability is currently available.
+(viii) **Backup and Restore Data:** You can export an unencrypted full backup containing vehicle records, retained originals, OCR history and supported preferences to a location you choose. Import fully replaces the working data rather than merging it. The App first retains a private recoverable snapshot and validates the selected archive; a failed import preserves the old working data unless recovery requires attention. Purchase entitlement and device notification consent are not granted by a backup. Reading CSV exports are separate, omit originals and complete OCR text, and include private fields only when you select them.
 
 (ix) **File Access and Recovery Information:** Selected file references, temporary import or camera files, integrity information, import status, and local recovery records used to retain originals and recover interrupted operations. Recovery information may remain until the relevant operation is resolved or App storage is removed.
 
-(x) **Customer Service and Feedback Information:** Messages, contact details, and attachments you intentionally send to the support email or through a support form if one is made available. A Car Log-specific Formspree form is not currently configured. Providers may process connection and anti-abuse information when you use their services.
+(x) **Customer Service and Feedback Information:** The message and optional email address you intentionally submit through the in-App support form are sent to Formspree for KAI_Q Studio support. Records, originals, OCR text, attachments, and diagnostics are not automatically included. If you send information by email, the relevant email services also process it. Formspree and other providers may process connection and anti-abuse information.
 
 (xi) **Purchase Information:** In-app purchasing and purchase restoration are not enabled in the current version described here. If Google Play purchasing is enabled in a later version, relevant product identifiers, purchase tokens, transaction and acknowledgment status, and entitlement information may be processed for that function. We do not ask you to send payment card numbers or your Google account password to us.
 
-(xii) **Update Check Information:** No update-service endpoint is configured in the current version described here. When an update service becomes available, its request data and relevant hosting practices will be disclosed. Visiting an external website or store page can independently disclose ordinary connection information to that service.
+(xii) **Update Check Information:** A production update endpoint is configured, but update requests and prompts are currently disabled while its version value is being tested. The App does not contact that update endpoint while disabled. When enabled, the endpoint and its host may receive ordinary connection metadata, such as an IP address and request headers; update requests do not include vehicle records, originals, or OCR text.
 
 2.3 Car Passport may use certain device capabilities when necessary to provide its features:
 
@@ -79,15 +79,15 @@ You may save date reminder records and advance-notice preferences. System notifi
 
 (ii) **Camera Capture:** When you request a photograph, Car Passport can invoke a compatible camera application through Android and receive the resulting file. The camera application and Android manage their own permissions and may apply their own storage or synchronization settings.
 
-(iii) **Notifications:** System notification delivery is not currently enabled. If introduced, the App will explain the feature and request notification permission where required before using it. Existing reminder records do not themselves grant that permission or enable delivery.
+(iii) **Notifications:** The App requests notification permission only when you explicitly enable a saved reminder. Permission alone does not enable all reminders. It stores the reminder reference, selected local time and opaque scheduling/delivery identifiers privately for synchronization and duplicate prevention. System notifications use general text without your vehicle name, plate, VIN, document text or private notes. You can disable reminders or block notifications in Android settings; the underlying records remain available.
 
 (iv) **Opening Original Files:** When you choose to open an original, Car Passport makes that selected file readable to the receiving application through Android's supported sharing of file access. The receiving application may read, retain, upload, or otherwise handle the file under its own practices.
 
-(v) **Local Storage and Text Recognition:** The App uses its private database and file storage for your records, originals, OCR text, preferences, and recovery information. Recognition runs locally and does not require a cloud recognition account.
+(v) **Local Storage:** The App stores your records, originals, field preferences, and recovery information in its private database and file storage.
 
-(vi) **Internet and External Applications:** The App includes internet capability and external-link functions. Browsers, websites, Google components, stores, selected file providers, and support services may make their own connections. Purchase and update-service operations remain disabled while their required configuration is absent.
+(vi) **Internet and External Applications:** The App uses internet access to refresh the public catalogue and to submit a support message when you select the submission action. Browsers, websites, Google components, stores, and selected file providers may make their own connections. Purchasing and App version checks remain disabled in the current version.
 
-2.4 You may cancel file selection or camera capture and use manual entry instead. You may choose not to run OCR or open a file externally. Manage any permissions granted to the App, camera applications, file providers, and receiving applications through Android settings.
+2.4 You may cancel file selection or camera capture and use manual entry instead. You choose when to open a file externally. Manage any permissions granted to the App, camera applications, file providers, and receiving applications through Android settings.
 
 2.5 Car Passport's core features do not require your contacts, microphone, installed application catalog, Usage Access, or device location permissions. Addresses, locations, and other sensitive details may nevertheless be present in information you enter or files you import; the absence of location permission does not remove that content.
 
@@ -107,15 +107,15 @@ You may save date reminder records and advance-notice preferences. System notifi
 
 (v) Retaining original files and checking file integrity during storage, recovery, and opening;
 
-(vi) Recognizing supported text on your device and presenting suggestions for your review;
+(vi) Saving and displaying fields you enter for your documents;
 
-(vii) Keeping original OCR output separate from information you confirm or correct;
+(vii) Keeping legacy recognition text separate from manually entered document fields;
 
 (viii) Recording tickets, amounts due, actual payments, currencies, and status choices;
 
 (ix) Searching and filtering saved records and OCR text, and summarizing recorded payments by currency;
 
-(x) Maintaining date reminder records and your language, unit, and appearance preferences;
+(x) Maintaining date reminder records, explicit notification choices, local schedules and duplicate-prevention information, together with your language, unit and appearance preferences;
 
 (xi) Receiving and responding to support information you intentionally submit;
 
@@ -127,7 +127,7 @@ You may save date reminder records and advance-notice preferences. System notifi
 
 3.3 We do not use your local vehicle records or document contents for behavioral advertising or third-party marketing. The App does not use your documents to train a remote AI model operated by us.
 
-3.4 OCR suggestions, search results, recorded payment summaries, and reminder records depend on the information available to the App. You decide whether to accept a suggestion or change a record. An OCR result does not establish that an amount was paid or that a document is accurate or legally valid.
+3.4 Search results, recorded payment summaries, and reminder records depend on the information available to the App. You decide what to record, including actual payments.
 
 3.5 Support information is used to respond to your request and address related issues. Where applicable law requires a legal basis for processing, the relevant basis depends on the activity, such as your consent, providing a service you request, maintaining service security, or complying with a legal obligation.
 
@@ -137,25 +137,25 @@ You may save date reminder records and advance-notice preferences. System notifi
 
 4.2 Car Passport does not operate a remote account service for automatically storing, recovering, or synchronizing your vehicle database or original documents.
 
-4.3 Saved records, originals, and OCR history are retained for your ongoing record keeping. They are not automatically removed merely because a vehicle is archived or a document expires. Recovery files may also remain while a failed or interrupted operation needs attention.
+4.3 Saved records, originals and OCR history are retained for your record keeping until an applicable deletion action or App storage removal. Archiving a vehicle or a document expiring does not remove them. Private recovery snapshots and interrupted-operation information may also remain for recovery. A snapshot may contain earlier records after you delete them from the working data.
 
 4.4 Archiving a vehicle preserves its records and originals. It does not delete them, redact their contents, or remove files that have already been copied to another application or storage provider.
 
-4.5 The current version supports removal of individual reminder records, but does not provide a general permanent-deletion workflow for all vehicles, documents, originals, and related records. You can remove local App storage through Android settings or uninstall the App, subject to Android's behavior. Consider the loss of records and originals before doing so.
+4.5 You can choose to permanently delete individual records or delete an archived vehicle and its history. Deleting a service event or ticket removes its own payment entries, keeps related documents and originals, and leaves affected reminders as separate records. Removing a provider unlinks it while preserving history and payments. When deleting a document, any requested cleanup removes the original and its associated legacy recognition text only after the last reference is gone. Deleting an archived vehicle preserves other vehicles and originals they still reference. Cleanup can remain pending for retry after interruption.
 
-4.6 Manual backup, restoration, and CSV export are not currently available. Do not rely on this Policy, archiving, or local recovery records as evidence that a separate recoverable backup exists. The contents and protection of any future backup or export feature will be described when it is provided.
+4.6 Full backups are unencrypted and can contain sensitive originals, image metadata and complete OCR history. Choose a private destination and protect exported files yourself. Import replaces current working data and removes the old working originals after a successful validated replacement; a pre-restore snapshot is retained privately for recovery. CSV files are for reading, not full restoration. External backup or CSV copies are not removed when you delete a working record.
 
 4.7 Private App storage and operating-system isolation do not mean that Car Passport has separately password-encrypted every database or original file. Protect access to your device and review the sensitivity of information contained in your documents.
 
-4.8 If you import a file from a cloud drive, or open an original in another application, the selected provider or receiving application may process or synchronize that file under its own settings. Car Log does not control independently retained copies.
+4.8 If you import a file from a cloud drive, or open an original in another application, the selected provider or receiving application may process or synchronize that file under its own settings. Car Passport does not control independently retained copies.
 
 4.9 Uninstalling Car Passport or clearing its storage through Android may remove local records, originals, OCR history, preferences, and recovery information. Source files outside the App, externally copied files, support correspondence, and store transaction records are managed separately and may remain.
 
 4.10 Car Passport configures Android backup and data-extraction rules to exclude its App data from automatic cloud backup and device transfer. Operating-system, manufacturer, and device-transfer behavior can vary. We do not maintain a remotely recoverable copy of your local records and cannot guarantee recovery after device loss, storage removal, or uninstalling the App.
 
-4.11 Store purchase handling is separate from your vehicle records. The current version does not enable purchasing or provide an active Pro entitlement cache. Local transaction-processing safeguards prepared for store integration do not make a vehicle data file proof of purchase.
+4.11 Store purchase handling is separate from vehicle records. The Android client includes signature checks, transaction processing and a Keystore integrity-protected local cache for trusted lifetime entitlements when purchasing is configured. Purchasing remains disabled pending the actual store configuration. Backups exclude purchase credentials, processing state and entitlement cache; a vehicle data file is not proof of purchase.
 
-4.12 Support messages and contact information under our control are retained for as long as reasonably necessary to respond, handle follow-up matters, and meet applicable legal or security obligations. You may request deletion using the contact details in this Policy. Service providers apply their own retention practices to information under their control.
+4.12 Support drafts are temporarily retained in interface state, including supported Android saved screen state, so that an interruption need not erase your typing. Drafts are not automatically submitted. Confirming that you want to discard a draft clears it from the support screen. A submission that was already in progress may still reach the service; leaving or losing a response does not recall a message. Submitted support information under our control is retained as reasonably needed to respond, handle follow-up matters, and meet applicable legal or security obligations. You may request deletion using the contact details in this Policy; providers apply their own retention practices.
 
 4.13 Website, email, support, and any enabled update-service providers may retain connection or anti-abuse logs under their applicable practices. These are separate from the vehicle records and OCR text retained locally by Car Passport.
 
@@ -167,15 +167,15 @@ You may save date reminder records and advance-notice preferences. System notifi
 
 5.2 Information may be transmitted to or processed by other providers in the following circumstances:
 
-(i) **Formspree and Support Email Services:** Information you intentionally send to the support email is processed by the relevant email services so that we can receive and answer it. A Car Log-specific Formspree form is not currently configured. If such a form is provided, its submission practices will be explained before use. Local records and originals are not automatically attached to support requests. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
+(i) **Formspree and Support Email Services:** When you choose to submit the in-App form, the message and any email address you enter are transmitted to Formspree and relevant delivery services for support. Email is optional; a message is required and limited to 5,000 Unicode characters. No vehicle records, original files, OCR history, attachments, or diagnostics are automatically appended. Formspree may process connection and anti-abuse information under its policy. Information you send directly by email is handled by the relevant email services. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
 (ii) **Google Play:** Google Play and Google platform services process information under Google's applicable policies. In versions with enabled purchasing, Google Play handles Pro transactions and related checks or restoration. Purchasing is not currently enabled. Car Passport's app-level code does not send vehicle documents or OCR text to Google as purchase-verification content. [Google Privacy Policy](https://policies.google.com/privacy)
 
-(iii) **User-Initiated File Access:** A file provider or an application you select to open an original may receive file contents and related metadata. Manual backup, restore, and CSV export are not currently available. Selecting an external file provider or viewer is separate from App-operated cloud synchronization.
+(iii) **User-Initiated File Access:** A file provider or an application you select to open an original, save or read a backup, or receive a reviewed CSV may read the selected contents and metadata and may retain or upload its own copy. CSV private fields are excluded by default and require selection. Sharing is a user action, and a file chooser or Sharesheet does not prove delivery. This is separate from App-operated cloud synchronization.
 
 (iv) **External Websites and Services:** Opening our website, the Telegram channel, a policy page, or another external link can disclose ordinary connection information to the destination and its host. Information you enter there is handled by that service.
 
-(v) **App Update Services:** No update endpoint is configured in the current version. If an update service is enabled, relevant request and hosting practices will be disclosed before operation. The update client is not designed to include your vehicle database, original documents, or OCR text in update requests.
+(v) **App Update Services:** An update endpoint is configured, but the current test configuration keeps both automatic and manual update requests disabled. When enabled, the service and host may process request and connection metadata. The update client does not include your vehicle database, original documents, or OCR text in update requests.
 
 (vi) **Share App:** The current version has no configured App download-sharing link. Where this function is enabled, the system sharing interface passes the App introduction and link to the destination you select, without automatically attaching your vehicle records or original files.
 
@@ -185,7 +185,7 @@ You may save date reminder records and advance-notice preferences. System notifi
 
 5.5 We do not sell, rent, or trade personal information submitted through our support channels.
 
-5.6 External providers may process information in countries other than your country of residence. If a Formspree form is provided, its policy describes processing in the United States and other locations where it operates. Applicable legal requirements govern transfers of personal information under our control. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
+5.6 External providers may process information in countries other than your country of residence. Formspree's policy describes processing in the United States and other locations where it operates. Applicable legal requirements govern transfers of personal information under our control. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
 ## 6. User Rights and Choices
 
@@ -199,7 +199,7 @@ You may save date reminder records and advance-notice preferences. System notifi
 
 (iv) Choose which files to import or which photographs to capture;
 
-(v) Choose whether to run OCR and whether to use or correct a suggestion;
+(v) Customize document fields and edit manually entered values;
 
 (vi) Search and filter records without submitting the search to a remote search service operated by us;
 
@@ -213,13 +213,13 @@ You may save date reminder records and advance-notice preferences. System notifi
 
 (xi) Clear local App storage or uninstall Car Passport through Android, taking account of the resulting data loss and any separately retained copies.
 
-6.2 Core local record keeping does not require an account with us. You may use manual entry without importing documents or running OCR. Canceling an optional external action does not authorize Car Passport to transmit the underlying records by another route.
+6.2 Core local record keeping does not require an account with us. You may enter records manually and choose whether to attach originals. Canceling an optional external action does not authorize Car Passport to transmit the underlying records by another route.
 
 6.3 Editing a confirmed field does not remove the original document or earlier OCR output. Archiving is not deletion. Clearing Car Passport's storage does not delete source files, records held by another application, or information already sent to an external provider.
 
-6.4 Opening our website or Telegram channel is optional. The destination may receive connection information when opened, even if you do not submit a message. You control information that you choose to send by email or through any support form made available.
+6.4 Opening our website or Telegram channel is optional; a destination may receive connection information when opened. The in-App support form explains that your message and optional email go to Formspree. Only an explicit submission sends those fields. You can leave email blank if you do not want to provide a reply address. Submission errors, rate limits, or an uncertain result keep your draft and require manual review or retry; the App does not automatically retry a support message.
 
-6.5 Car Passport's Free and Pro design differs only in the number of active, unarchived vehicles: Free supports one and Pro is intended to support an unlimited number. All six themes and other delivered features are shared. Backup, export, notifications, or purchases that are not enabled in the current version are not made available by this Policy.
+6.5 Free supports one active vehicle and Pro is designed for unlimited active vehicles. Both offer the same six themes, backup and restore, CSV exports, manual document fields, deletion, and reminders. Notification permission is optional. Store purchase controls are currently disabled until the product configuration is ready.
 
 6.6 Depending on your location and applicable law, you may have rights to request access to, correction of, deletion of, or a copy of personal information under our control, or to object to or restrict certain processing. You may also withdraw consent where processing relies on consent or raise a concern with the relevant data protection authority.
 
@@ -235,11 +235,11 @@ You may save date reminder records and advance-notice preferences. System notifi
 
 7.1 Car Passport includes or provides access to certain third-party components and services for specific functions.
 
-**Formspree:** A Car Passport-specific Formspree support form is not currently configured. If introduced, the form will explain the submission and relevant provider practices before use. Providing this policy link does not mean that a Formspree form is currently operating for Car Passport. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
+**Formspree:** The in-App support form submits the message and optional email you provide to the configured Formspree endpoint. Connection, delivery, and anti-abuse processing are subject to Formspree’s practices. An accepted submission does not guarantee email delivery or a response. No records, originals, OCR history, attachments, or diagnostics are automatically included. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
-**Google Play:** Purchasing and restoration are currently disabled. Google components are included for platform support and planned store integration. Their presence means local storage should not be interpreted as a guarantee that platform or SDK technical information is never processed. Vehicle documents and OCR text are not supplied by Car Log as purchase-verification content. Google's applicable privacy practices govern its services. [Google Privacy Policy](https://policies.google.com/privacy)
+**Google Play:** Purchasing and restoration are currently disabled. Google components are included for platform support and planned store integration. Their presence means local storage should not be interpreted as a guarantee that platform or SDK technical information is never processed. Vehicle documents and OCR text are not supplied by Car Passport as purchase-verification content. Google's applicable privacy practices govern its services. [Google Privacy Policy](https://policies.google.com/privacy)
 
-**Website, Email, and Update Hosting Providers:** Accessing our website or policy pages, or sending support email, can involve hosting and email providers and generate connection or security logs. No Car Passport update endpoint is currently configured. Your local vehicle database is separate from these services.
+**Website, Email, and Update Hosting Providers:** Our website, policy pages, support correspondence, and configured update endpoint involve hosting or email providers. Accessing an enabled service may generate connection and security logs. Update checks remain disabled in the current configuration. Your local vehicle database is separate from these services.
 
 **Telegram:** Car Passport provides an external link to the KAI_Q Studio channel. Opening or joining it is optional. Telegram handles your interactions under its applicable terms and privacy practices. [Telegram Privacy Policy](https://telegram.org/privacy)
 
@@ -267,15 +267,15 @@ You may save date reminder records and advance-notice preferences. System notifi
 
 (i) **Vehicle and Service Records:** Vehicle profiles, mileage, service history, work items, parts, and service provider information.
 
-(ii) **Documents and On-Device OCR:** Retention of originals, local supported text recognition, and review of suggestions.
+(ii) **Documents and Manual Fields:** Retention and preview of originals, with fields you can customize by document category.
 
 (iii) **Search and Recorded Costs:** Supported search, filters, and payment summaries separated by currency.
 
 (iv) **Appearance and Language:** All six themes, available interface languages, and supported unit preferences.
 
-(v) **Date Reminder Records:** User-entered dates, advance-notice preferences, and record management. System notification delivery is not currently enabled.
+(v) **Date Reminder Records:** User-entered dates, advance-notice preferences, optional explicitly enabled local notifications, and record management. Delivery is subject to Android permission, channel, timing and battery restrictions.
 
-(vi) **Backup, Restore, and Export Availability:** These functions are not currently implemented. Their planned availability is not a separate Pro-only feature restriction, and this Policy does not represent that they are already usable.
+(vi) **Backup, Restore, and Export Availability:** Unencrypted full backup and full-replacement import with a private pre-restore recovery snapshot, and reviewed reading CSV exports. These delivered functions are not Pro-only. They do not provide automatic cloud synchronization or transfer purchase entitlement or notification consent.
 
 The feature set actually delivered in your version determines what is available. No purchase is available through the current disabled purchase controls.
 
@@ -283,15 +283,15 @@ The feature set actually delivered in your version determines what is available.
 
 8.6 When enabled, store integration may retrieve product details, initiate a purchase you request, check purchase status, acknowledge a completed transaction, or restore an entitlement. Those store operations are not currently active. Changes to this processing will be reflected in the Policy when the service becomes available.
 
-8.7 The current version does not provide an active paid-entitlement cache or an implemented offline entitlement policy. Any future local purchase-state handling will be described according to the actual feature. A connection failure alone is not proof that you have no purchase, and store-side changes may only become visible after a successful check.
+8.7 When configured, verified lifetime purchase state can be cached with Keystore-based integrity protection for offline use. A failed or incomplete store query alone is not evidence of no purchase. A successful ownership refresh may update eligibility after refunds or other store changes. Pure client-side handling cannot guarantee immediate revocation while offline or closed, prevent every modified-device attack or cache rollback, or guarantee acknowledgment while the App is not running.
 
-8.8 Vehicle data and any future record backup do not establish purchase ownership or transfer a Pro entitlement. Purchase restoration, when available, uses the applicable store's mechanisms rather than a value imported from a vehicle record file.
+8.8 Vehicle data and record backups do not establish purchase ownership or transfer a Pro entitlement. Purchase restoration, when available, uses the applicable store mechanisms rather than a value imported from a vehicle record file.
 
 8.9 Cross-platform purchase eligibility is not established by this Policy. Any future platform product and its entitlement handling will be described according to the terms actually offered for it.
 
 8.10 Store transaction records, refunds, and purchase availability are subject to the applicable store's terms. Clearing Car Passport's storage does not delete records held by Google or automatically request a refund.
 
-8.11 A change in Pro eligibility does not authorize deletion of your existing vehicle data or originals. Existing records must be preserved; any future rules for managing vehicles above an active-vehicle allowance will be explained without treating entitlement changes as permission to destroy your information.
+8.11 Confirmed loss of Pro does not delete or automatically archive your vehicle records or originals. If active vehicles exceed the Free allowance, you select one editable vehicle and the others remain readable. Store errors do not by themselves trigger confirmed entitlement loss.
 
 ## 9. Children's Privacy
 
@@ -307,15 +307,15 @@ The feature set actually delivered in your version determines what is available.
 
 ## 10. Vehicle Records, Document Information, and Data Responsibilities
 
-10.1 Car Passport organizes information you enter, files you import, and supported text recognized locally. It does not independently obtain your vehicle history from repair shops, insurers, banks, or public authorities.
+10.1 Car Passport organizes information you enter, files you import, and legacy recognition text retained from earlier versions or backups. It does not independently obtain your vehicle history from repair shops, insurers, banks, or public authorities.
 
 10.2 Brand and model suggestions are convenience lists. They are not a complete vehicle specification database, proof of ownership, or evidence that a brand endorses the App. Manual entry remains available.
 
-10.3 OCR may misread or omit dates, names, amounts, identifiers, and other details. Recognition quality depends on the document, image, supported language, and format. Review suggestions before relying on them.
+10.3 Legacy recognition text carried forward from earlier builds or backups may contain errors. Consult the original record before relying on that text.
 
 10.4 Editing confirmed fields does not alter the retained original or automatically overwrite earlier OCR text. Sensitive information in those separate records may therefore remain after a visible field is changed.
 
-10.5 Expense summaries reflect payments you record. An amount due, invoice total, OCR suggestion, or manually selected status is not independently verified evidence of payment. Car Passport does not convert currencies or combine different currencies into a single converted total.
+10.5 Expense summaries reflect payments you record. Amounts due, invoice totals, and manually selected statuses are recorded separately from actual payments. Car Passport calculates totals separately for each currency.
 
 10.6 Mileage entries and next-service mileage references are records, not live vehicle readings or a maintenance diagnosis. Date reminders do not establish a legal deadline, insurance status, or successful notification delivery.
 
@@ -323,7 +323,7 @@ The feature set actually delivered in your version determines what is available.
 
 10.8 Opening an original externally allows the selected application to read that file. Removing local App data later does not recall a copy retained by a viewer, source provider, email service, or other recipient.
 
-10.9 Archiving preserves information; it does not create a backup or permanently delete it. Manual backup, restore, and CSV export are not currently available, so do not rely on those functions to recover records after losing access to your device.
+10.9 Archiving preserves information; it does not create a separate backup or permanently delete records. Create and protect an actual exported backup if you need a separate copy. Private recovery snapshots are on the same device and cannot guarantee recovery after device loss or App storage removal.
 
 10.10 Records or originals lost through device loss, uninstalling, storage removal, or damage may be unrecoverable without another usable copy. We cannot reconstruct device-only records from a remote account or recoverable cloud copy operated by us.
 
