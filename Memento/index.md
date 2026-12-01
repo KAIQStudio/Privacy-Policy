@@ -1,5 +1,5 @@
 # Memento (Motivational Time) Privacy Policy
-**Last Updated: November 3, 2026**
+**Last Updated: December 1, 2026**
 
 ## 1. Introduction
 
@@ -7,7 +7,7 @@
 
 1.2 This Privacy Policy explains how information is processed, stored, shared, and protected when you use the App. We respect your privacy and aim to minimize the collection of personal information.
 
-1.3 The App is designed with a local-first approach. Personal content is intended to remain on your device unless you choose to export, back up, share, or submit information through a third-party service. Certain optional services, including purchases and customer support, may involve external providers.
+1.3 The App is designed with a local-first approach. Personal content is intended to remain on your device unless you choose to export, back up, share, or submit information through a third-party service. Purchases, customer support, and app version checks may involve external providers.
 
 1.4 For privacy questions or requests, contact us at contact@kaiqstudio.com.
 
@@ -35,29 +35,25 @@ This content is intended to be stored locally unless you explicitly export, back
 
 The App may process language preferences, appearance settings, reminder preferences, notification settings, and other configuration choices required for its features.
 
-### 2.5 Purchase and Subscription Information
+### 2.5 Purchase and Trial Information
 
-If paid features are available and you choose to purchase them, the applicable app store processes your payment.
+Memento offers a 30-day trial and an optional one-time purchase of lifetime Pro access on Android. Google Play processes the payment.
 
-The App may receive purchase status, product identifiers, transaction identifiers, and entitlement information necessary to activate or restore paid features.
+The App uses purchase status, product identifiers, and a Google Play purchase token to activate, check, and restore Pro access. The App stores the trial timing and may store the last verified Pro status on your device so it can be used offline.
 
-The App does not require your full payment card number to provide purchase-related features.
-
-If a third-party purchase management provider is integrated, that provider may process technical identifiers and transaction information under its own privacy policy.
+The App does not receive your full payment card number.
 
 ### 2.6 Customer Support Information
 
-If you contact us through email or an in-app support form, we may receive the information you voluntarily submit, such as your email address, message content, and relevant technical details.
+When you submit the in-app support form, the App sends your message and, if you provide it, your email address to Formspree over HTTPS. We use this information to handle your request and reply if you provide an email address. If you email us directly, we receive your email address and the information you include in your message.
 
-Please do not include sensitive personal or medical information in support messages.
+The App does not automatically attach your profiles, wishes, memories, photos, backup files, or diagnostic logs. Please do not include sensitive personal or medical information in support messages. See Sections 7.2 and 8 for how form submissions are handled and how to request deletion.
 
-### 2.7 Technical and Diagnostic Information
+### 2.7 App Version Checks
 
-The App and its integrated service providers may process limited technical information necessary for functionality, purchases, security, troubleshooting, or service delivery.
+Memento checks for updates when you open the App or bring it back to the foreground. You can also check manually in Settings.
 
-Depending on the final implementation, this may include app version, operating system version, device-related identifiers, purchase-related diagnostics, and error information.
-
-Any collection or transmission of diagnostic data must be consistent with the services actually integrated into the released App.
+The App requests public release information from GitHub over HTTPS and compares it with the installed version on your device. The request does not send your installed version, account information, or personal content. GitHub may process connection information such as your IP address to serve and secure the request. See Section 7.3 for GitHub's privacy statement.
 
 ## 3. How Information Is Used
 
@@ -71,6 +67,7 @@ We process information for the following purposes:
 6. To activate and restore paid features when applicable.
 7. To respond to customer support requests.
 8. To maintain app functionality, reliability, and security.
+9. To check whether a newer version of the App is available.
 
 We do not use personal memories or information about loved ones for behavioral advertising.
 
@@ -100,7 +97,7 @@ Access is intended to be limited to the files and locations you select, subject 
 
 5.1 The App follows a local-first design. Personal profiles, wishes, memories, and preferences are intended to be stored on your device.
 
-5.2 Local-first storage does not mean that all network communication is disabled. Purchase verification, customer support, operating system services, and user-selected sharing or backup destinations may involve external communication.
+5.2 Local-first storage does not mean that all network communication is disabled. Purchase verification, customer support, app version checks, operating system services, and user-selected sharing or backup destinations may involve external communication.
 
 5.3 We take reasonable measures to protect information processed by the App. However, no device, storage method, or electronic system can be guaranteed to be completely secure.
 
@@ -130,12 +127,20 @@ The App does not need to identify your social media contacts to provide standard
 
 ## 7. Third-Party Services
 
-### 7.1 App Stores and Payments
+### 7.1 Google Play and Payments
 
-Purchases may be processed through Google Play or the Apple App Store, depending on the platform on which the App is distributed.
+Google Play processes the one-time Pro purchase and handles payment information, purchase records, and related technical data under the [Google Privacy Policy](https://policies.google.com/privacy).
 
-These platforms may process payment information, transaction records, and technical data under their respective privacy policies.
+### 7.2 Formspree Customer Support
 
-### 7.2 Purchase Management Providers
+Formspree processes and stores in-app support submissions. If a submission is forwarded to our support inbox, a copy may also be stored there. Formspree may process technical information such as IP addresses and request times. It may process information in the United States and other countries where it operates. See the [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/).
 
-If the App integrates a third-party purchase management service, such as RevenueCat, that provider may process purchase-related identifiers, entitlement status, and technical information necessary to validate purchases and subscriptions
+### 7.3 GitHub Version Information
+
+GitHub hosts the public release information used for version checks. See the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for its handling of connection information.
+
+## 8. Data Retention and Your Choices
+
+8.1 You can delete personal records using the App's available controls. Copies you export or share are managed separately by you or the destination you choose.
+
+8.2 We retain support submissions and related correspondence for as long as reasonably necessary to handle your request, follow up, and meet applicable legal obligations. To ask about or request deletion of information you sent us, contact **contact@kaiqstudio.com**. You can use this address to request deletion of copies held in our Formspree account and support inbox, subject to applicable legal requirements.
