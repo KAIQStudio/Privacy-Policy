@@ -1,6 +1,6 @@
 # Mood & Emotion Journal Privacy Policy
 
-**Last Updated: October 30, 2026**
+**Last Updated: December 1, 2026**
 
 ## 1. Introduction
 
@@ -12,7 +12,7 @@
 
 1.4 If you have any questions about this Privacy Policy, you may contact us at:
 
-**Email: contact@kaiqstudio.com*
+**Email: contact@kaiqstudio.com**
 
 1.5 Mood & Emotion Journal is not intended to provide medical, psychological, psychiatric, diagnostic, or emergency services. The App is designed as a personal wellness and reflection tool.
 
@@ -41,9 +41,11 @@ Negative Energy content is not intended to become part of your permanent persona
 
 (iii) **Negative Energy Text and Voice Content:** Text or voice content that you intentionally provide for the emotional release experience. This content is used for the immediate release experience and is not intended for permanent storage.
 
-(iv) **Customer Service and Feedback Information:** If you choose to use the customer service or feedback form within Mood & Emotion Journal, the message content and any email address you optionally provide are transmitted through the third-party service Formspree so that we can receive and respond to your inquiry or feedback.
+(iv) **Customer Service and Feedback Information:** When you choose to submit the in-app support form, we receive your required message and any email address you choose to provide through Formspree. If you provide an email address, we may use it to reply.
 
 (v) **Purchase Information:** If you choose to purchase the optional Mood & Emotion Journal PRO upgrade, Google Play processes the payment transaction. Mood & Emotion Journal may receive information necessary to determine whether the PRO entitlement has been purchased or restored. We do not directly collect or store your payment card number, banking credentials, or Google account password.
+
+(vi) **Version Check Information:** On Android, the App requests the latest release information from GitHub Pages. The request includes the App platform (Android) and release environment (production). GitHub receives your IP address as part of the connection. The App compares the installed version with the latest version on your device.
 
 2.3 Mood & Emotion Journal may use certain device capabilities when necessary to provide features that you actively choose to use:
 
@@ -51,7 +53,7 @@ Negative Energy content is not intended to become part of your permanent persona
 
 (ii) **File Access:** Mood & Emotion Journal may access files that you explicitly select or create when you choose to export or restore a backup. This access is used only as necessary to perform the backup or restore operation.
 
-2.4 Except for information that you intentionally submit through an external service such as the customer service or feedback function, Mood & Emotion Journal's personal journal and emotional content is designed to remain locally on your device.
+2.4 Mood & Emotion Journal processes personal journal and emotional content on your device. The support form transmits the text you enter and any email address you provide. Version checks use the technical information described in Section 7A.4.
 
 
 ## 3. How Information Is Used
@@ -73,6 +75,8 @@ Negative Energy content is not intended to become part of your permanent persona
 (vii) Verifying and restoring your Mood & Emotion Journal PRO purchase status through Google Play;
 
 (viii) Maintaining the compatibility, security, and proper operation of the App.
+
+(ix) Checking whether a newer Android version is available.
 
 3.2 We do not sell, rent, or trade your Positive Energy records, voice recordings, Negative Energy content, or other personal journal content to third parties.
 
@@ -100,11 +104,13 @@ Negative Energy content is not intended to become part of your permanent persona
 
 5.2 Limited information may be transmitted to or processed by third-party service providers in the following circumstances:
 
-(i) **Formspree:** When you actively submit a customer service or feedback message through Mood & Emotion Journal, the content that you enter into the form and any email address you optionally provide are transmitted through Formspree so that we can receive and respond to your message. Your Positive Energy records, Negative Energy content, voice recordings, and backup contents are not included in this transmission as part of the feedback process.
+(i) **Formspree:** When you tap Submit, the App sends your message and any email address you provide to Formspree over HTTPS so we can handle your request. Formspree may also process your IP address and other standard connection information to operate and protect its service. Your saved journal entries, voice recordings, and backup files stay on your device during submission. Please leave out private journal entries, health information, passwords, and other sensitive information.
 
 (ii) **Google Play:** Google Play processes the optional Mood & Emotion Journal PRO purchase and related payment transactions. Google Play may also process information associated with purchase verification, restoration, refunds, and other transaction-related functions according to Google's own policies.
 
 (iii) **External Services:** When you intentionally open an external link or service from Mood & Emotion Journal, such as the KAI_Q Studio Telegram channel, Privacy Policy page, Terms of Service page, or another external website, your interaction with that service is subject to the applicable third party's privacy practices.
+
+(iv) **GitHub Pages:** On Android, the App connects to GitHub Pages to check for a newer version, as described in Section 7A.4. GitHub records and stores IP addresses for security purposes.
 
 5.3 We may disclose information if required to do so by applicable law, regulation, legal process, or a valid request from a competent governmental authority. However, because Mood & Emotion Journal's personal journal content is designed to remain locally on your device, we generally do not possess copies of that locally stored content.
 
@@ -144,11 +150,11 @@ Negative Energy content is not intended to become part of your permanent persona
 
 7.1 Mood & Emotion Journal uses or provides access to certain third-party services and external platforms for specific functions.
 
-**Formspree:** Used to transmit customer service or feedback messages that you actively choose to submit through Mood & Emotion Journal. Formspree may process the information you submit according to its own privacy policy. Mood & Emotion Journal does not use Formspree to transmit your Positive Energy records, Negative Energy content, voice recordings, or backup contents.
+**Formspree:** Processes support form submissions and may process standard connection information as described in Section 5.2(i). Formspree's policy explains how it handles this information, including processing in the United States and other countries where it operates. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
 **Google Play:** On Android, Google Play is used for App distribution and may be used to process the optional one-time Mood & Emotion Journal PRO purchase. Payment and transaction processing are handled by Google Play. Mood & Emotion Journal does not directly collect or store your payment card number, banking credentials, or Google account password.
 
-**GitHub Pages:** Mood & Emotion Journal's Privacy Policy, Terms of Service, or related legal information may be published through GitHub Pages. Access to these pages is subject to GitHub's applicable privacy practices.
+**GitHub Pages:** Hosts legal information and the Android release information used for version checks. GitHub's privacy practices apply to both types of requests. [GitHub Pages Data Collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
 
 **Telegram:** Mood & Emotion Journal provides an external link to the official KAI_Q Studio Telegram channel. Accessing or joining the Telegram channel is entirely optional and is not required to use Mood & Emotion Journal.
 
@@ -167,11 +173,11 @@ Negative Energy content is not intended to become part of your permanent persona
 
 7A.1 Mood & Emotion Journal does not operate a remote storage service for your personal journal entries or voice recordings. Deleting local App data or uninstalling the App does not automatically delete previously submitted support messages or records retained by third-party providers.
 
-7A.2 Feedback messages and optional email addresses submitted through Formspree may be retained for the time reasonably necessary to review and respond to requests, maintain relevant support records, prevent abuse, address security concerns, or comply with legal obligations. Actual retention depends on the Formspree account configuration and any connected email services. We do not promise a fixed deletion period that has not been verified.
+7A.2 We retain support messages and any email addresses provided for as long as reasonably necessary to respond to requests, maintain relevant support records, prevent abuse, address security concerns, or comply with legal obligations. Support records may be stored by Formspree and, when a submission is delivered by email, in our support inbox. Retention also depends on the settings and practices of Formspree and the email service.
 
 7A.3 To request deletion of feedback or support information, email **contact@kaiqstudio.com** with sufficient details to identify the submission. We will review and respond to requests under applicable law. Deletion may be limited where records must be retained for legal, security, or dispute-resolution reasons, or where they are controlled by third-party providers.
 
-7A.4 The App may automatically check for available updates using a GitHub Pages-hosted resource. Such requests may include basic application or environment information and standard connection metadata, including IP addresses processed by the hosting provider. GitHub or its infrastructure may retain connection logs according to its own practices. These requests do not include your journal entries, voice recordings, or backup contents.
+7A.4 On Android, the App checks for a newer version once at startup. You can also check manually in Settings. The App requests release information from GitHub Pages over HTTPS with the platform and release environment as query parameters. The installed version is compared on your device. Journal entries, voice recordings, and backup contents stay on your device during the check. GitHub records and stores your IP address for security purposes under its own privacy practices.
 
 7A.5 Google Play and associated libraries may process purchase-related technical diagnostics, transaction status, and device or application technical information in connection with purchases and service reliability. Such processing is subject to the relevant Google services and their applicable policies. Mood & Emotion Journal does not receive your payment card number or banking credentials.
 
