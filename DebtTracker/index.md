@@ -5,7 +5,7 @@ Privacy-Policy
 
 # Debt Tracker Privacy Policy
 
-**Last Updated: [Publication date]**
+**Last Updated: December 1, 2026**
 
 ## 1. Introduction
 
@@ -25,7 +25,7 @@ Privacy-Policy
 
 ## 2. Information and Data We Process
 
-2.1 The App stores and processes your financial records, contact entries, attachments, and preferences on your device. Optional actions such as exporting a file, contacting support, or making an in-app purchase may involve an external service.
+2.1 The App stores and processes your financial records, contact entries, attachments, and preferences on your device. When update checking is configured and enabled, the App retrieves a public version file at startup and when you request a check in Settings. Contacting support, exporting to an external destination, making an in-app purchase, or leaving a store review may also involve external services.
 
 ### Receivables, Payables, and Payment History
 
@@ -37,7 +37,7 @@ You may enter details for people or organizations and attach photos, receipts, o
 
 ### Due Dates and Local Reminders
 
-The App uses dates and reminder settings you enter to display upcoming or overdue items and, when enabled, schedule notifications on your device. You can turn off reminders or notifications and continue using the core features.
+The App uses dates and reminder settings you enter to display upcoming or overdue items and, when enabled, schedule notifications on your device. Reminder notifications omit names and amounts by default. You can turn off reminders or notifications and continue using the core features.
 
 2.2 The App may process the following information.
 
@@ -59,7 +59,7 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 (ix) **File Validation Information** may include a backup's format version and integrity information used to check whether the file can be restored.
 
-(x) **Support Information** includes the email address, message, and files you choose to send to us.
+(x) **Support Information** includes the message and optional reply email address you submit through Formspree, or the message, email address, and any attachments you choose to send by direct email.
 
 (xi) **Purchase Information** may include product identifiers, purchase tokens, transaction status, and entitlement information where in-app purchases are enabled.
 
@@ -77,7 +77,7 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 (v) **Local Storage** holds your records, attachments, and preferences.
 
-(vi) **Internet and External Applications** may be used for optional actions such as store purchases, opening a website, or interacting with a selected cloud storage provider.
+(vi) **Internet and External Applications** may be used to check for updates, submit a support request, visit a website, interact with Google Play, or use a file provider you select.
 
 2.4 You can cancel an optional file or photo action and continue entering records manually. You can manage permissions through Android settings.
 
@@ -109,11 +109,11 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 (x) Display due dates and schedule local notifications you enable.
 
-(xi) Respond to emails you send us.
+(xi) Respond to support requests you submit through Formspree or direct email.
 
 (xii) Check or restore purchase rights in versions with enabled Google Play purchasing.
 
-(xiii) Create exports and check backup files when you use the relevant tools.
+(xiii) Create exports and check backup files when you use the relevant tools. Where update checking is enabled, compare the version returned by the public update file with the installed version on your device.
 
 3.2 We do not sell, rent, or trade the records you keep in Debt Tracker.
 
@@ -143,13 +143,13 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 4.9 Clearing App storage or uninstalling Debt Tracker can remove records and settings from the device. Copies kept outside the App are managed separately.
 
-4.10 Android system backup and device transfer depend on your device settings and the backup rules in your installed version. These system features are separate from backups you export through Debt Tracker. [Android Auto Backup documentation](https://developer.android.com/identity/data/autobackup)
+4.10 Debt Tracker excludes financial records and their attachments from Android automatic cloud backup. Device-to-device transfer depends on Android, your device settings, and the App's applicable transfer rules. You can create a separate backup yourself and choose the encrypted option where available. [Android Auto Backup documentation](https://developer.android.com/identity/data/autobackup)
 
 4.11 Purchase records and app data are handled separately. To restore a Pro purchase when the feature is available, use Google Play's purchase restoration mechanism.
 
 4.12 We keep support correspondence only as long as reasonably necessary to respond, handle related follow-up, or comply with applicable legal obligations. You may contact us to request deletion.
 
-4.13 Email and website providers may keep connection, delivery, or security logs under their own retention practices.
+4.13 Formspree, email providers, and website or update hosts may retain connection, delivery, or security information under their own policies.
 
 4.14 The App uses operating-system storage isolation and checks a selected backup's format and integrity before applying it. The protection of exported files also depends on where you save them and who can access that location.
 
@@ -157,19 +157,19 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 5.1 Core record keeping takes place on your device. We do not automatically send your financial records or attachments to third parties as part of that activity.
 
-5.2 The following optional actions or platform services may involve external processing.
+5.2 The following features or platform services may involve external processing.
 
-(i) **Support Email** is handled by our email provider and the email service you use. Only the information you choose to send is included in your message.
+(i) **Formspree and Support Email** handle the information you submit for support. When you send the contact form, Formspree receives your message and any reply email address you enter. Formspree may process your IP address and other connection information to operate and protect its service. The form does not automatically attach your financial records, photos, files, or diagnostics. Direct email is handled by the email services involved. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
-(ii) **Google Play** handles transactions, refunds, and purchase restoration where purchasing is enabled. [Google Privacy Policy](https://policies.google.com/privacy)
+(ii) **Google Play** handles transactions, refunds, and purchase restoration where purchasing is enabled. If you choose to leave a rating or review through Google Play, Google processes the rating and any review text you submit. A review may appear publicly on Google Play. During closed testing, feedback may be shared privately with the developer. [Google Privacy Policy](https://policies.google.com/privacy) [Google Play In-App Reviews](https://developer.android.com/guide/playcore/in-app-review#data-safety)
 
-(iii) **File Selection and Sharing** can give a selected storage provider, receiving app, or recipient access to the file you choose.
+(iii) **File Selection and Sharing** can give a selected storage provider, receiving app, or recipient access to the file you choose, including a backup, PDF report, or CSV export.
 
-(iv) **External Websites** may receive your IP address and other connection information when you visit them.
+(iv) **External Websites** may receive your IP address and other connection information when you visit them. If you open the studio's Telegram channel, Telegram handles your interaction under its own policy. [Telegram Privacy Policy](https://telegram.org/privacy)
 
-(v) **Android System Backup or Transfer** may process App data according to the installed App's backup configuration and your device settings.
+(v) **Android System Backup or Transfer** is governed by the rules described in section 4.10.
 
-(vi) **Exported Reports** may be read and retained by anyone you choose to share the selected PDF or CSV file with.
+(vi) **GitHub Pages Update Checks** retrieve a public file containing release information when update checking is enabled. GitHub may receive connection information such as your IP address and ordinary request headers. The request does not include your financial records, contact entries, attachments, or backup files. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 5.3 We may disclose information we hold to the extent required by applicable law, legal process, or a binding request from a competent authority.
 
@@ -209,7 +209,7 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 6.3 If you want to remove an exported file or a copy shared with someone else, manage that copy at its storage location or through the receiving service.
 
-6.4 Contacting support is optional. You choose what information to include in an email or attachment.
+6.4 Contacting support is optional. You choose what information to include in the form or your email. Use a short description of the issue and omit financial records, account credentials, and other sensitive details.
 
 6.5 You can exercise applicable privacy rights without purchasing Pro.
 
@@ -227,11 +227,11 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 7.1 Depending on the version you use and the actions you choose, the following services may be involved.
 
-**Google Play** processes enabled in-app purchases and related entitlement checks. [Google Privacy Policy](https://policies.google.com/privacy)
+**Google Play** processes enabled in-app purchases and related entitlement checks, as well as ratings or reviews you choose to submit. [Google Privacy Policy](https://policies.google.com/privacy)
 
-**Email Providers** process messages you choose to send for support and may process delivery or security information.
+**Formspree and Email Providers** receive information you submit for support and may process delivery or security information. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
-**Website Hosting Providers** may receive ordinary connection information when you visit a website or policy page.
+**GitHub Pages and Website Hosts** may receive ordinary connection information when the App checks for updates or when you visit a hosted website or policy page. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 **Android Backup and Transfer Services** handle system-managed copies according to the App's configuration and your device settings. [Android Auto Backup documentation](https://developer.android.com/identity/data/autobackup)
 
@@ -338,6 +338,8 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 **Application:** Debt Tracker
 
 **Email:** [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com)
+
+**Support Form:** [Debt Tracker Support](https://formspree.io/f/xkjrllog)
 
 **Official Website:** [https://kaiqstudio.com](https://kaiqstudio.com)
 
