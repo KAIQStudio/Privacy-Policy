@@ -5,7 +5,7 @@ Privacy-Policy
 
 # Smart App Organizer Privacy Policy
 
-**Last Updated: November 18, 2026**
+**Last Updated: December 1, 2026**
 
 ## 1. Introduction
 
@@ -67,11 +67,11 @@ These findings help you review your own applications. They are based on availabl
 
 (ix) **Uninstall Workflow Information:** Applications you select for removal and the local status of a user-requested uninstall workflow, including whether an operation was completed, canceled, skipped, or unsuccessful.
 
-(x) **Customer Service and Feedback Information:** Messages and any contact details you intentionally provide by email or through a Formspree-powered support form. Email is optional in the support form. Service providers may also process technical connection and anti-abuse information associated with the submission.
+(x) **Customer Service and Feedback Information:** If you choose to use the in-app support form, we process the message you enter and your email address if you provide one. The message is required to submit the form, and the email address is optional. The submission also includes a fixed public label containing the App name and package identifier. Formspree may process technical information, such as your IP address, to receive submissions and prevent abuse. If you contact us by email, we process your message and the contact details you provide.
 
 (xi) **Purchase Information:** If you choose to purchase the optional Smart App Organizer Pro upgrade, Google Play processes the payment on Android. The App may receive product identifiers, purchase tokens, transaction status, acknowledgment status, and related information needed to check, acknowledge, restore, and manage your Pro entitlement. We do not directly receive your payment card number or Google account password.
 
-(xii) **Update Check Information:** The App platform and distribution channel, and version information where needed to check for updates. The endpoint and its hosting provider may receive ordinary request metadata, such as your IP address, request time, and HTTP headers. The installed application catalog and usage history are excluded from update requests.
+(xii) **Update Check Information:** When update checks are enabled, the App retrieves a public version file for its Android distribution channel from GitHub over HTTPS. The App compares the downloaded version information with its installed version on your device. The request does not include your installed version, installed application catalog, usage history, or organization settings. GitHub may process ordinary connection information, such as your IP address, request time, and HTTP headers.
 
 2.3 Smart App Organizer may use certain device capabilities when necessary to provide its features:
 
@@ -85,7 +85,7 @@ These findings help you review your own applications. They are based on availabl
 
 (v) **Uninstall Requests:** When you choose to remove another application, Smart App Organizer invokes the supported Android uninstall workflow. Android presents the required confirmation and controls the outcome.
 
-(vi) **Internet Access:** Internet connectivity may be used for automatic update checks after App startup, manual update checks, purchase-related operations, and access to websites or support services. External links are opened through the device's supported browser or application.
+(vi) **Internet Access:** Internet connectivity may be used for automatic update checks after App startup and manual update checks when the feature is enabled, as well as for purchase-related operations, support form submissions, and access to external websites or services. External links are opened through the device's supported browser or application.
 
 2.4 You may decline or revoke Usage Access. Basic categorization, search, and launching remain available for applications visible to the App, while usage-dependent features may become unavailable or display incomplete information.
 
@@ -155,9 +155,9 @@ These findings help you review your own applications. They are based on availabl
 
 4.11 Purchase entitlement information is stored separately from organization backups. The App uses platform-supported protections for local purchase information and checks purchase status with Google Play when the relevant service is available.
 
-4.12 Support messages and contact information under our control are retained for as long as reasonably necessary to respond to your inquiry, address follow-up issues, and meet applicable legal or security obligations. We delete or de-identify information when it is no longer needed for those purposes. You may request deletion using the contact details in this Policy. Service providers apply their own retention requirements to information under their control.
+4.12 Support form drafts are held in memory while the form is open and are cleared when you leave the form or when Formspree confirms receipt. Submitted messages and any email address you provide may be stored by Formspree and in the support mailbox. We retain support records under our control for as long as reasonably necessary to respond to your inquiry, handle related follow-up, and meet applicable legal or security obligations. We delete or de-identify records under our control when they are no longer needed for those purposes. You may use the contact details in Section 6.9 to request deletion of your support records. Service providers may retain certain records under their applicable service and security practices.
 
-4.13 Update hosting and support providers may retain connection or anti-abuse logs under their applicable service and security practices. These logs are separate from your local application usage history.
+4.13 GitHub and Formspree may retain connection or anti-abuse logs under their applicable service and security practices. These logs are separate from the application usage history stored on your device.
 
 4.14 We use reasonable safeguards appropriate to the information and services involved, including the operating system's application isolation and encrypted HTTPS connections for App-controlled network requests. Security also depends on your device, operating system, and any external storage or services you choose to use.
 
@@ -167,7 +167,7 @@ These findings help you review your own applications. They are based on availabl
 
 5.2 Limited information may be transmitted to or processed by service providers in the following circumstances:
 
-(i) **Formspree and Support Email Services:** When you intentionally submit a support form, your message and any contact information you enter are transmitted through Formspree and the relevant email services so that we can receive and respond to the inquiry. Technical information may also be processed to deliver the message and prevent abuse. Your application catalog, usage history, and backup contents are excluded from automatic form submissions. Formspree describes its practices in its privacy policy. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
+(i) **Formspree and Support Email Services:** When you choose to submit the in-app support form, the App sends your message, your email address if provided, and a fixed public App label to Formspree over HTTPS. Formspree and the relevant email services process the submission so we can receive it and respond. Formspree may also process technical connection information to deliver the submission and prevent abuse. The form does not attach your installed application catalog, usage history, or backup files. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
 (ii) **Google Play:** Google Play processes optional Android Pro purchases and related purchase checks, restoration, refunds, and transaction operations. Google processes information under its applicable policies. [Google Privacy Policy](https://policies.google.com/privacy)
 
@@ -175,7 +175,7 @@ These findings help you review your own applications. They are based on availabl
 
 (iv) **External Websites and Services:** When you open our website, a privacy page, the Telegram channel, a store page, or a support page, the service you access may receive connection information and information you provide during your interaction.
 
-(v) **App Update Services:** Automatic startup checks and manual update checks contact an HTTPS update endpoint. The service and its host may process platform and channel information, any version information supplied for the check, and ordinary connection metadata. Update requests exclude your installed application catalog, usage history, and organization settings.
+(v) **App Update Services:** When update checks are enabled, the App may contact GitHub automatically after startup or when you manually check for updates. The App downloads a public version file over HTTPS to determine whether an update is available. It compares versions on your device. GitHub may receive ordinary connection information associated with the request. The App does not send your installed version, installed application catalog, usage history, or organization settings in the update request.
 
 (vi) **Share App:** If you choose to share the App, the system sharing interface passes the App introduction and download link to the destination you select. This action does not automatically attach your application catalog, usage records, or backup files.
 
@@ -217,7 +217,7 @@ These findings help you review your own applications. They are based on availabl
 
 6.3 Clearing the history stored by Smart App Organizer affects its own local records. Android and other applications maintain their own records under their own controls and retention practices.
 
-6.4 Opening our website, support form, or Telegram channel is optional. When you open a page, its host may receive ordinary connection information even if you do not submit a message. Form contents are transmitted when you choose to submit them.
+6.4 You can choose whether to use the in-app support form or open our website or Telegram channel. The in-app form sends your message, optional email address, and fixed public App label to Formspree when you choose to submit it. When you open an external page, its host may receive ordinary connection information.
 
 6.5 Pro is optional. The App's core organization, protection, and user-requested uninstall functions remain available under the Free feature set. Optional settings backup and advanced analysis features may depend on your entitlement.
 
@@ -239,7 +239,7 @@ These findings help you review your own applications. They are based on availabl
 
 **Google Play:** Used for Android distribution and optional Pro purchases. Google Play handles payment processing and supports purchase checks, acknowledgment, restoration, and transaction-related changes. Smart App Organizer receives the purchase information needed to manage your entitlement. [Google Privacy Policy](https://policies.google.com/privacy)
 
-**Website, Email, and Update Hosting Providers:** Our website, policy pages, support correspondence, and HTTPS update endpoint may be delivered by service providers. Accessing these services can generate ordinary connection and security logs. The data involved is separate from your locally stored application catalog and usage history.
+**Website, Email, and Update Hosting Providers:** GitHub Pages hosts this Privacy Policy, and GitHub hosts the public version file used for update checks. GitHub may process ordinary connection information, such as IP addresses and request times, when you access those services. Our website and support email providers may also process connection or security information when you use their services. [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 **Telegram:** The App provides an external link to the official KAI_Q Studio channel. Opening or joining the channel is optional. Information you provide to Telegram is handled under its applicable terms and privacy practices. [Telegram Privacy Policy](https://telegram.org/privacy)
 
