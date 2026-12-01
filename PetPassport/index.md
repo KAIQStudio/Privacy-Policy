@@ -67,11 +67,11 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 (ix) **File Access and Temporary Data:** File references selected through Android and temporary files created to preview, import, verify, export, or share content.
 
-(x) **Customer Service and Feedback Information:** Messages, optional contact details, and any other information you choose to send by email or through an available support form. Support providers may also process connection and anti-abuse information.
+(x) **Customer Service and Feedback Information:** The message you enter in the App's Contact Us form, the email address if you choose to provide it, and any information you send to us directly by email. Formspree may also process connection and anti-abuse information.
 
 (xi) **Purchase Information:** In versions with enabled Google Play purchases, the App may handle product identifiers, purchase tokens, transaction or acknowledgment status, and local Pro entitlement information.
 
-(xii) **Update Check Information:** In versions with an enabled update service, an HTTPS request may disclose the app version, platform or release channel details needed for the check, together with ordinary connection information such as an IP address.
+(xii) **Update Check Information:** In versions with update checks enabled, the App requests our public Android version file from GitHub over HTTPS once per App launch and when you tap Check for Updates. The App compares the published version with your installed version on your device. GitHub may receive the requested file, IP address, request time, and ordinary request headers.
 
 2.3 Pet Passport may use certain device capabilities when necessary to provide its features:
 
@@ -155,7 +155,7 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 4.11 Store purchase handling, where available, is separate from pet records. A Pet Passport backup does not grant Pro entitlement or transfer Android notification permission.
 
-4.12 We retain support correspondence under our control for as long as reasonably needed to respond and handle follow-up, resolve a dispute, protect the service, or meet applicable legal obligations. You may contact us to request deletion of support information we hold.
+4.12 An unsent draft may remain in the App's form or Android's saved screen state. We retain support correspondence under our control for as long as reasonably needed to respond and handle follow-up, resolve a dispute, protect the service, or meet applicable legal obligations. You may contact us to request deletion of support information we hold.
 
 4.13 Website, email, support, and enabled update providers may maintain connection or security logs. Their retention and processing practices apply to data they handle.
 
@@ -167,7 +167,7 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 5.2 Information may be transmitted to or processed by other providers in the following circumstances:
 
-(i) **Formspree and Support Email Services:** If the website support form is available and uses Formspree, the message and optional email address you submit are processed by Formspree and relevant email providers. The App does not automatically add pet data, photos, health attachments, or diagnostics. Information sent directly by email is handled by the relevant email services. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
+(i) **Formspree and Support Email Services:** When you press Send in the App's Contact Us form, your message and any email address you enter are transmitted over HTTPS to Formspree so KAI_Q Studio can handle your request. An empty email field is omitted. The App does not automatically include pet records, photos, health attachments, diagnostics, or device identifiers. The relevant email services handle information you send directly by email. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
 (ii) **Google Play:** Google processes store activity, eligible purchases, restorations, and refunds under its applicable privacy practices. The App does not send pet records or files as purchase-verification content. [Google Privacy Policy](https://policies.google.com/privacy)
 
@@ -175,7 +175,7 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 (iv) **External Websites and Services:** Opening our website, a policy page, the Telegram channel, or an external store link may disclose connection information to the destination and its host. The service handles any information you choose to enter there.
 
-(v) **App Update Services:** If enabled, a version service and its hosting provider may receive the information needed to return version details and ordinary connection data. The request does not include pet records, photos, attachments, or letters.
+(v) **App Update Services:** If update checks are enabled, the App reads our public GitHub version file. The requested file may identify the platform or release channel. This request does not include your installed App version, pet records, photos, attachments, letters, or support messages. GitHub may process ordinary connection information as described in its privacy statement. [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 (vi) **Share App:** If a download link is configured, Share App passes the App introduction and download link to the destination you choose using the Android Sharesheet. It does not automatically attach pet records.
 
@@ -217,7 +217,7 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 6.3 Editing a record or changing a pet's care status does not remove separately saved media. Clearing App storage does not remove files in the source gallery, copies you exported, or information already sent outside the App.
 
-6.4 Opening the website, Telegram channel, or any external service is optional. If the support form offers an optional email field, you can leave it blank. We may be unable to reply directly without a way to contact you.
+6.4 Opening our website or Telegram channel is optional. In Contact Us, the message is required and the email address is optional. The App sends the form only when you tap Send. We may be unable to reply directly if you leave the email address blank.
 
 6.5 Privacy controls and access to existing records do not require a Pro purchase. The Free and Pro active-pet allowances are described in Section 8.
 
@@ -235,7 +235,7 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 7.1 Pet Passport uses Android platform capabilities and can provide access to third-party services for the functions described below.
 
-**Formspree:** If used by the website support form, Formspree processes the message and optional email address you enter, together with information used to deliver and protect the form service. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
+**Formspree:** Formspree processes messages and optional email addresses sent through the App's Contact Us form for KAI_Q Studio support. It may also process information used to operate the service, deliver submissions, and prevent abuse. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
 **Google Play:** Google may process store activity under its own policies. Purchases and restoration are supported only in versions with the applicable Google Play configuration. [Google Privacy Policy](https://policies.google.com/privacy)
 
@@ -355,7 +355,7 @@ The features available in your installed version determine what you can use.
 
 12.3 We can assist with information we hold. Manage saved files and records stored exclusively on your device using the App's available controls and Android settings.
 
-12.4 If you email us or submit an available support form, we use the information you provide to handle your request. Before sending files or screenshots, remove personal details that are unrelated to the issue.
+12.4 If you email us or submit the App's Contact Us form, we use the information you provide to handle your request. Before sending a file or screenshot to support by email, remove personal details that are unrelated to the issue.
 
 12.5 If you ask to exercise a privacy right, include a way for us to contact you about your request.
 
