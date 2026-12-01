@@ -1,10 +1,11 @@
+
 ---
 title: LoopBillTracker Privacy Policy
 ---
 
 # LoopBillTracker Privacy Policy
 
-**Last Updated: November 1, 2026**
+**Last Updated: December 1, 2026**
 
 ## 1. About This Policy
 
@@ -95,15 +96,15 @@ We do not use your bill records for advertising, cross-app tracking, or marketin
 
 ### 5.1 App Update Checks
 
-The Android App includes an update-checking function that retrieves public version information over HTTPS from a KAI_Q Studio endpoint hosted on GitHub Pages.
+On startup, the Android App automatically retrieves public version information over HTTPS from a KAI_Q Studio endpoint hosted on GitHub Pages.
 
-This request is used to determine whether an App update is available and, where applicable, provide an update link.
+The App compares the public version information with your installed version on your device to determine whether an update is available and, where applicable, provide an update link.
 
 The update request does not include your bill records, payment history, notes, backup files, bank credentials, or an App-generated unique device identifier.
 
 As with other internet connections, the hosting provider receives the network information needed to handle the request. This can include your IP address, request time, requested resource, and technical connection or HTTP information.
 
-GitHub and its infrastructure providers may process connection information for hosting, security, and service operations under their own policies.
+GitHub logs and stores IP addresses for security purposes. GitHub and its infrastructure providers may also process connection information for hosting and service operations under their own policies.
 
 GitHub Privacy Statement:  
 [https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
@@ -116,13 +117,13 @@ The destination service may receive connection information and process informati
 
 ### 5.3 Support Messages and Formspree
 
-If your version provides a feedback form that uses Formspree, information is transmitted when you choose to submit the form.
+If your version provides an in-app support form, the App sends your required message and your email address, if you choose to provide one, to Formspree over HTTPS when you submit the form.
 
-The transmitted information includes the content you enter into the form and any contact details you provide. Formspree may also process technical information associated with the submission, such as IP address and request metadata, under its own privacy policy.
+Formspree stores form submissions for KAI_Q Studio, and a copy may be delivered to our support inbox. Formspree may also process technical information associated with the submission, such as IP address and request metadata, under its own privacy policy.
 
 If you contact us by email, we and our email service providers process your email address, message, and any attachments you send.
 
-The App does not automatically attach your bill database or backup files to a support request. However, information you include in a message, screenshot, or attachment will be disclosed to the recipients of that request.
+The in-app support form accepts text only. Information you include in your message or send separately by email, including screenshots and attachments, is disclosed to the recipients of your request.
 
 Please do not send passwords, full payment-card details, bank login credentials, or unnecessary financial information. Remove or obscure sensitive details in screenshots and attachments before sending them.
 
@@ -292,7 +293,7 @@ Clearing App storage removes locally stored App data, subject to operating-syste
 
 If you contact us, we retain correspondence for as long as reasonably necessary to respond, investigate the issue, maintain relevant support records, and meet applicable legal obligations.
 
-You may request deletion of support information we hold by contacting us. We may retain information where necessary for legal obligations, security, or the establishment or defense of legal claims.
+You may request deletion of support information by contacting us as described in Section 11. Your request can cover Formspree submissions and copies in our support inbox that we control. We may retain information where necessary for legal obligations, security, or the establishment or defense of legal claims.
 
 ### 10.3 Third-Party Records
 
