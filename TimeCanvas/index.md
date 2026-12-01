@@ -5,11 +5,11 @@ Privacy-Policy
 
 # Time Canvas Privacy Policy
 
-**Last Updated: [Publication Date]**
+**Last Updated: December 1, 2026**
 
 ## 1. Introduction
 
-1.1 Time Canvas is a creative application for making and sharing time-limited canvases with drawings, text, photos, and supported audio or video. This Privacy Policy applies to the Time Canvas app and the browser-based canvas viewer.
+1.1 Time Canvas is a creative application for making and sharing time-limited canvases with drawings, text, photos, and supported audio or video. This Privacy Policy applies to the Time Canvas app, the browser-based canvas viewer, and our support forms.
 
 1.2 This Policy explains what information we process, why we use it, who may receive it, and how you can make privacy choices or requests.
 
@@ -55,7 +55,7 @@ Our hosting services may process request information such as IP addresses, brows
 
 (vii) **Publisher Verification Information:** If required for publishing, limited information used to verify your identity or app installation and protect the service. The type of verification depends on the method presented when you publish.
 
-(viii) **Customer Service and Feedback Information:** Your message and any optional email address or other details you choose to provide when contacting us, including through an available Formspree form.
+(viii) **Customer Service and Feedback Information:** When you submit our support form, we receive your message and any email address you choose to provide. We use this information to handle your request or feedback and follow up when we can.
 
 (ix) **Purchase Information:** If you buy an available Time Canvas Pro upgrade, the applicable app store handles payment. We may process product identifiers, purchase references, and purchase status as needed to confirm, restore, or manage your entitlement.
 
@@ -117,7 +117,7 @@ The app store handles payment credentials. We receive the purchase information n
 
 4.4 After the deadline, the service rejects requests for the canvas and the viewer stops displaying it. The encrypted cloud copy and its associated decryption key are scheduled for removal. Cloud cleanup can happen after access has ended. Limited historical copies may remain for the period allowed by the applicable storage settings.
 
-4.5 We retain limited link status and technical records as needed to enforce expiration, provide status information, prevent abuse, and maintain the service. Support correspondence and purchase information may have separate retention periods based on support, entitlement, and applicable legal needs.
+4.5 We retain limited link status and technical records as needed to enforce expiration, provide status information, prevent abuse, and maintain the service. We retain support correspondence in our support mailbox for as long as needed to handle and follow up on requests and meet applicable legal obligations. Formspree keeps a separate submission archive according to the applicable plan and form settings. To request deletion of your support information, use the contact details in Section 12. We may retain information when required by law. We retain purchase information as needed to manage entitlements and meet applicable legal obligations.
 
 4.6 A viewer may capture, record, or forward material during the viewing period. Our control of access applies to the Time Canvas service. Copies made by viewers or kept by other services remain under their control after expiration.
 
@@ -139,11 +139,11 @@ The app store handles payment credentials. We receive the purchase information n
 
 (ii) **App Stores:** Google Play, and the Apple App Store if applicable, process purchases, payment, refunds, and other store operations under their own terms and privacy policies.
 
-(iii) **Formspree:** If you submit a support message through a Formspree form, Formspree transmits the message and any details you enter to us. The form submission contains the information you choose to enter.
+(iii) **Formspree:** When you submit a support message, the form sends your message and any email address you provide to Formspree over HTTPS for delivery to our support team. Formspree may also process connection information, such as your IP address and request time, to operate and protect its service.
 
 (iv) **User-Initiated Sharing:** The messaging app, social service, or other destination you choose may process the link or generate a preview. Anyone who receives the valid link, including someone it was forwarded to, may be able to open it.
 
-(v) **Website, Telegram, and Update Services:** These services may process ordinary connection data when you open an external page or use an update check. An update check uses version and platform information as needed to determine whether an update is available.
+(v) **Website, Telegram, and Update Services:** External sites may process connection information when you open them. The Android app automatically requests a public version file from GitHub Pages at startup. You can also check manually in Settings. The App compares the downloaded version with your installed version on your device without sending your installed version in the request. GitHub Pages logs the source IP address for security. If you choose to update, the App opens the Time Canvas listing on Google Play.
 
 5.3 We may disclose information when required by applicable law, legal process, or a valid request from a competent authority.
 
@@ -179,7 +179,7 @@ The app store handles payment credentials. We receive the purchase information n
 
 6.2 Viewers can use a valid browser link without a Time Canvas account. Publisher verification, where used, applies to publishing and helps protect the service.
 
-6.3 Contacting support is optional. A support form sends the information you choose to submit.
+6.3 Contacting support is optional. The support form requires a message when you choose to submit it. Your email address is optional. If you leave it blank, we may be unable to reply.
 
 6.4 Visiting our website or Telegram channel is optional.
 
@@ -195,7 +195,7 @@ The app store handles payment credentials. We receive the purchase information n
 
 7.1 Time Canvas uses or provides access to third-party services for the following purposes.
 
-**Formspree:** Transmits support or feedback messages submitted through an available Formspree form. The form may carry the message, the email address you provide, and information necessary for Formspree to process the submission.
+**Formspree:** Receives and stores support form submissions and forwards them to our support mailbox. Formspree may process this information in the United States and other countries where it operates. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
 **Google Play:** Provides Android distribution and processes optional Pro purchases when available. Google Play handles payment details. Time Canvas uses purchase information to confirm, restore, or manage an entitlement.
 
@@ -205,7 +205,7 @@ The app store handles payment credentials. We receive the purchase information n
 
 **Telegram:** An optional link leads to the official KAI_Q Studio Telegram channel. Actions you take in Telegram are subject to Telegram’s terms and privacy practices.
 
-**Website and App Update Hosting:** Our official website may be hosted using Framer. Update checks may use a separate HTTPS endpoint. The relevant hosting provider may process technical information needed to handle those requests.
+**Website and App Update Hosting:** Our official website may be hosted using Framer. GitHub Pages hosts the public Android version file. GitHub records the source IP address for security when it serves the file. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 7.2 If you open the Telegram channel from Time Canvas, your device opens the public channel link in a browser or compatible app.
 
@@ -317,7 +317,7 @@ The app store handles payment credentials. We receive the purchase information n
 
 **Official Website:** [https://kaiqstudio.com](https://kaiqstudio.com)
 
-12.2 You can ask about the types of information Time Canvas processes, how sharing and expiration work, or the handling of a support request.
+12.2 You can ask about the types of information Time Canvas processes, how sharing and expiration work, or the handling of a support request. You can also use the email address above to request deletion of your support submission or correspondence.
 
 12.3 We can review information under our control. Drafts and other data stored exclusively on your device are managed on that device.
 
