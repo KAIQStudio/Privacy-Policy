@@ -11,7 +11,7 @@ Privacy-Policy
 
 1.1 Buy Later ("the App") is provided by KAIQStudio ("we," "us," or "our"). It helps you keep a list of items you are considering, set cooling-off periods, and record your shopping decisions.
 
-1.2 This Privacy Policy describes how the Android version of Buy Later accesses, uses, stores, and shares information. Features such as widgets, exports, and in-app purchases apply where available in the version you use.
+1.2 This Privacy Policy describes how the Android version of Buy Later accesses, uses, stores, and shares information. The sections on support forms, update checks, and Google Play features apply when those features are available in the version you use.
 
 1.3 Core features, including the waiting list, decision history, and cooling-off periods, work offline and require no Buy Later account. Where Android requires permission for a feature, the App requests it separately.
 
@@ -39,9 +39,11 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 (i) **Backup and Restore Data:** A ZIP backup can include waiting-list and history records, item links, notes, price changes, photos, photo adjustments, and supported preferences. The App reads the backup you select when you choose to restore it.
 
-(ii) **Support Correspondence:** If you email us, we receive your email address, message, and any attachments you include. Buy Later keeps device-only records separate from your correspondence.
+(ii) **Support Correspondence:** If you submit a support form, Formspree receives the message and the reply email address, if you provide one, and delivers the submission to us. If you contact us directly by email, we receive your address, message, and any attachments you include.
 
 (iii) **Purchase Information:** Where Buy Later Pro is available, the App may use product identifiers, purchase tokens, transaction status, and entitlement status to confirm or restore the upgrade.
+
+(iv) **Update Checks and Review Prompt Settings:** The App uses the installed version and release channel to check for a newer version. It keeps update reminder counts, review request counts and timing, and your review prompt preferences on the device. See Section 7 for update requests and Section 8 for Google Play reviews.
 
 ## 3. How Information Is Used
 
@@ -57,6 +59,8 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 (v) Checking Pro entitlements in versions with Google Play purchasing and responding to requests you send us.
 
+(vi) Checking for App updates and limiting the frequency of update and review prompts.
+
 3.2 We do not sell personal information or use your waiting-list records or photos for advertising.
 
 ## 4. Data Storage and Security
@@ -69,11 +73,11 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 4.4 Clearing the App's storage in Android removes its working data and private recovery copies on that device. Uninstalling the App may also remove local data. Files saved outside the App, copies held by recipients, and Google Play transaction records are managed separately.
 
-4.5 We retain support correspondence for as long as reasonably necessary to respond, handle related follow-up, maintain security, or meet applicable legal obligations. You may ask us to delete information we hold by emailing the address in Section 12.
+4.5 We retain support correspondence received by form or email for as long as reasonably necessary to respond, handle related follow-up, maintain security, or meet applicable legal obligations. You may ask us to delete information we hold by emailing the address in Section 12. Service providers apply their own retention practices.
 
 ## 5. Information Sharing and Disclosure
 
-5.1 The App does not automatically send your waiting list, photos, or history to KAIQStudio. The following actions can make information available to another service or person.
+5.1 The App does not automatically send your waiting list, photos, or history to KAIQStudio. The actions below can make information available to another service or person. Sections 7 and 8 also describe connections for update checks and Google Play features.
 
 (i) **Opening a Product Link:** When you choose to open an item link, Android passes the saved URL to an external browser or compatible app. The destination may receive connection information, such as your IP address, and handle your activity under its own privacy policy.
 
@@ -81,7 +85,7 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 (iii) **Saving or Sharing a File:** A file provider, cloud storage service, or recipient you choose may read, retain, or synchronize a ZIP, CSV, or PNG under its own practices. You choose the destination for your exports.
 
-(iv) **Contacting Us:** The email services involved in delivery and response may process the message, sending address, and attachments you provide.
+(iv) **Contacting Us:** The support form sends the message and optional reply address to Formspree after you submit it. It does not automatically attach item records, photos, diagnostics, or device identifiers. For direct email, the services involved in delivery and response may process your address, message, and any attachments you include.
 
 5.2 We may disclose information in our possession when applicable law requires disclosure to a competent authority. This applies only to information we hold.
 
@@ -97,6 +101,8 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 (iv) Exporting your records or clearing the App's local storage through Android settings.
 
+(v) Dismissing an optional update suggestion or choosing to stop automatic review prompts. Submitted Play Store reviews can be managed through your Google Play account.
+
 6.2 Depending on applicable law, you may have the right to request access to, a copy of, correction of, or deletion of personal information we hold. You may also have the right to restrict or object to certain processing or withdraw consent where we rely on it.
 
 6.3 You can exercise applicable rights by emailing us. We may ask for limited information to identify the relevant records and verify your request. No Pro purchase is required. KAIQStudio cannot remotely retrieve, change, or erase records stored only on your device.
@@ -105,21 +111,29 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 7.1 The following services may process information in connection with the features described in this Policy.
 
-**Google Play:** Google handles store payments and related store activity under its privacy practices. See Section 8 for how Buy Later uses purchase information. [Google Privacy Policy](https://policies.google.com/privacy)
+**Google Play:** Google handles store payments and the ratings and reviews you submit through its review interface. See Section 8 for the information involved. [Google Privacy Policy](https://policies.google.com/privacy)
+
+**Formspree:** Formspree processes your support form submission to deliver it to us. It may also process ordinary connection and security information, such as your IP address, when you use the form. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
+
+**GitHub:** In versions with update checks configured, the App retrieves a public version file hosted by GitHub at launch and when you choose to check for updates in Settings. The App compares version information on the device. The request does not include items, photos, notes, or a stable device identifier. GitHub may receive connection information such as your IP address and standard request headers. An update suggestion can be dismissed, and the core features remain available if the check fails. [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 **Browsers, Websites, and Receiving Apps:** These services handle the links you open and the files you send according to their own policies and settings.
 
 **Photo, File, and Storage Providers:** Android's system pickers can work with local or cloud providers. The provider you select controls how it stores, transfers, or synchronizes its copy.
 
+**Telegram:** If you choose to open the studio's Telegram channel from the App, Telegram handles your activity under its own privacy practices. Buy Later does not attach your item records or photos to the link. [Telegram Privacy Policy](https://telegram.org/privacy)
+
 7.2 When you save a product link, Buy Later checks its format without requesting the website, fetching product details, or creating a remote preview.
 
-## 8. Buy Later Pro and In-App Purchases
+## 8. Buy Later Pro, In-App Purchases, and Reviews
 
 8.1 In versions that offer Buy Later Pro, it is an optional one-time upgrade purchased through Google Play. Google Play processes payments. We do not ask for your card number or Google Account password.
 
 8.2 The App uses purchase details from Google Play to check transaction status and activate, update, or restore your Pro entitlement. Item records, photos, and notes are excluded from purchase verification. ZIP backups exclude Pro entitlements.
 
 8.3 Pro removes the active-item limit and lets you hide the Buy Later mark and name from shared images. Data export, restore, and deletion are available to Free and Pro users. A refund or entitlement change does not delete your existing records.
+
+8.4 **Optional Google Play Reviews:** Buy Later uses local information about completed shopping decisions to decide when to request a review. It may request a review at most twice, at least 90 days apart. You can stop future prompts. Review requests do not send the item, price, notes, or photos to Google. Google Play controls whether its review interface appears and receives the star rating or written review you choose to submit. Reviews may be public on Google Play. Feedback you submit through a closed test may be shared privately with us instead. The App does not receive confirmation of whether you submitted a review. [Google Play In-App Reviews](https://developer.android.com/guide/playcore/in-app-review)
 
 ## 9. Children's Privacy
 
@@ -153,7 +167,7 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 **Email:** [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com)
 
-**Official Website:** [https://kaiqstudio.com](https://kaiqstudio.com)
+**Official Website:** [https://kaiqstudio.com/](https://kaiqstudio.com/)
 
 ---
 
