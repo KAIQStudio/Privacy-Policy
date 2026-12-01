@@ -1,3 +1,4 @@
+
 ---
 title: Privacy-Policy
 ---
@@ -6,7 +7,7 @@ title: Privacy-Policy
 
 # VaultX Privacy Policy
 
-**Last Updated: October 30, 2026**
+**Last Updated: December 1, 2026**
 
 ## 1. Introduction
 
@@ -28,7 +29,7 @@ The following types of information or data may be processed when you use the App
 
 (ii) **Master Password and Security Information:** Your Master Password and related security information are handled locally on your device. VaultX uses device and operating-system security mechanisms to help protect locally stored information.
 
-(iii) **App and Device Information and Update Checks:** Basic technical information may be processed locally for compatibility and functionality. When the App performs an automatic version check, it requests update information from a GitHub Pages-hosted resource and includes the platform, application environment, and current App version in that request. The hosting provider may also process standard connection information, such as an IP address and request metadata, according to its own practices. Vault contents, plaintext text, Master Passwords, and encrypted backups are not included in the App-defined version-check fields.
+(iii) **App and Device Information and Update Checks:** Basic technical information may be processed locally for compatibility and functionality. For automatic update checks, the App requests version information over HTTPS from GitHub Pages. The request includes the platform, the release channel if configured, and the current App version. The App compares the available version with your installed version on your device. GitHub Pages records the IP address associated with the request for security purposes. Vault contents, plaintext text, Master Passwords, and encrypted backups are not included in the App-defined version-check fields.
 
 (iv) **In-App Purchase Information:** If you purchase the VaultX PRO upgrade, the payment transaction is processed by the applicable app store, such as Google Play or Apple App Store. VaultX may receive information necessary to determine whether the PRO entitlement is active or has been purchased. We do not directly collect or store your payment card number, banking credentials, or other sensitive payment information.
 
@@ -102,11 +103,11 @@ The following types of information or data may be processed when you use the App
 
 7.2 Limited information may be transmitted to or processed by third-party service providers for specific App functions, including automatic version checks and feedback you choose to submit:
 
-(i) **Formspree:** When you actively use the feedback function within VaultX and submit a message, the message and any email address you optionally provide are transmitted through Formspree for the purpose of receiving and responding to your feedback or support request. This transmission occurs only when you choose to submit the form. Your vault contents, encrypted text, Master Password, and other locally stored VaultX data are not sent to Formspree as part of this feedback process.
+(i) **Formspree:** When you choose to submit the in-App feedback form, VaultX sends your message and any email address you provide over HTTPS to Formspree. Formspree may store the submission and forward a copy to the KAI_Q Studio support inbox. We use your message to handle your request and your email address, if provided, to reply. The App does not automatically attach vault contents, encrypted text, Master Passwords, or other locally stored VaultX data to the form.
 
 (ii) **App Store and Payment Services:** Google Play, Apple App Store, or other authorized app distribution platforms may process purchases, refunds, purchase restoration, and related transaction information according to their own privacy policies. VaultX may receive information necessary to determine whether your PRO entitlement is active or has been purchased. We do not directly collect or store your payment card number, banking credentials, or app store account password.
 
-(iii) **GitHub Pages Version Checks:** The App automatically requests version information from a GitHub Pages-hosted resource. The request includes the platform, application environment, and current App version. GitHub or its hosting infrastructure may process network connection information and request logs under its own policies. The App does not intentionally include vault contents, Master Passwords, or backup files in these requests.
+(iii) **GitHub Pages Version Checks:** The App automatically requests version information from GitHub Pages as described in Section 2.1(iii). GitHub Pages logs the request's IP address for security purposes and may process other standard connection information under GitHub's privacy practices.
 
 (iv) **External Services and Links:** If you choose to open an external link provided within VaultX, such as the KAI_Q Studio Telegram channel, privacy policy page, app store page, website, or other external service, your device may open the relevant third-party application or web browser. Your interaction with that external service is governed by the privacy policy and terms of the applicable third party.
 
@@ -119,9 +120,9 @@ The following types of information or data may be processed when you use the App
 
 8.1 VaultX uses or provides access to certain third-party services and external platforms for specific functions. These may include:
 
-**Formspree:** Used to transmit feedback or support messages, including an optional email address, that you actively choose to submit through the feedback function within VaultX. Formspree may process the submitted information according to its own privacy policy. VaultX does not use Formspree to transmit your vault contents, encrypted text, Master Password, or other locally stored vault data.
+**Formspree:** Used to receive, store, and route feedback and support submissions. Formspree may process connection information such as IP addresses and access times. Formspree may process data in the United States and other countries where it operates. See the [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/).
 
-**GitHub Pages:** Used to host version information requested automatically by VaultX. Requests include the platform, application environment, and current App version; GitHub or its hosting infrastructure may process standard network connection data and request logs.
+**GitHub Pages:** Hosts the version information that VaultX requests automatically. See the [GitHub Pages data collection notice](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) and the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 **Google Play:** On Android, Google Play may be used for App distribution, updates, and processing the optional one-time VaultX PRO purchase. Payment and transaction processing are handled by Google Play. VaultX does not directly collect or store your payment card number, banking credentials, or Google account password.
 
@@ -141,11 +142,11 @@ The following types of information or data may be processed when you use the App
 
 8A.1 VaultX does not operate a remote vault-storage service. Deleting locally stored vault content or uninstalling the App does not automatically delete feedback or support messages previously submitted to Formspree, or records maintained by third-party service providers.
 
-8A.2 Feedback messages and optional email addresses submitted through Formspree may be retained as needed to review and respond to requests, maintain support records, address abuse or security issues, or comply with applicable legal obligations. Actual storage duration and deletion capabilities may depend on the Formspree account configuration and any email or other services used to receive or retain support submissions. We do not promise a fixed retention period without confirming those arrangements.
+8A.2 We retain feedback messages and any email addresses you provide while we handle your request and for as long afterward as needed to follow up, address abuse or security issues, or comply with legal obligations. When those purposes no longer apply, we delete copies within our control, including copies in Formspree and our support inbox where applicable. Formspree and our email provider may maintain backups or other records under their own retention policies.
 
-8A.3 You may request access to, correction of, or deletion of support information associated with you by contacting **[contact@kaiqstudio.com](mailto:contact@kaiqstudio.com)**. Please identify the relevant support submission without including passwords or vault contents. We will review and respond to requests under applicable law, and will delete information within our control where required or appropriate, subject to lawful retention requirements. For information controlled by third-party providers, we will take reasonable steps within our available controls or direct you to the provider where appropriate.
+8A.3 You may request access to, correction of, or deletion of your support information by contacting **[contact@kaiqstudio.com](mailto:contact@kaiqstudio.com)**. To help us locate your submission, provide its approximate date and the email address you used, if any. Please leave out passwords and vault contents. We respond in accordance with applicable law. If you request deletion, we delete the relevant copies within our control, subject to lawful retention requirements. Where a provider controls the relevant records, we will assist with the request or direct you to the provider as appropriate.
 
-8A.4 Version-check requests may generate connection logs held by GitHub or its infrastructure. The handling and retention of those logs are governed by the applicable provider's practices and are not necessarily under our direct control. You may contact us with questions about the information sent by the App.
+8A.4 GitHub Pages records IP addresses associated with version-check requests for security purposes. GitHub manages the retention of its logs under its own privacy practices. You may contact us with questions about the information sent by the App.
 
 ## 9. In-App Purchases
 
