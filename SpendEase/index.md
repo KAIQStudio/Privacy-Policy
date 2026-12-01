@@ -5,7 +5,7 @@ Privacy-Policy
 
 # SpendEase Privacy Policy
 
-**Last Updated: November 4, 2026**
+**Last Updated: December 1, 2026**
 
 ## 1. Introduction
 
@@ -59,19 +59,19 @@ These calculations are intended to help users understand their own spending patt
 
 (vii) **Backup and Export Data:** Spending records, categories, budgets, and supported settings that users intentionally export or restore using the App's backup, restore, or CSV export functions.
 
-(viii) **Customer Service and Feedback Information:** If you choose to submit a customer service inquiry or feedback through a Formspree-powered form, the information you intentionally provide, including your message and any contact details entered, is transmitted through Formspree so that we can receive and respond to your request.
+(viii) **Customer Service and Feedback Information:** When you submit the in-app support form, your message and, if provided, your email address are sent to Formspree over HTTPS so that we can handle your request. A message is required to submit the form. Providing an email address is optional and allows us to reply.
 
 (ix) **Purchase Information:** If you choose to purchase the optional SpendEase Pro upgrade, Google Play processes the payment transaction on Android. SpendEase may receive purchase-related information necessary to verify, acknowledge, restore, or manage your Pro entitlement.
 
 We do not directly collect or store your payment card number, banking credentials, or Google account password.
 
-2.3 SpendEase may use certain device capabilities when necessary to provide features that you actively choose to use:
+2.3 SpendEase uses the following device capabilities to provide App features:
 
 (i) **File Access:** SpendEase may access files that you explicitly select or create when exporting spending records, creating a backup, or restoring previously exported data.
 
 (ii) **Home Screen Widgets:** SpendEase may provide selected spending and budget information to its home screen widget through supported operating system mechanisms.
 
-(iii) **Internet Access:** Internet connectivity may be used for purchase-related operations, checking for App updates, accessing external websites, and opening customer service or feedback services.
+(iii) **Internet Access:** Internet connectivity may be used for purchase-related operations, automatic and manual checks for App updates, opening external websites, and submitting customer service or feedback messages.
 
 2.4 SpendEase does not require access to your bank accounts, credit card statements, contacts, microphone, camera, or precise location for its core spending management functions.
 
@@ -133,13 +133,15 @@ We do not directly collect or store your payment card number, banking credential
 
 4.10 No software, storage method, or security mechanism can guarantee absolute security. Users should protect their devices, exported files, and any external storage accounts they choose to use.
 
+4.11 Formspree may store your support submission. We may retain a copy of your submission and any follow-up correspondence in our support inbox. We retain the support records we control for as long as reasonably necessary to investigate, respond to, and resolve the request. We may retain relevant records longer where needed to prevent abuse, resolve disputes, or comply with legal obligations. Formspree may retain technical logs under its own privacy policy.
+
 ## 5. Information Sharing and Disclosure
 
 5.1 SpendEase does not automatically share your locally stored spending records, budgets, categories, or historical spending reports with third parties.
 
 5.2 Limited information may be transmitted to or processed by third-party service providers in the following circumstances:
 
-(i) **Formspree:** When you intentionally submit a customer service or feedback message through a Formspree-powered form, the information you enter is transmitted through Formspree so that we can receive and respond to your inquiry. Your locally stored spending records, budgets, categories, and backup contents are not automatically included in this submission.
+(i) **Formspree:** When you press the submit button in the App, Formspree receives your message and any email address you entered. Formspree may also process technical connection information, such as your IP address, to operate and secure its service and prevent abuse. SpendEase does not automatically attach your spending records, budgets, categories, or backups to the submission.
 
 (ii) **Google Play:** On Android, Google Play processes optional SpendEase Pro purchases and related payment transactions. Google Play may also process information associated with purchase verification, restoration, refunds, and other transaction-related operations according to Google's applicable policies.
 
@@ -147,7 +149,7 @@ We do not directly collect or store your payment card number, banking credential
 
 (iv) **External Services:** When you intentionally open an external link from SpendEase, such as the KAI_Q Studio website, Telegram channel, Privacy Policy page, or customer support service, your interaction with that service is subject to the applicable third party's privacy practices.
 
-(v) **App Update Services:** When SpendEase checks for available updates, a request may be made to an external update endpoint. The service hosting that endpoint may process ordinary technical connection information, such as an IP address or request metadata, according to its own practices. Personal spending records are not required for the update check.
+(v) **App Update Services:** On Android, SpendEase automatically checks for updates when you open the App or return to it from the background. You can also check manually in the App. The App retrieves a public version file from GitHub over HTTPS and compares it with your installed SpendEase version on your device. The request does not send your installed SpendEase version, spending records, budget information, or support messages. GitHub may process technical connection information, such as your IP address and request metadata, under its own privacy practices.
 
 5.3 We may disclose information if required to do so by applicable law, regulation, legal process, or a valid request from a competent governmental authority.
 
@@ -189,7 +191,7 @@ We do not directly collect or store your payment card number, banking credential
 
 6.5 You may choose whether to purchase SpendEase Pro. Purchasing Pro is not required to access the App's core spending recording and budgeting functions.
 
-6.6 You may contact us regarding privacy-related questions or requests. We can assist with information under our control, but we generally cannot directly access, modify, or delete personal spending records stored only on your device.
+6.6 You may use the email address below to request deletion of a support submission and related correspondence. We handle deletion requests for copies under our control, including copies in our support inbox and submissions we manage in Formspree, subject to applicable retention requirements. Spending records stored only on your device can be managed using the App or your device settings.
 
 6.7 If you have privacy-related questions or requests, you may contact us at:
 
@@ -199,7 +201,7 @@ We do not directly collect or store your payment card number, banking credential
 
 7.1 SpendEase uses or provides access to certain third-party services and external platforms for specific functions.
 
-**Formspree:** Used to transmit customer service or feedback messages that you intentionally submit. Formspree may process the information you provide according to its own privacy policy. SpendEase does not automatically include your locally stored spending records, budgets, or backup files in these submissions.
+**Formspree:** Receives and processes the support submissions you choose to send through the App. See the [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/) for details about how Formspree handles information.
 
 **Google Play:** On Android, Google Play is used for App distribution and may be used to process the optional one-time SpendEase Pro purchase. Payment and transaction processing are handled by Google Play. SpendEase does not directly collect or store your payment card number, banking credentials, or Google account password.
 
@@ -209,7 +211,7 @@ We do not directly collect or store your payment card number, banking credential
 
 **Telegram:** SpendEase may provide an external link to the official KAI_Q Studio Telegram channel. Accessing or joining the channel is entirely optional and is not required to use SpendEase.
 
-**App Update Hosting Services:** SpendEase may use an externally hosted HTTPS endpoint to check whether a newer version is available. The hosting provider may process ordinary connection information under its own privacy practices.
+**App Update Hosting Services:** GitHub hosts the public version file used for Android update checks described in Section 5.2(v). See the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) for details about how GitHub handles information.
 
 7.2 When you choose to open the KAI_Q Studio Telegram channel, SpendEase passes the external link to your device so that it can be opened through a supported web browser or other compatible application. Telegram is not embedded within SpendEase.
 
