@@ -1,11 +1,11 @@
 
 ---
-Privacy-Policy
+title: Debt Tracker Privacy Policy
 ---
 
 # Debt Tracker Privacy Policy
 
-**Last Updated: December 1, 2026**
+**Last Updated: December 7, 2026**
 
 ## 1. Introduction
 
@@ -25,7 +25,7 @@ Privacy-Policy
 
 ## 2. Information and Data We Process
 
-2.1 The App stores and processes your financial records, contact entries, attachments, and preferences on your device. When update checking is configured and enabled, the App retrieves a public version file at startup and when you request a check in Settings. Contacting support, exporting to an external destination, making an in-app purchase, or leaving a store review may also involve external services.
+2.1 The App stores and processes your financial records, contact entries, attachments, and preferences on your device. If your version is configured with an update endpoint, the App retrieves a public version file automatically at startup and when you select **Check for updates** in Settings. Google Play purchase checks, contacting support, exporting to an external destination, and leaving a store review may also involve external services.
 
 ### Receivables, Payables, and Payment History
 
@@ -61,15 +61,15 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 (x) **Support Information** includes the message and optional reply email address you submit through Formspree, or the message, email address, and any attachments you choose to send by direct email.
 
-(xi) **Purchase Information** may include product identifiers, purchase tokens, transaction status, and entitlement information where in-app purchases are enabled.
+(xi) **Purchase Information** may include product identifiers, purchase tokens, transaction status, and signed Google Play receipts used to verify Pro access, as described in section 8.6.
 
 (xii) **Report and Export Data** may include summaries and the underlying figures your version includes in PDF or CSV exports.
 
 2.3 The App may use the following device capabilities where a feature is available.
 
-(i) **File and Photo Selection** lets you choose individual files or images to add or restore.
+(i) **File and Photo Selection** uses the Android file picker to select images or PDFs for attachments, images for contact photos, and backup files for restoration.
 
-(ii) **Camera Access**, if offered by your version, lets you choose to take a photo for an attachment.
+(ii) **Saving Reports to Downloads** may require storage permission on Android 9 or earlier. On those versions, the App requests this permission when you choose to save a report to Downloads.
 
 (iii) **Notifications** enable local reminders, subject to the permissions and settings on your device.
 
@@ -113,7 +113,7 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 (xii) Check or restore purchase rights in versions with enabled Google Play purchasing.
 
-(xiii) Create exports and check backup files when you use the relevant tools. Where update checking is enabled, compare the version returned by the public update file with the installed version on your device.
+(xiii) Create exports and check backup files when you use the relevant tools. If your version is configured to check for updates, compare the published version with the installed version on your device.
 
 3.2 We do not sell, rent, or trade the records you keep in Debt Tracker.
 
@@ -135,21 +135,21 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 4.5 You can use the available App controls to delete records or clear data. To manage copies outside the App, use the service or storage location where each copy is kept.
 
-4.6 Full backups, PDF reports, and CSV files can contain sensitive information. You choose where to save them. If your version offers encrypted backups, use that option when you want to protect a backup with encryption.
+4.6 Full backups, PDF reports, and CSV files can contain sensitive information. You can save a backup to a location you select, save a report to Downloads, or share a report with an application or recipient you choose. The password-protected backup option encrypts the backup file. Anyone who can access an unencrypted backup or exported report can read it.
 
 4.7 App storage relies on operating-system safeguards. The encryption setting for an exported backup applies to that backup file.
 
 4.8 If you select a cloud provider or another app to open, save, or share a file, that provider or app may read and retain the file according to its own practices.
 
-4.9 Clearing App storage or uninstalling Debt Tracker can remove records and settings from the device. Copies kept outside the App are managed separately.
+4.9 Clearing App storage in Android settings removes local records, settings, and cached purchase receipts from the App's private storage. Uninstalling Debt Tracker can also remove this data. To delete separately saved copies, such as reports in Downloads or backups in cloud storage, delete them where they are stored.
 
-4.10 Debt Tracker excludes financial records and their attachments from Android automatic cloud backup. Device-to-device transfer depends on Android, your device settings, and the App's applicable transfer rules. You can create a separate backup yourself and choose the encrypted option where available. [Android Auto Backup documentation](https://developer.android.com/identity/data/autobackup)
+4.10 Debt Tracker disables Android automatic cloud backup for App data. On Android versions that support separate device-to-device transfer rules, the App also configures Android to exclude its data from those transfers. This includes financial records, contacts, attachments, settings, and cached purchase receipts. Device-to-device transfer behavior can vary by Android version and device manufacturer. You can create a manual backup and select the encrypted option. [Android Auto Backup documentation](https://developer.android.com/identity/data/autobackup)
 
-4.11 Purchase records and app data are handled separately. To restore a Pro purchase when the feature is available, use Google Play's purchase restoration mechanism.
+4.11 Manual backups contain ledger data and related settings. The App keeps cached purchase receipts separately. To restore Pro access, use **Restore purchase** with the Google Play account associated with the purchase.
 
 4.12 We keep support correspondence only as long as reasonably necessary to respond, handle related follow-up, or comply with applicable legal obligations. You may contact us to request deletion.
 
-4.13 Formspree, email providers, and website or update hosts may retain connection, delivery, or security information under their own policies.
+4.13 Formspree and email providers may retain support submissions and related delivery or security information. Website or update hosts may retain connection or security information under their own policies.
 
 4.14 The App uses operating-system storage isolation and checks a selected backup's format and integrity before applying it. The protection of exported files also depends on where you save them and who can access that location.
 
@@ -159,9 +159,9 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 5.2 The following features or platform services may involve external processing.
 
-(i) **Formspree and Support Email** handle the information you submit for support. When you send the contact form, Formspree receives your message and any reply email address you enter. Formspree may process your IP address and other connection information to operate and protect its service. The form does not automatically attach your financial records, photos, files, or diagnostics. Direct email is handled by the email services involved. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
+(i) **Formspree and Support Email** handle the information you submit for support. When you send the contact form, the App sends your message and any reply email address you enter to Formspree over HTTPS. Formspree may process your IP address and other connection information to operate and protect its service. The form does not automatically attach your financial records, photos, files, or diagnostics. Direct email is handled by the email services involved. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
-(ii) **Google Play** handles transactions, refunds, and purchase restoration where purchasing is enabled. If you choose to leave a rating or review through Google Play, Google processes the rating and any review text you submit. A review may appear publicly on Google Play. During closed testing, feedback may be shared privately with the developer. [Google Privacy Policy](https://policies.google.com/privacy) [Google Play In-App Reviews](https://developer.android.com/guide/playcore/in-app-review#data-safety)
+(ii) **Google Play** handles transactions, refunds, and purchase restoration where purchasing is available. The App may also check existing purchase rights when it starts or returns to the foreground. If you choose to leave a rating or review through Google Play, Google processes the rating and any review text you submit. A review may appear publicly on Google Play. During closed testing, feedback may be shared privately with the developer. You can delete your review through your Google Play or Google Account. [Google Privacy Policy](https://policies.google.com/privacy) [Google Play In-App Reviews](https://developer.android.com/guide/playcore/in-app-review#data-safety)
 
 (iii) **File Selection and Sharing** can give a selected storage provider, receiving app, or recipient access to the file you choose, including a backup, PDF report, or CSV export.
 
@@ -169,7 +169,7 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 (v) **Android System Backup or Transfer** is governed by the rules described in section 4.10.
 
-(vi) **GitHub Pages Update Checks** retrieve a public file containing release information when update checking is enabled. GitHub may receive connection information such as your IP address and ordinary request headers. The request does not include your financial records, contact entries, attachments, or backup files. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+(vi) **Update Checks** retrieve a public file containing release information over HTTPS when your version is configured with an update endpoint. The update host, such as GitHub Pages, may receive connection information such as your IP address and ordinary request headers. The request does not include your financial records, contact entries, attachments, or backup files. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 5.3 We may disclose information we hold to the extent required by applicable law, legal process, or a binding request from a competent authority.
 
@@ -231,9 +231,9 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 **Formspree and Email Providers** receive information you submit for support and may process delivery or security information. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
-**GitHub Pages and Website Hosts** may receive ordinary connection information when the App checks for updates or when you visit a hosted website or policy page. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+**GitHub Pages and Other Website or Update Hosts** may receive ordinary connection information when the App checks for updates or when you visit a hosted website or policy page. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
-**Android Backup and Transfer Services** handle system-managed copies according to the App's configuration and your device settings. [Android Auto Backup documentation](https://developer.android.com/identity/data/autobackup)
+**Android Backup and Transfer Services** apply the App's backup and transfer settings as described in section 4.10. [Android Auto Backup documentation](https://developer.android.com/identity/data/autobackup)
 
 **File and Storage Providers** may read, store, or synchronize files you select through the system file picker or save to an external destination.
 
@@ -271,9 +271,9 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 8.5 Google Play handles payment credentials. We do not request your card number, bank password, or Google account password.
 
-8.6 The App may request product information and use a purchase token, purchase state, and related entitlement information to confirm or restore a purchase.
+8.6 The App may request product and purchase information from Google Play and send a purchase token to Google Play to acknowledge a purchase. To keep verified Pro access available when Google Play is temporarily unavailable, the App may store signed Google Play receipts in private storage on your device. A receipt may contain a product identifier, purchase token, order identifier, purchase time, purchase status, and a digital signature. The App verifies receipts on your device.
 
-8.7 Access checks may reflect refund or other status changes received from Google Play.
+8.7 The App updates cached receipts after a successful purchase check. If Google Play confirms that you no longer have a valid Pro purchase, the App removes the cached receipts. You can also remove them by clearing App storage in Android settings. The App may save a new local receipt if a later Google Play check verifies a valid purchase.
 
 8.8 A backup of your financial records does not establish purchase ownership or transfer Pro rights. Purchase restoration uses the store's records.
 
