@@ -5,7 +5,7 @@ Privacy-Policy
 
 # Pet Passport Privacy Policy
 
-**Last Updated: December 1, 2026**
+**Last Updated: December 9, 2026**
 
 ## 1. Introduction
 
@@ -21,7 +21,7 @@ Privacy-Policy
 
 1.5 You decide which pet information, photos, documents, and notes to enter or import. Only provide information you are entitled to use, especially when a record includes another person's information.
 
-1.6 The core functions work offline and require no Pet Passport account. Recording a care or veterinary expense saves the amount and currency you enter without initiating a payment.
+1.6 The core functions work offline and require no Pet Passport account. You can record veterinary and other supported health expenses for your own reference.
 
 ## 2. Information and Data We Process
 
@@ -31,19 +31,19 @@ Privacy-Policy
 
 You may enter a pet's name, species, breed, exact or estimated birth date, date you met, photo, care status, and, where applicable, passing date. The App uses these details to display the pet's passport and, when enabled, features such as days together and memorial views.
 
-The App stores the schedules you create, including times, repeats, optional medication course dates, pauses, and any completions, skips, or historical entries you record. These entries are linked to the relevant pet and scheduled occurrence.
+The App stores the schedules you create, including one or more times, repeat settings, notes, pauses, and any completions, skips, or historical entries you record. Earlier care records may also contain medication course dates. Schedule entries are linked to the relevant pet and scheduled occurrence. Saved task names can be reused across pet profiles on the same device. Removing a name from the suggestion list removes that shortcut.
 
 ### Health Records, Attachments, and Memories
 
 You may record veterinary visits, vaccinations, medications, weight, and observations. Details can include clinic and veterinarian names, original notes, follow-up dates, and any expense you enter. Where supported, you may add photos or files to a health record. These attachments are kept separate from the pet's everyday album.
 
-You may save photos, diary entries, milestones, memorial notes, and private letters through the features available in your version. When you import and save a photo, a copy is stored in the App's private storage. Some photos are resized for storage or display.
+You may organize photos into categories and save milestones, memorial notes, and private letters through the features available in your version. Earlier records may also contain diary entries. When you import and save a photo, a copy is stored in the App's private storage. Some photos are resized for storage or display. The App uses the photos you select for a card to create its preview and export on your device.
 
 Health records, letters, and imported files may contain another person's name, contact details, an address, or embedded information. Review the content before retaining, exporting, or sharing it.
 
 ### Recorded Expenses, Reminders, and Home Screen Widgets
 
-Care and veterinary expenses use the amounts and currencies you enter. Pet Passport may group expenses by currency. It does not obtain payment records from your clinic, bank, or insurer.
+Pet Passport displays recorded expense amounts with the $ symbol. Earlier expense records and backups may still contain the currency information saved with them. The App uses the amounts you enter for record keeping.
 
 Reminders are enabled by choice for individual care tasks. Pet Passport uses Android to schedule them. A notification may show your pet's name and the task name. You can also choose to place a widget on your home screen that shows information such as a pet name, days together, today's care count, or a selected photo.
 
@@ -51,23 +51,23 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 (i) **Pet Profile Information:** Pet names, species, breeds, dates, care status, and profile photos you provide or select.
 
-(ii) **Care Schedules and History:** Task names, repeats, times, course dates, pauses, completion dates, skips, and historical entries you create.
+(ii) **Care Schedules and History:** Saved task names, repeats, times, notes, course dates in older records, pauses, completion dates, skips, and historical entries.
 
 (iii) **Veterinary and Health Information:** Clinic and veterinarian names, visit reasons, vaccination records, medication and dosing notes, weight, observations, and follow-up dates you enter.
 
 (iv) **Photo, File, and Attachment Information:** Selected content, saved copies, and local identifiers or integrity hashes used to link or validate files.
 
-(v) **Memories, Letters, and Sharing Fields:** Album photos, diary entries, milestones, memorial content, private letters, and optional information you enter or select for a shareable card.
+(v) **Memories, Letters, and Sharing Fields:** Album categories, photos, diary entries, milestones, memorial content, private letters, and information you select for a shareable card or include in a report export.
 
-(vi) **Expenses, Reminders, and Widget Information:** Amounts and currencies you enter, reminder selections and timing, and the pets or photos you assign to home screen widgets.
+(vi) **Expenses, Reminders, and Widget Information:** Recorded amounts, currency information retained in older records, reminder selections and timing, and pets or photos assigned to home screen widgets.
 
 (vii) **App Preferences and Local Technical Information:** Language, units, appearance, selected pet, and local information used for storing records, scheduling reminders, or checking file integrity.
 
-(viii) **Backup and Restore Data:** Records, media, and supported preferences in backups you choose to create. A full backup can contain private letters and health attachments. A single-pet backup is scoped to the selected pet and can include private health photos if you select that option.
+(viii) **Backup and Restore Data:** Records for all pets, care name suggestions, album categories, media, private letters, health attachments, and supported preferences in a full backup you choose to create or restore.
 
 (ix) **File Access and Temporary Data:** File references selected through Android and temporary files created to preview, import, verify, export, or share content.
 
-(x) **Customer Service and Feedback Information:** The message you enter in the App's Contact Us form, the email address if you choose to provide it, and any information you send to us directly by email. Formspree may also process connection and anti-abuse information.
+(x) **Customer Service and Feedback Information:** The required message you enter in the App's Contact Us form, the optional email address you may enter, and any information you send to us directly by email. Formspree may also process connection and anti-abuse information.
 
 (xi) **Purchase Information:** In versions with enabled Google Play purchases, the App may handle product identifiers, purchase tokens, transaction or acknowledgment status, and local Pro entitlement information.
 
@@ -99,7 +99,7 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 (i) Creating and displaying pet profiles, date information, and care status;
 
-(ii) Scheduling and recording day-to-day care tasks and medication courses;
+(ii) Scheduling and recording day-to-day care tasks and their history;
 
 (iii) Maintaining health history, measurements, veterinary records, and observations;
 
@@ -109,9 +109,9 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 (vi) Displaying saved values, original veterinary notes, and other information you enter;
 
-(vii) Creating memories, memorial views, or shareable cards when you choose to use them;
+(vii) Creating memories, memorial views, shareable cards, and passport or care PDFs when you choose to use them;
 
-(viii) Saving care or veterinary expenses and maintaining separate totals by currency;
+(viii) Saving supported expense records and displaying amounts and totals;
 
 (ix) Providing the record views and filters available in your version;
 
@@ -137,15 +137,17 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 4.2 Pet Passport does not operate an account-based service to automatically store, recover, or synchronize your local records.
 
-4.3 Local records and saved files are retained until you remove them using an available deletion feature or clear the App's storage. Changing a pet's care status preserves its existing history.
+4.3 Local records and saved files are retained until you remove them using an available deletion feature or clear the App's storage. Deleting an album category removes its photo entries. The App removes the saved photo file when its remaining album and health record references have been removed. Photos placed in Trash by an earlier version may remain in private storage until their retention period expires and the App runs its cleanup.
 
 4.4 Rehoming a pet or moving it to Rainbow Bridge preserves its records and memories. Files you previously exported or shared remain under the control of their respective holders.
 
 4.5 Use the deletion controls available in your version to remove particular items. To remove all local Pet Passport data, clear the App's storage in Android settings. Copies in your gallery, external storage, or a third-party service need to be managed where they are stored.
 
-4.6 Backups may contain private records, photos, and letters. The current ZIP export is unencrypted. Choose a destination you control. The available merge function verifies the archive and adds compatible records. A copy you already exported remains separate from your working records.
+4.6 The App creates a full, unencrypted ZIP backup at the location you choose. It may contain private records, photos, letters, health attachments, and supported preferences. Original photo files retained in the App may carry camera metadata, such as capture dates or location. Backups may also contain photos placed in Trash by an earlier version. Use a destination you control. If a supported full backup from an earlier version is password protected, the App processes the password you provide on your device to open it.
 
-4.7 Private App storage uses Android's application isolation. Keep your device and exported files protected, particularly when they contain contact details, health attachments, or private letters.
+When you confirm restoration of a verified full backup, the App replaces its active records and attachments with the contents of the backup. Before switching, the App creates and checks a safety copy in private storage on your device. It keeps the latest verified safety copy for recovery and clears superseded copies and temporary files when it can confirm the active data. Clearing App storage through Android settings also removes these private copies. Android notification permissions and widget settings are managed on the destination device. Previously exported files are managed at the destinations where you saved or shared them.
+
+4.7 Private App storage uses Android's application isolation. The App may keep a temporary copy of a PDF or image in its private cache to make it available through Android sharing. Keep your device and exported files protected, particularly when they contain contact details, health attachments, or private letters.
 
 4.8 When you select a file from a cloud drive, save an export there, or share it with another app, that provider may store or sync the selected copy according to its policies and settings.
 
@@ -169,15 +171,15 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 (i) **Formspree and Support Email Services:** When you press Send in the App's Contact Us form, your message and any email address you enter are transmitted over HTTPS to Formspree so KAI_Q Studio can handle your request. An empty email field is omitted. The App does not automatically include pet records, photos, health attachments, diagnostics, or device identifiers. The relevant email services handle information you send directly by email. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
-(ii) **Google Play:** Google processes store activity, eligible purchases, restorations, and refunds under its applicable privacy practices. The App does not send pet records or files as purchase-verification content. [Google Privacy Policy](https://policies.google.com/privacy)
+(ii) **Google Play:** Rate App opens the App's public Google Play listing. Google handles any rating or review you choose to submit, as well as store activity, eligible purchases, restorations, and refunds, under its applicable privacy practices. [Google Privacy Policy](https://policies.google.com/privacy)
 
-(iii) **User-Initiated File Access:** A file provider, receiving application, or person you choose may receive the content in the file you select, including details you added to a card or opted to include in a backup. The recipient may keep or upload its own copy.
+(iii) **User-Initiated File Access:** A file provider, receiving application, or person you choose may receive a copy of your export. Passport PDFs can include profile details, photos, health records, and milestones. Care PDFs can include schedules, notes, and care history. Cards and full ZIP backups can also contain the information described in this Policy. The App generates these exports on your device. The recipient may keep or upload its own copy.
 
 (iv) **External Websites and Services:** Opening our website, a policy page, the Telegram channel, or an external store link may disclose connection information to the destination and its host. The service handles any information you choose to enter there.
 
 (v) **App Update Services:** If update checks are enabled, the App reads our public GitHub version file. The requested file may identify the platform or release channel. This request does not include your installed App version, pet records, photos, attachments, letters, or support messages. GitHub may process ordinary connection information as described in its privacy statement. [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
-(vi) **Share App:** If a download link is configured, Share App passes the App introduction and download link to the destination you choose using the Android Sharesheet. It does not automatically attach pet records.
+(vi) **Share App:** Share App sends a preset App introduction and the same public Google Play listing URL used by Rate App to the destination you choose through the Android Sharesheet.
 
 5.3 We may disclose information under our control when legally required. Any such disclosure is limited to the information we hold and are required or permitted to provide under applicable law.
 
@@ -269,7 +271,7 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 (ii) **Health Records and Attachments:** Veterinary visits, vaccination records, weight, observations, and supported health attachments.
 
-(iii) **Memories and Recorded Costs:** Album and memorial features, and care or veterinary expense records grouped by currency.
+(iii) **Memories and Recorded Costs:** Album and memorial features, and supported expense records.
 
 (iv) **Appearance and Language:** Available themes, languages, and unit preferences.
 
@@ -281,9 +283,9 @@ The features available in your installed version determine what you can use.
 
 8.5 Google Play processes payments and refunds for enabled purchases. We do not ask you to give us your card number, bank password, or Google account password.
 
-8.6 The App may retrieve product details, check purchase or acknowledgment status, and restore your entitlement when the purchase service is enabled.
+8.6 The App may retrieve product details, check purchase or acknowledgment status, and restore your entitlement when the purchase service is enabled. With Google Play billing configured, ownership checks may run when you open the App, return to it, or receive a purchase update. The App verifies returned purchase receipts on your device.
 
-8.7 The App may retain a local record of your last verified entitlement for offline use. A later successful store check may update that entitlement after a refund or other change.
+8.7 The App may retain a local record of your last verified entitlement for offline use. The local record stores the App identifier, product identifier, and entitlement status. Purchase tokens and receipts are handled in memory when needed for verification or acknowledgment. A later successful store check may update the entitlement after a refund or other change.
 
 8.8 Pet backups cannot establish purchase ownership. Restore purchases through the purchase channel offered by the App.
 
@@ -315,7 +317,7 @@ The features available in your installed version determine what you can use.
 
 10.4 Editing a field does not change the content of a separately saved photo, attachment, or previously exported file.
 
-10.5 Expenses reflect amounts you record. The App summarizes costs by currency and does not make payments or verify them with external parties.
+10.5 Expense amounts and totals reflect the amounts you record. A total is shown for records that use a single currency. The $ symbol is used for display.
 
 10.6 Care records and reminders help you keep track of tasks you enter. Delivery depends on Android permissions and device settings. Check the original instructions or confirmed appointment details when timing matters.
 
