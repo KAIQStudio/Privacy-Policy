@@ -5,7 +5,7 @@ Privacy-Policy
 
 # Buy Later Privacy Policy
 
-**Last Updated: December 1, 2026**
+**Last Updated: December 2, 2026**
 
 ## 1. Introduction
 
@@ -55,7 +55,7 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 (iii) Calculating cooling-off periods, scheduling local reminders, and updating the home screen widgets you add.
 
-(iv) Creating exports, validating a selected backup, and restoring data after your confirmation.
+(iv) Creating exports and validating the ZIP backup you select. If it is valid, it replaces your current items and the settings included in the backup.
 
 (v) Checking Pro entitlements in versions with Google Play purchasing and responding to requests you send us.
 
@@ -65,11 +65,11 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 ## 4. Data Storage and Security
 
-4.1 Buy Later uses Android's application storage controls to limit access to private App data. KAIQStudio does not operate a cloud account or synchronization service for these records. Android system backups and device transfers depend on your device settings and the backup rules that apply to your App version.
+4.1 Buy Later uses Android's application storage controls to limit access to private App data. KAIQStudio does not operate a cloud account or synchronization service for these records. The App's backup rules exclude its private data from Android cloud backup and supported device transfers. You can move your records by exporting a ZIP backup and choosing where to save it.
 
 4.2 Local records remain available for as long as you keep them in the App. Purchased, abandoned, and archived items remain in your history. Permanently deleting an item removes its record, history, and photo copy from the working data and cancels its associated reminder.
 
-4.3 The App validates a selected ZIP before restoring it. Before a full replacement, it creates a local recovery copy so it can recover if the restore fails. Older backups and recovery copies may still contain data you have since deleted from the working list.
+4.3 The App validates a selected ZIP before restoring it. Before replacing your records, it saves a recovery copy of the previous data in the App's private storage. The App keeps one internal recovery copy and replaces it before the next full restore. Clearing the App’s local storage in Android settings also removes this copy. This copy and ZIP files you have saved elsewhere may contain data you have since deleted from the working list.
 
 4.4 Clearing the App's storage in Android removes its working data and private recovery copies on that device. Uninstalling the App may also remove local data. Files saved outside the App, copies held by recipients, and Google Play transaction records are managed separately.
 
@@ -83,7 +83,7 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 (ii) **Sharing a Storefront Image:** Buy Later generates the PNG on your device. It can show the storefront photo and the item name, price, or cooling-off time you select in the preview. The App excludes item notes and links from the image. You can save the image to your photo library or send it to a recipient or app through Android's sharing controls.
 
-(iii) **Saving or Sharing a File:** A file provider, cloud storage service, or recipient you choose may read, retain, or synchronize a ZIP, CSV, or PNG under its own practices. You choose the destination for your exports.
+(iii) **Saving or Sharing a File:** A file provider, cloud storage service, or recipient you choose may read, retain, or synchronize a ZIP, CSV, PDF, or PNG under its own practices. You choose the destination for your exports.
 
 (iv) **Contacting Us:** The support form sends the message and optional reply address to Formspree after you submit it. It does not automatically attach item records, photos, diagnostics, or device identifiers. For direct email, the services involved in delivery and response may process your address, message, and any attachments you include.
 
@@ -133,7 +133,7 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 8.3 Pro removes the active-item limit and lets you hide the Buy Later mark and name from shared images. Data export, restore, and deletion are available to Free and Pro users. A refund or entitlement change does not delete your existing records.
 
-8.4 **Optional Google Play Reviews:** Buy Later uses local information about completed shopping decisions to decide when to request a review. It may request a review at most twice, at least 90 days apart. You can stop future prompts. Review requests do not send the item, price, notes, or photos to Google. Google Play controls whether its review interface appears and receives the star rating or written review you choose to submit. Reviews may be public on Google Play. Feedback you submit through a closed test may be shared privately with us instead. The App does not receive confirmation of whether you submitted a review. [Google Play In-App Reviews](https://developer.android.com/guide/playcore/in-app-review)
+8.4 **Optional Google Play Reviews:** Buy Later checks locally whether a cooling reminder was sent for an item and whether you made a decision on that item. It asks Google Play for an in-app review at most once. Review requests do not send the item, price, notes, or photos to Google. Google Play controls whether its review interface appears and receives the star rating or written review you choose to submit. Reviews may be public on Google Play. Feedback you submit through a closed test may be shared privately with us instead. The App does not receive confirmation of whether you submitted a review. [Google Play In-App Reviews](https://developer.android.com/guide/playcore/in-app-review)
 
 ## 9. Children's Privacy
 
@@ -145,7 +145,7 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 10.1 Marking an item as purchased records a decision in your history. Payments for items on your list take place through the seller or service you choose.
 
-10.2 ZIP is the format used to restore App data. A CSV export is a readable copy of your list or history. A PNG is a shareable image. Anyone with access to an exported file may be able to see the information it contains.
+10.2 ZIP is the format used to restore App data. CSV and PDF exports are readable copies of your list or history. Selecting a valid ZIP replaces your current items and the settings contained in the backup. A PNG is a shareable image. Anyone with access to an exported file may be able to see the information it contains.
 
 10.3 The App's photo copy is separate from the source in your photo library. Deleting the photo from your library can leave the copy inside Buy Later. If you share, back up, or save a separate copy, manage that copy at the location where you saved or sent it.
 
