@@ -1,19 +1,18 @@
-
 ---
 title: Privacy-Policy
 ---
 
 <div style="color: #0969da; font-size: 32px; font-weight: 600; line-height: 1.25; margin-bottom: 24px;">Privacy-Policy</div>
 
-# VaultX Privacy Policy
+# VaultX: Text Encrypted Vault — Privacy Policy
 
-**Last Updated: December 1, 2026**
+**Last Updated: December 11, 2026**
 
 ## 1. Introduction
 
 1.1 "VaultX" (hereinafter referred to as "this App") is a local text encryption and privacy tool designed to help users encrypt, decrypt, organize, and manage private or sensitive text on their devices. We are committed to protecting user privacy and minimizing the collection and processing of personal information.
 
-1.2 This Privacy Policy explains how this App handles information, how data is stored and protected, and what choices and rights are available to you when using this App.
+1.2 This Privacy Policy applies to VaultX: Text Encrypted Vault, provided by KAI_Q Studio, on Android and iOS. It explains how this App handles information, how data is stored and protected, and what choices and rights are available to you. Features, device authentication methods, and app store services may differ by platform and App version; descriptions of optional features apply when those features are available and used.
 
 1.3 By using this App, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with this Policy, please discontinue use of the App.
 
@@ -126,6 +125,8 @@ The following types of information or data may be processed when you use the App
 
 **Google Play:** On Android, Google Play may be used for App distribution, updates, and processing the optional one-time VaultX PRO purchase. Payment and transaction processing are handled by Google Play. VaultX does not directly collect or store your payment card number, banking credentials, or Google account password.
 
+**Apple App Store:** On iOS, Apple handles App Store distribution and the optional one-time VaultX PRO purchase through its In-App Purchase system. Purchase, restoration, and entitlement checks may involve transaction information supplied by Apple. VaultX does not receive your payment card number, banking credentials, or Apple Account password from this purchase flow. Apple processes information under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+
 **Telegram:** VaultX provides an external link to the official KAI_Q Studio Telegram channel. Accessing or joining the Telegram channel is entirely optional and is not required to use VaultX.
 
 8.2 When you choose to open the KAI_Q Studio Telegram channel, the link is handled by your device through the Telegram application or an external web browser, depending on your device configuration. Telegram is not embedded within VaultX.
@@ -150,13 +151,13 @@ The following types of information or data may be processed when you use the App
 
 ## 9. In-App Purchases
 
-9.1 VaultX offers an optional one-time purchase to unlock PRO features. This is not a recurring subscription unless otherwise clearly stated by the applicable app store at the time of purchase.
+9.1 VaultX offers an optional one-time purchase to unlock PRO features. The iOS product, VaultX Pro Lifetime (product ID: `vaultx_pro_lifetime`), is a non-consumable In-App Purchase, not an auto-renewing subscription. Current prices are displayed by the applicable app store before you confirm a purchase.
 
 9.2 Purchases are processed through the authorized payment system of the applicable app store. We do not directly process or store your payment card details, banking credentials, or app store account password.
 
 9.3 Purchase restoration, refunds, and transaction management are subject to the policies and technical capabilities of the applicable app store.
 
-9.4 When supported, VaultX may verify or restore your PRO entitlement through the applicable app store.
+9.4 When supported, VaultX may verify or restore your PRO entitlement through the applicable app store. Purchase restoration depends on the relevant store account and transaction status; deleting local vault data does not itself cancel, refund, or erase the store's purchase records.
 
 ## 10. User Choices and Rights
 
