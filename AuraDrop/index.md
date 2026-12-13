@@ -1,12 +1,12 @@
 # Mood & Emotion Journal Privacy Policy
 
-**Last Updated: December 1, 2026**
+**Last Updated: December 13, 2026**
 
 ## 1. Introduction
 
 1.1 "Mood & Emotion Journal" (hereinafter referred to as "this App") is a wellness application designed for emotional relief, positive energy journaling, and personal reflection. We are committed to protecting user privacy and minimizing the collection and processing of personal information.
 
-1.2 This Privacy Policy explains how this App processes, stores, protects, and, where applicable, transmits information when you use Mood & Emotion Journal.
+1.2 This Privacy Policy applies to Mood & Emotion Journal on Android and iOS. It explains how the App processes, stores, protects, and, where applicable, transmits information. Some features and service providers depend on your platform.
 
 1.3 By using this App, you acknowledge that you have read and understood this Privacy Policy. If you do not agree with this Policy, please discontinue use of the App.
 
@@ -43,7 +43,7 @@ Negative Energy content is not intended to become part of your permanent persona
 
 (iv) **Customer Service and Feedback Information:** When you choose to submit the in-app support form, we receive your required message and any email address you choose to provide through Formspree. If you provide an email address, we may use it to reply.
 
-(v) **Purchase Information:** If you choose to purchase the optional Mood & Emotion Journal PRO upgrade, Google Play processes the payment transaction. Mood & Emotion Journal may receive information necessary to determine whether the PRO entitlement has been purchased or restored. We do not directly collect or store your payment card number, banking credentials, or Google account password.
+(v) **Purchase Information:** If you choose to purchase the optional Mood & Emotion Journal PRO upgrade, Google Play processes the transaction on Android and Apple processes it through the App Store on iOS. The App uses the purchase and entitlement information made available by the relevant store to determine whether PRO has been purchased or restored. We do not directly collect or store your payment card number, banking credentials, or store account password.
 
 (vi) **Version Check Information:** On Android, the App requests the latest release information from GitHub Pages. The request includes the App platform (Android) and release environment (production). GitHub receives your IP address as part of the connection. The App compares the installed version with the latest version on your device.
 
@@ -72,7 +72,7 @@ Negative Energy content is not intended to become part of your permanent persona
 
 (vi) Receiving and responding to customer service or feedback messages that you intentionally submit through Formspree;
 
-(vii) Verifying and restoring your Mood & Emotion Journal PRO purchase status through Google Play;
+(vii) Verifying and restoring your Mood & Emotion Journal PRO purchase status through Google Play on Android or Apple StoreKit on iOS;
 
 (viii) Maintaining the compatibility, security, and proper operation of the App.
 
@@ -91,7 +91,7 @@ Negative Energy content is not intended to become part of your permanent persona
 
 4.3 Mood & Emotion Journal provides an encrypted backup and restore function for supported data. Exported backup data is protected using encryption mechanisms and is placed under your control once exported.
 
-4.4 Exported backup files are not automatically uploaded to servers operated by us. You are responsible for choosing where to store your exported backup files and for keeping them secure.
+4.4 Exported backup files are not automatically uploaded to servers operated by us. If you choose an external storage or sharing service for an exported file, that service handles the file under its own privacy practices. Keep your backup file and backup password secure. A password-protected backup needs the correct password to be restored.
 
 4.5 You may delete locally stored content through available App functions or remove the App's local data through your device settings. Uninstalling Mood & Emotion Journal may also remove locally stored Mood & Emotion Journal data.
 
@@ -106,7 +106,7 @@ Negative Energy content is not intended to become part of your permanent persona
 
 (i) **Formspree:** When you tap Submit, the App sends your message and any email address you provide to Formspree over HTTPS so we can handle your request. Formspree may also process your IP address and other standard connection information to operate and protect its service. Your saved journal entries, voice recordings, and backup files stay on your device during submission. Please leave out private journal entries, health information, passwords, and other sensitive information.
 
-(ii) **Google Play:** Google Play processes the optional Mood & Emotion Journal PRO purchase and related payment transactions. Google Play may also process information associated with purchase verification, restoration, refunds, and other transaction-related functions according to Google's own policies.
+(ii) **Google Play and the Apple App Store:** The applicable store processes the optional PRO purchase and related payment transactions. The store may also process information associated with purchase verification, restoration, refunds, fraud prevention, or other transaction-related functions under its own privacy practices. Using these purchase functions does not send your journal entries, voice recordings, or backup contents to the store.
 
 (iii) **External Services:** When you intentionally open an external link or service from Mood & Emotion Journal, such as the KAI_Q Studio Telegram channel, Privacy Policy page, Terms of Service page, or another external website, your interaction with that service is subject to the applicable third party's privacy practices.
 
@@ -154,6 +154,8 @@ Negative Energy content is not intended to become part of your permanent persona
 
 **Google Play:** On Android, Google Play is used for App distribution and may be used to process the optional one-time Mood & Emotion Journal PRO purchase. Payment and transaction processing are handled by Google Play. Mood & Emotion Journal does not directly collect or store your payment card number, banking credentials, or Google account password.
 
+**Apple App Store and StoreKit:** On iOS, the App Store handles distribution and payment for the optional one-time PRO purchase. StoreKit provides product, transaction, and entitlement information that the App uses to offer, unlock, and restore PRO. See [Apple’s Privacy Policy](https://www.apple.com/legal/privacy/).
+
 **GitHub Pages:** Hosts legal information and the Android release information used for version checks. GitHub's privacy practices apply to both types of requests. [GitHub Pages Data Collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection)
 
 **Telegram:** Mood & Emotion Journal provides an external link to the official KAI_Q Studio Telegram channel. Accessing or joining the Telegram channel is entirely optional and is not required to use Mood & Emotion Journal.
@@ -179,7 +181,7 @@ Negative Energy content is not intended to become part of your permanent persona
 
 7A.4 On Android, the App checks for a newer version once at startup. You can also check manually in Settings. The App requests release information from GitHub Pages over HTTPS with the platform and release environment as query parameters. The installed version is compared on your device. Journal entries, voice recordings, and backup contents stay on your device during the check. GitHub records and stores your IP address for security purposes under its own privacy practices.
 
-7A.5 Google Play and associated libraries may process purchase-related technical diagnostics, transaction status, and device or application technical information in connection with purchases and service reliability. Such processing is subject to the relevant Google services and their applicable policies. Mood & Emotion Journal does not receive your payment card number or banking credentials.
+7A.5 Google Play and Apple may process purchase-related transaction or technical information for payment processing, fraud prevention, and service reliability under their respective privacy practices. Store records are managed under the applicable provider’s retention practices. Mood & Emotion Journal does not receive your payment card number or banking credentials.
 
 ---
 
@@ -189,11 +191,11 @@ Negative Energy content is not intended to become part of your permanent persona
 
 8.2 Mood & Emotion Journal PRO is a one-time in-app purchase and is not a recurring subscription.
 
-8.3 The purchase is processed through Google Play. We do not directly process or store your payment card number, banking credentials, or Google account password.
+8.3 The purchase is processed by Google Play on Android and by Apple through the App Store on iOS. We do not directly process or store your payment card number, banking credentials, or store account password.
 
-8.4 Mood & Emotion Journal may communicate with Google Play as necessary to retrieve product information, initiate the purchase process, verify purchase status, acknowledge a completed purchase, or restore a previously purchased PRO entitlement.
+8.4 Mood & Emotion Journal uses the relevant store’s purchase services to retrieve product information, initiate or complete a purchase, verify purchase status, and restore a previously purchased PRO entitlement where supported.
 
-8.5 Purchase availability, payment processing, refunds, and other transaction-related matters may also be subject to Google Play's applicable terms and policies.
+8.5 Purchase availability, payment processing, refunds, and other transaction-related matters are subject to the applicable store’s terms and policies.
 
 
 ## 9. Children's Privacy
