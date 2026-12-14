@@ -5,7 +5,7 @@ title: LoopBillTracker Privacy Policy
 
 # LoopBillTracker Privacy Policy
 
-**Last Updated: December 1, 2026**
+**Last Updated: December 15, 2026**
 
 ## 1. About This Policy
 
@@ -25,11 +25,11 @@ Website: [https://kaiqstudio.com/projects/loopbilltracker](https://kaiqstudio.co
 
 ## 2. Local-First Operation
 
-LoopBillTracker stores and processes your bill records primarily on your device.
+LoopBillTracker stores and processes your bill records primarily on your device. On iOS, this includes bill amounts, due dates, payment history, and App preferences.
 
 You do not need to create a LoopBillTracker account to use the current App. We do not operate a cloud account or cloud synchronization service for your bill records, and the App does not automatically upload your bill database to us.
 
-Information may leave your device when an online function is used, when you choose a cloud-backed destination for an exported file, or when you submit information to a support channel or external service. These situations are explained below.
+Information may leave your device when an online function is used, when you choose a cloud-backed destination for an exported file, or when you submit information to a support channel or external service. Your operating system may also include App data in a device backup based on your settings. These situations are explained below.
 
 ## 3. Information the App Processes
 
@@ -74,6 +74,8 @@ Using this information locally does not mean that it is uploaded to us.
 
 Online requests also expose certain connection information to the service receiving the request, as described in Section 5.
 
+The iOS App has no separate analytics or crash-reporting service. Depending on your device settings, Apple may receive usage or diagnostic information through its own system services. Apple’s privacy policy applies to its handling of that information.
+
 ## 4. Why Information Is Used
 
 The App processes information to:
@@ -117,9 +119,9 @@ The destination service may receive connection information and process informati
 
 ### 5.3 Support Messages and Formspree
 
-If your version provides an in-app support form, the App sends your required message and your email address, if you choose to provide one, to Formspree over HTTPS when you submit the form.
+If your version provides an in-app support form, the App sends your message to Formspree over HTTPS only when you choose to submit the form. If you enter an email address for a reply, the App sends it with your message.
 
-Formspree stores form submissions for KAI_Q Studio, and a copy may be delivered to our support inbox. Formspree may also process technical information associated with the submission, such as IP address and request metadata, under its own privacy policy.
+Formspree stores submissions as support records for KAI_Q Studio and may send a notification or a copy to our support inbox so we can review your message and reply if you provided an email address. Formspree’s privacy policy applies to its handling of the submission.
 
 If you contact us by email, we and our email service providers process your email address, message, and any attachments you send.
 
@@ -139,6 +141,10 @@ App stores may process App downloads, updates, purchases, refunds, and purchase 
 If a supported PRO or lifetime-unlock purchase is available, the App may process the purchase status and identifiers needed to verify or restore the entitlement.
 
 Payment processing is handled by the applicable App store. We do not receive your full payment-card number, card security code, bank login credentials, or App store password through the App’s purchase process.
+
+On iOS, Apple processes payments, and the App uses Apple StoreKit for purchases and purchase restoration. The App uses StoreKit to determine your Pro entitlement on your device. It does not send receipts or transaction details to KAI_Q Studio servers.
+
+[Apple App Store & Privacy](https://www.apple.com/legal/privacy/data/en/app-store/)
 
 Purchase availability and terms are shown in the applicable App version and purchase screen.
 
@@ -176,6 +182,8 @@ Google Privacy Policy:
 ### 6.1 Notifications
 
 On supported Android versions, the App requests notification permission before it can display notifications that require that permission.
+
+On iOS, the App requests system notification permission and schedules bill reminders as local notifications on your device. The App does not send bill records or reminder content to a push notification server.
 
 The App uses notifications for bill reminders according to your settings. Depending on your settings and the device’s notification controls, a reminder may display bill-related information.
 
@@ -227,7 +235,7 @@ The App writes an exported backup to the destination you select through the syst
 
 The App does not automatically send the backup to a KAI_Q Studio server.
 
-If you select a cloud storage service or another external provider, the file may leave your device. That provider’s security, retention, sharing, and deletion settings apply to its copy.
+If you select a cloud storage service or another external provider, the file may leave your device. On iOS, this includes choosing iCloud Drive or another provider in the Files picker. That provider’s security, retention, sharing, and deletion settings apply to its copy.
 
 ### 7.4 Restore
 
@@ -248,6 +256,8 @@ You must separately delete backup copies from their storage locations, including
 The current Android App disables standard Android automatic backup through its App configuration.
 
 However, device manufacturers, operating-system versions, and device-transfer tools may handle migration differently. This setting does not guarantee that no external device-transfer mechanism can copy App data.
+
+If you enable iCloud Backup on iOS and allow LoopBillTracker data to be included, Apple may include your locally stored records and preferences in its device backup. Apple manages that backup according to your device and iCloud settings. Exporting a file to iCloud Drive through Files is a separate action you initiate. KAI_Q Studio does not receive the device backup or the exported file through either feature.
 
 Review your device’s backup and migration settings when transferring or disposing of a device.
 
