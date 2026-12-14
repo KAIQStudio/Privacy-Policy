@@ -1,11 +1,10 @@
-
 ---
 title: LoopBillTracker Privacy Policy
 ---
 
 # LoopBillTracker Privacy Policy
 
-**Last Updated: December 1, 2026**
+**Last Updated: December 14, 2026**
 
 ## 1. About This Policy
 
@@ -13,7 +12,7 @@ LoopBillTracker is developed and provided by **KAI_Q Studio** (“we,” “us,�
 
 LoopBillTracker (“the App”) helps you record bills, manage recurring bill cycles, track payment status, and receive reminders. This Privacy Policy explains what information the App processes, when information may leave your device, how information is retained, and the choices available to you.
 
-This Policy covers LoopBillTracker and the support and online services described below. Some features may depend on your App version, device, operating system, or distribution platform. A description of an optional feature does not mean that the feature is available in every version.
+This Policy covers the Android and iOS versions of LoopBillTracker and the support and online services described below. Some features may depend on your App version, device, operating system, or distribution platform. A description of an optional feature does not mean that the feature is available in every version.
 
 Reading this Policy does not replace any permission request or separate consent required by applicable law.
 
@@ -67,7 +66,7 @@ The App uses technical information needed for its functions, such as:
 - App version.
 - Device date, time, and time zone.
 - Language and appearance preferences.
-- Notification permission and notification-channel status.
+- Notification permission and notification settings, including notification channels on Android where applicable.
 - Operating-system capabilities needed for compatibility.
 
 Using this information locally does not mean that it is uploaded to us.
@@ -94,7 +93,7 @@ We do not use your bill records for advertising, cross-app tracking, or marketin
 
 ## 5. Network Connections and Third-Party Services
 
-### 5.1 App Update Checks
+### 5.1 Android App Update Checks
 
 On startup, the Android App automatically retrieves public version information over HTTPS from a KAI_Q Studio endpoint hosted on GitHub Pages.
 
@@ -136,16 +135,17 @@ Formspree Privacy Policy:
 
 App stores may process App downloads, updates, purchases, refunds, and purchase restoration under their own terms and privacy policies.
 
-If a supported PRO or lifetime-unlock purchase is available, the App may process the purchase status and identifiers needed to verify or restore the entitlement.
+Google Play handles purchases made in the Android version through Google Play. Apple handles purchases made in the iOS version through the App Store. Where offered, the App may process the product identifier, purchase or transaction identifier, and purchase status needed to activate, check, or restore Pro access. Subscription expiry or renewal status may also be used to determine whether access is active.
 
 Payment processing is handled by the applicable App store. We do not receive your full payment-card number, card security code, bank login credentials, or App store password through the App’s purchase process.
 
-Purchase availability and terms are shown in the applicable App version and purchase screen.
+Where offered, Pro can be purchased as an auto-renewing subscription or a one-time unlock. The purchase screen shows the options, price, and renewal terms that apply. Use the store account that made the purchase to manage or cancel a subscription, request a refund, or restore an eligible purchase. Deleting the App does not cancel a store subscription.
 
 Google Privacy Policy:  
 [https://policies.google.com/privacy](https://policies.google.com/privacy)
 
-If you use a version distributed through another platform, that platform’s privacy policy also applies to its services.
+Apple App Store & Privacy:  
+[https://www.apple.com/legal/privacy/data/en/app-store/](https://www.apple.com/legal/privacy/data/en/app-store/)
 
 ### 5.5 Telegram and Other External Channels
 
@@ -158,28 +158,32 @@ Information you voluntarily post or send through Telegram is processed under Tel
 Telegram Privacy Policy:  
 [https://telegram.org/privacy](https://telegram.org/privacy)
 
-### 5.6 Google Play Billing and SDK Diagnostics
+### 5.6 Android: Google Play Billing and SDK Diagnostics
 
-The Android App includes the Google Play Billing library and its supporting Google DataTransport components. The initial non-purchasing testing release does not enable the purchase action, but the App may still connect to Google Play to read store availability, product information, and purchase ownership status. Disabling the purchase action does not disable these store connections.
+The Android App includes the Google Play Billing library and its supporting Google DataTransport components. The Android App may connect to Google Play to check store availability, retrieve product information, and check purchase ownership. These connections can occur even when you do not buy anything.
 
 These SDKs can process operational and diagnostic events related to the store connection and API requests, including success or error information, App and SDK versions, and technical device and connection information. Supporting transport components can include device model and operating-system build information, language and country settings, time-zone offset, network type, and App version with diagnostic events. Events may be queued on the device and transmitted to Google over an encrypted connection. Receiving services also receive connection information needed to handle the request, such as an IP address.
 
 We do not attach your local bill database, bill notes, backup files, bank credentials, or support-form message to these diagnostic events. These SDK connections are separate from any support message you choose to submit. Google processes the information under its applicable service terms and privacy policy.
 
-If a later version enables purchase verification, the App may process the purchase identifiers and verification information needed for that feature. Availability and the applicable disclosures must be checked in that version; the initial testing release is not a claim that purchase verification has already been deployed.
+Where a version uses purchase verification, the relevant purchase identifier or token and verification status may be processed to confirm, maintain, or restore access. This is separate from the Android App’s local bill records.
 
 Google Privacy Policy:  
 [https://policies.google.com/privacy](https://policies.google.com/privacy)
+
+### 5.7 iOS: Apple StoreKit
+
+When in-app purchases are available, the iOS App uses Apple’s StoreKit to request product information, check or restore access, and handle transactions. Apple may process store account, device, and transaction information as described in Apple App Store & Privacy. The iOS App uses the resulting purchase information to determine access to Pro. StoreKit does not require the App to send your bill records, bill notes, or exported backups to Apple as part of a purchase.
 
 ## 6. Permissions and Device Capabilities
 
 ### 6.1 Notifications
 
-On supported Android versions, the App requests notification permission before it can display notifications that require that permission.
+On iOS and supported Android versions, the App requests notification permission before it can display reminders that require authorization.
 
 The App uses notifications for bill reminders according to your settings. Depending on your settings and the device’s notification controls, a reminder may display bill-related information.
 
-You can manage notification permission, notification channels, and lock-screen visibility in your device settings.
+You can manage notification permission and lock-screen previews in your device settings. Android may also let you adjust individual notification channels.
 
 Denying or disabling notifications prevents affected reminders from being displayed, but does not prevent you from viewing or editing your bill records.
 
@@ -215,7 +219,7 @@ A backup may therefore contain personal or sensitive financial information.
 
 ### 7.2 Backup Encryption
 
-Backup files exported by the current App are JSON files and are **not encrypted or password-protected by LoopBillTracker**.
+Where the App offers JSON backup export, those files are **not encrypted or password-protected by LoopBillTracker**.
 
 Anyone who obtains a readable copy of a backup file may be able to read its contents.
 
@@ -247,7 +251,9 @@ You must separately delete backup copies from their storage locations, including
 
 The current Android App disables standard Android automatic backup through its App configuration.
 
-However, device manufacturers, operating-system versions, and device-transfer tools may handle migration differently. This setting does not guarantee that no external device-transfer mechanism can copy App data.
+On iOS, Apple’s device backup or transfer features, such as iCloud Backup, may include eligible App data depending on your settings and the operating system. These features are separate from the App’s manual export and are not a KAI_Q Studio cloud synchronization service.
+
+Device manufacturers, operating-system versions, and device-transfer tools may handle migration differently. The Android setting does not guarantee that no external device-transfer mechanism can copy App data.
 
 Review your device’s backup and migration settings when transferring or disposing of a device.
 
@@ -259,7 +265,7 @@ The App’s storage protection depends in part on your device security, screen l
 
 We do not claim that the current App database has a separate App-managed encryption layer. Exported backup files are subject to the limitations described in Section 7.
 
-The App uses HTTPS for its update-information request.
+The Android App uses HTTPS for its update-information request.
 
 No storage system, device, or transmission method can guarantee absolute security. Protect your device, keep its software updated, and avoid sharing sensitive backup files through unsecured channels.
 
@@ -287,7 +293,7 @@ Local records remain on your device until you delete them, clear the App’s sto
 
 Some records may be retained as payment or cycle history when required by the App’s record-management behavior. Archiving a record is not the same as permanently deleting all associated data.
 
-Clearing App storage removes locally stored App data, subject to operating-system behavior. It does not delete external backups or information held by external services.
+On Android, clearing App storage can remove local App data. On iOS, deleting the App (as distinct from offloading it) can remove the App’s local data, subject to operating-system behavior. These steps do not delete exported backups, previously created device backups, or records held by external services.
 
 ### 10.2 Support Information
 
@@ -313,7 +319,7 @@ Depending on your App version and applicable law, you can:
 - Use available delete or archive functions.
 - Change reminder and notification settings.
 - Export and restore supported data.
-- Clear local App storage through device settings.
+- Remove local App data using the platform’s storage or deletion controls.
 - Delete exported backups from the locations where you stored them.
 - Choose whether to submit a support request or open an external link.
 
