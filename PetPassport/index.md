@@ -5,7 +5,7 @@ Privacy-Policy
 
 # Pet Passport Privacy Policy
 
-**Last Updated: December 9, 2026**
+**Last Updated: December 15, 2026**
 
 ## 1. Introduction
 
@@ -22,6 +22,16 @@ Privacy-Policy
 1.5 You decide which pet information, photos, documents, and notes to enter or import. Only provide information you are entitled to use, especially when a record includes another person's information.
 
 1.6 The core functions work offline and require no Pet Passport account. You can record veterinary and other supported health expenses for your own reference.
+
+### Android and iOS privacy details
+
+This policy applies to the Android and iOS versions of the App. Features that use Google Play apply to Android. Features that use the Apple App Store or StoreKit apply to iOS. Features and services apply when available in your version.
+
+On iOS, pet profiles, care history, health records, private letters and selected media are stored locally. Photos or files are accessed when you choose them through the applicable system controls. Authorized care reminders are scheduled on the device and selected pet details may appear in a Home Screen widget you add. You choose where to save or share exports. The iOS app supports password-protected full backups where available. Google Play and Android Sharesheet references below apply to Android.
+
+For enabled iOS purchases, Apple processes payment and refunds through the App Store. The App uses StoreKit product and transaction information to show prices and check, restore, or revoke Pro access as appropriate. We do not receive your payment card number or App Store password. Refer to the [Apple Privacy Policy](https://www.apple.com/legal/privacy/) for Apple’s processing. Where an iOS update check is offered, the App obtains public version information from the configured service and compares it on the device. The service may process ordinary connection information such as IP address and request time. An update request does not include your private App records.
+
+You can decline optional permissions or revoke them in your device settings. You can manage or delete data held on your device using the App and device controls. For information sent to KAI_Q Studio, email [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com) to request access, correction, deletion, or withdrawal of consent where available. We retain support messages and any optional reply address for as long as reasonably necessary to respond, follow up, maintain security, or meet applicable legal obligations. Formspree and our email providers handle submissions and delivery subject to their applicable practices. Copies managed by a store, file provider, or recipient are managed separately.
 
 ## 2. Information and Data We Process
 
@@ -253,15 +263,15 @@ When you confirm restoration of a verified full backup, the App replaces its act
 
 7.4 Before transferring a sensitive record, review what will be sent and the destination's handling practices. The receiving service may retain its copy independently of the App.
 
-7.5 This Policy describes the Android version. If a version for another platform introduces different data practices, we will update the applicable policy before those practices apply.
+7.5 This Policy describes the Android and iOS versions. Platform-specific features and services are described where their data practices differ.
 
 7.6 We are responsible for our handling of information and the providers we configure for our services, as required by applicable law. Independent providers handle information you give directly to them under their own policies.
 
 ## 8. Pet Passport Pro and In-App Purchases
 
-8.1 Pet Passport Pro is designed as an optional one-time purchase that removes the App's active-pet limit. Buying and restoring Pro are available only in versions with the required Google Play configuration.
+8.1 Pet Passport Pro is designed as an optional one-time purchase that removes the App's active-pet limit. Buying and restoring Pro are available only in versions with the applicable Google Play Billing or Apple StoreKit configuration.
 
-8.2 The Pro product is designed as a non-consumable, one-time purchase subject to Google Play's transaction status and applicable terms.
+8.2 The Pro product is designed as a non-consumable, one-time purchase subject to the applicable store’s transaction status and terms.
 
 8.3 Free supports one active pet. Rehomed pets and pets in Rainbow Bridge retain their data and do not count toward the active-pet allowance.
 
