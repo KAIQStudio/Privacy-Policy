@@ -1,11 +1,10 @@
-
 ---
 Privacy-Policy
 ---
 
 # Expiry Tracker Privacy Policy
 
-**Last Updated: November 30, 2026**
+**Last Updated: December 15, 2026**
 
 ## 1. Introduction
 
@@ -21,7 +20,17 @@ Privacy-Policy
 
 1.5 You choose the information you enter and the photos you attach. If a photo shows a passport, medicine label, or another person’s information, consider whether those details are necessary for your records.
 
-1.6 Core item management works offline and requires no account with KAI_Q Studio. The Android App described here has no in-app purchase or subscription.
+1.6 Core item management works offline and requires no account with KAI_Q Studio. Where available, Google Play or the Apple App Store handles the optional one-time Pro purchase for its platform.
+
+### Android and iOS privacy details
+
+This policy applies to the Android and iOS versions of the App. Features that use Google Play apply to Android. Features that use the Apple App Store or StoreKit apply to iOS. Features and services apply when available in your version.
+
+On iOS, the App stores item names, dates, selected photos, and category settings on the device. If you authorize notifications, expiry alerts are scheduled on the device. The App uses the system photo picker or camera for the photo you choose and the system file picker for the backup destination or restore file you select. Google Play-specific purchase and update details in this policy describe Android.
+
+For enabled iOS purchases, Apple processes payment and refunds through the App Store. The App uses StoreKit product and transaction information to show prices and check, restore, or revoke Pro access as appropriate. We do not receive your payment card number or App Store password. Refer to the [Apple Privacy Policy](https://www.apple.com/legal/privacy/) for Apple’s processing. Where an iOS update check is offered, the App obtains public version information from the configured service and compares it on the device. The service may process ordinary connection information such as IP address and request time. An update request does not include your private App records.
+
+You can decline optional permissions or revoke them in your device settings. You can manage or delete data held on your device using the App and device controls. For information sent to KAI_Q Studio, email [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com) to request access, correction, deletion, or withdrawal of consent where available. We retain support messages and any optional reply address for as long as reasonably necessary to respond, follow up, maintain security, or meet applicable legal obligations. Formspree and our email providers handle submissions and delivery subject to their applicable practices. Copies managed by a store, file provider, or recipient are managed separately.
 
 ## 2. Information and Data We Process
 
@@ -55,13 +64,13 @@ The App stores your selected reminder days and reminder time. New items default 
 
 (vii) **App Preferences and Local Technical Information** include language, available screen and sorting state, notification permission choices, and local scheduling and delivery identifiers used to avoid duplicate reminders.
 
-(viii) **Backup and Restore Availability** is limited to the Android storage configuration explained in Section 4. User export, import, and backup restoration are outside the current feature set.
+(viii) **Backup and Restore Information** includes the items, categories, expiry dates, reminder choices, archive status, and attached photos you choose to export or restore in an Expiry Tracker ZIP file.
 
 (ix) **Temporary Image Files** include camera captures and image copies awaiting save or cleanup. An interruption can leave an unreferenced file pending later cleanup.
 
-(x) **Customer Service and Feedback Information** is what you intentionally send by email or, when available, through the external support form. It can include your message, your reply address if provided, and anything else you include yourself.
+(x) **Customer Service and Feedback Information** is what you intentionally send by email or through the App’s Contact Us form. It includes your message and your reply address if you provide one.
 
-(xi) **Purchase Information** is outside this version’s data processing because in-app purchases, subscriptions, and purchase restoration are inactive.
+(xi) **Purchase Information** includes the Google Play product ID, purchase status, purchase signature, token used to acknowledge a purchase, and the last verified Pro entitlement stored on the device.
 
 (xii) **Update Check Information** includes version information fetched over HTTPS when an update endpoint is configured. The service may receive connection information such as your IP address, request headers, and request time. The App compares versions locally and keeps update prompt counts on your device. Item records and photos stay on the device.
 
@@ -77,7 +86,7 @@ The App stores your selected reminder days and reminder time. New items default 
 
 (v) **Local Storage** uses the App’s private database, files, and preference storage for item records, photos, and settings.
 
-(vi) **Internet and External Applications** support configured version checks over HTTPS and website, privacy, support, Telegram, and store links opened by a browser or another compatible application.
+(vi) **Internet and External Applications** support configured version checks and support submissions over HTTPS. Website, privacy, Telegram, and store links open in a browser or another compatible application.
 
 2.4 Photo capture and selection are optional. You can cancel either action and keep using manual entry.
 
@@ -135,7 +144,7 @@ The App stores your selected reminder days and reminder time. New items default 
 
 4.5 Permanent deletion removes the item record. The App attempts to delete a stored photo when it is removed, replaced, or no longer referenced by a saved item. File cleanup can be delayed if an operation is interrupted or the file cannot be removed immediately.
 
-4.6 Expiry Tracker has no user backup export or restore feature in this version. Keep any source images you want to retain independently of the App.
+4.6 You can export a ZIP backup and restore it through Android’s file picker. Restoring merges records and skips items already present on this device. The selected document provider manages the exported file. A backup is not encrypted by the App and may include private item names, dates, and photos. Keep it in a location you trust and manage or delete it separately.
 
 4.7 Private storage relies on Android’s App isolation and the security settings of your device. The App does not add its own password encryption to item records or photos.
 
@@ -145,9 +154,9 @@ The App stores your selected reminder days and reminder time. New items default 
 
 4.10 Android backup and data-extraction rules are configured to exclude the App’s database, item photos, and preferences from automatic cloud backup and device transfer. Operating-system and manufacturer behavior can vary.
 
-4.11 The App stores no payment credentials or purchase entitlement records in this version. Any future purchase handling will be described when its implementation and availability are established.
+4.11 The App keeps the last verified Pro entitlement in local preferences so that Pro can work offline. Purchase tokens used for Google Play acknowledgment are not saved in backups or local preferences. The App stores no payment credentials.
 
-4.12 We retain support correspondence for as long as reasonably needed to respond, handle follow-up, and meet applicable legal or security obligations. You can contact us with a deletion request. Formspree, email providers, and other relevant services apply their own retention practices.
+4.12 The App keeps your draft in the Contact Us screen and may use Android’s saved screen state to restore it. The App clears the draft when you discard it or when Formspree confirms receipt. We retain support correspondence for as long as reasonably needed to respond, handle follow-up, and meet applicable legal or security obligations. You can contact us with a deletion request. Formspree, email providers, and other relevant services apply their own retention practices.
 
 4.13 Website, support, email, and update hosting providers may keep connection, security, or abuse-prevention records under their applicable practices.
 
@@ -159,7 +168,7 @@ The App stores your selected reminder days and reminder time. New items default 
 
 5.2 External recipients and services may process information in the following circumstances.
 
-(i) **Formspree and Support Email Services** handle the information you choose to send to us. When available, Contact Us opens a support page in a browser or compatible app. Submitting the form sends your message and any email address you enter to Formspree for KAI_Q Studio support. Email you send directly is handled by the involved email providers. The App supplies no item data, photo, or diagnostics to the form. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
+(i) **Formspree and Support Email Services** handle the information you choose to send to us. In Contact Us, you can enter a required message of up to 5,000 characters and an optional reply email address. When you tap Send message, the App sends these fields over HTTPS to Formspree for KAI_Q Studio support. The App supplies no item data, photos, or diagnostics to the form. Email you send directly is handled by the involved email providers. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
 (ii) **Google Play and Android** can process information associated with your use of the store or Android platform features. The App has no active in-app billing integration. [Google Privacy Policy](https://policies.google.com/privacy)
 
@@ -209,7 +218,7 @@ The App stores your selected reminder days and reminder time. New items default 
 
 6.3 Archived items remain available in the Archive screen. If you want to remove a saved record, choose Delete and confirm. A deleted item has no recovery screen in the App.
 
-6.4 You can keep your item records while turning notifications off. Manage notification permission and lock-screen visibility in Android settings. When the external support form is available, you can leave the email field empty if you prefer not to provide a reply address.
+6.4 You can keep your item records while turning notifications off. Manage notification permission and lock-screen visibility in Android settings. You can leave the Contact Us email field empty if you prefer not to provide a reply address.
 
 6.5 An available update prompt offers Update now and Later. Choosing Later lets you continue using the App. Update checks require a configured endpoint. The App limits how often it automatically displays the same version’s prompt.
 
@@ -227,7 +236,7 @@ The App stores your selected reminder days and reminder time. New items default 
 
 7.1 Expiry Tracker provides access to the following external services or platform capabilities, depending on the version and actions you take.
 
-**Formspree** handles submissions when the external support form is available. It may process connection, delivery, and abuse-prevention information. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
+**Formspree** handles submissions from the App’s Contact Us form. It may process connection, delivery, and abuse-prevention information. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
 **Google Play** handles your use of the store under Google’s privacy practices when you use it to view or obtain the App. [Google Privacy Policy](https://policies.google.com/privacy)
 
@@ -239,19 +248,19 @@ The App stores your selected reminder days and reminder time. New items default 
 
 7.2 External links open in your browser or another compatible application. The App’s Telegram entry links to the studio’s channel.
 
-7.3 The Website, Telegram, Privacy Policy, and Contact Us entries pass their destination links. They do not include your saved item information or photos.
+7.3 The Website, Telegram, and Privacy Policy entries pass their destination links. They do not include your saved item information or photos.
 
 7.4 Review the external provider’s privacy information before giving it personal details. A provider can retain information independently of what you delete from the App.
 
-7.5 This Policy describes the Android App. An iOS or other platform release may have different data practices, which will be described for that release.
+7.5 This Policy describes the Android and iOS App. See the platform-specific sections for differences in available services, purchases, and permissions.
 
 7.6 KAI_Q Studio is responsible for information it handles and for the providers it uses as required by applicable law. Independent services handle the information you provide directly to them under their own practices.
 
 ## 8. Expiry Tracker Pro and In-App Purchases
 
-8.1 The Android version described here offers item management without a Pro upgrade.
+8.1 The free plan allows up to 10 active items. Expiry Tracker Pro removes the active item limit through a one-time Google Play purchase where available. Both plans can use the other features listed in the plan comparison.
 
-8.2 In-app purchases, subscriptions, and purchase restoration are inactive.
+8.2 You can request purchase restoration on the Pro screen. Google Play supplies eligible purchases for your account. Expiry Tracker Pro does not offer a subscription.
 
 8.3 Local item access, app settings, and applicable privacy controls are available to users of this version without a purchase.
 
@@ -271,9 +280,9 @@ The App stores your selected reminder days and reminder time. New items default 
 
 8.5 The App does not request payment card details, bank credentials, or a Google password for local use.
 
-8.6 A future purchase feature would be covered by an updated policy identifying the relevant store and the information processed.
+8.6 The App checks eligible Google Play purchases at launch, on return to the foreground, when a purchase changes, and when you choose to restore purchases. It uses the result to verify Pro access and acknowledges eligible completed purchases with Google Play.
 
-8.7 The current App stores no purchase token, billing acknowledgment, or Pro entitlement cache.
+8.7 The App stores the resulting entitlement locally and keeps it if a later check cannot be completed. A successful check can update access if the purchase is refunded, revoked, or no longer held. Review access, where configured, is stored separately from purchase entitlement.
 
 8.8 An item record or an image attachment does not contain evidence of a store purchase.
 
@@ -281,7 +290,7 @@ The App stores your selected reminder days and reminder time. New items default 
 
 8.10 The store controls any information you provide directly to it, such as activity on its listing. Clearing App storage does not remove information held by the store.
 
-8.11 The current App applies no Pro entitlement rules to the editing, archiving, or deletion of items.
+8.11 A change in Pro access does not delete your records. Existing items remain available for review, editing, archiving and deletion. The active limit applies when creating or relisting an item. Extra items imported above the free limit are restored to Archive.
 
 ## 9. Children’s Privacy
 
@@ -345,7 +354,7 @@ The App stores your selected reminder days and reminder time. New items default 
 
 12.3 Records and photos kept only on your device are managed through the App or Android settings. We can help with information under our control.
 
-12.4 If you contact us by email or submit an available support form, we use the information you provide to handle your request. Include only the details needed for us to help.
+12.4 If you contact us by email or submit the App’s Contact Us form, we use the information you provide to handle your request. Include only the details needed for us to help.
 
 12.5 We will review privacy concerns you raise and respond in accordance with applicable law.
 
