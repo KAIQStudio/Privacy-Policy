@@ -5,15 +5,15 @@ Privacy-Policy
 
 # Packing List Privacy Policy
 
-**Last Updated: November 30, 2026**
+**Last Updated: December 15, 2026**
 
 ## 1. Introduction
 
-1.1 "Packing List" (行李管家, hereinafter referred to as "this App") is an application provided by KAI_Q Studio ("we," "us," or "our") for reusable packing lists and item checks before departure and before leaving for home. It is intended for travel, camping, daily activities, and work. Its core features cover reusable lists, individual outings, item quantities, packing and return progress, and optional notes about where to find an item.
+1.1 "Packing List" (行李管家, hereinafter referred to as "this App") is an application provided by KAI_Q Studio ("we," "us," or "our") for reusable packing lists and item checks before departure and before leaving for home. It is intended for travel, camping, daily activities, and work. Its core features cover reusable lists, individual outings, packing and return progress, and optional notes about where to find an item.
 
 1.2 This Privacy Policy explains how Packing List accesses, uses, stores, and protects information and when information may be sent to a service outside the App.
 
-1.3 This Policy describes the planned Android App. The current browser prototype stores the sample checklist's progress in your browser. The provisions for external services apply only when those services are available and enabled in the version you use. We will request any required permission or consent before the relevant activity.
+1.3 This policy describes Packing List for Android and iOS. The browser prototype stores the sample checklist's progress in your browser. The provisions for external services apply only when those services are enabled in the version you use. We will request any required permission or consent before the relevant activity.
 
 1.4 If you have questions about this Privacy Policy, you may contact us at:
 
@@ -23,19 +23,27 @@ Privacy-Policy
 
 1.6 Core packing features are designed to work offline without creating an account with KAI_Q Studio. The App does not need access to contacts, the camera, the microphone, or device location to build or check a list.
 
+### Android and iOS privacy details
+
+This policy applies to the Android and iOS versions of the App. Features that use Google Play apply to Android. Features that use the Apple App Store or StoreKit apply to iOS. Features and services apply when available in your version.
+
+Packing lists, trip progress, item quantities, and location notes stay in the App’s local storage unless you choose to export, share, or restore a file. The in-app support form transmits only the message and any optional reply address you enter. A provider you select for an export may retain or sync the file according to its own settings.
+
+You can decline optional permissions or revoke them in your device settings. You can manage or delete data held on your device using the App and device controls. For information sent to KAI_Q Studio, email [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com) to request access, correction, deletion, or withdrawal of consent where available. We retain support messages and any optional reply address for as long as reasonably necessary to respond, follow up, maintain security, or meet applicable legal obligations. Formspree and our email providers handle submissions and delivery subject to their applicable practices. Copies managed by a store, file provider, or recipient are managed separately.
+
 ## 2. Information and Data We Process
 
 2.1 Packing List is designed to store and process checklist data on your device. When available, external actions include opening the studio website or Telegram channel, submitting a support message, and sharing the App's store or test link. An enabled update check also contacts its configured service. Each external action has the separate data flows described below.
 
 ### Packing Lists and Reusable Templates
 
-The App processes list names, item names, quantities, optional location notes, and settings you enter or save. You may use a built-in example or create a list for travel, school, sports, or work. The same list can be used again for another outing.
+The App processes list names, item names, quantities, optional location notes, and settings you enter or save. You may use a built-in example or create a list for travel, school, sports, or work. The same list can be used again for another outing. An item added during the return check is saved in the current trip record.
 
 When you start a new outing from a saved list, the App keeps a copy of the relevant items for that outing so its progress and history can be managed separately from the reusable list.
 
 ### Outing Progress and Item Notes
 
-The App records which items and quantities you mark as packed for departure. Return checking uses the items actually packed and records your return confirmations separately. An item note can name a place to look, such as a bedside outlet or an office drawer.
+The App records which items you mark as packed for departure. Return checking uses the items actually packed and records your return confirmations separately. An item note can name a place to look, such as a bedside outlet or an office drawer.
 
 Location notes are text you provide. They are stored with the relevant item on your device and can be displayed while you check the list. The App does not obtain coordinates from a location note or track where you travel.
 
@@ -43,39 +51,41 @@ The illustrated bag and text list display the same underlying progress. Display 
 
 ### App Preferences, Support, and Update Checks
 
-The App may keep local language, display, and accessibility-related preferences. If a support form is available, the App opens our website in an external browser. You choose whether to send a message and whether to include an email address.
+The App may keep local language, display, and accessibility preferences, including your background theme and the bag style associated with a list. Where Review Access is configured, the App stores its activation state on the device. In the app's Contact Us form, you choose whether to send a message and whether to include an email address.
 
 An enabled version check uses a configured HTTPS service to determine whether a newer release is available for your platform and release channel. It uses version and release information as needed, and the service may receive standard connection information. Checklist contents, item notes, and packing progress are kept out of these requests.
 
 2.2 The types of information or data that may be processed when you use Packing List include:
 
-(i) **List and Template Information:** Names, item definitions, default quantities, and the order in which you arrange items.
+(i) **List and Template Information:** Names, the items in a list, and whether the list is archived.
 
 (ii) **Outing Information:** The name of an outing and the list contents saved for that outing.
 
-(iii) **Item Information:** Item names, intended quantities, and any item-specific settings available in your version.
+(iii) **Item Information:** Item names and optional notes about where to find them.
 
-(iv) **Departure Packing Information:** Items and quantities you mark as packed and the resulting progress for that outing.
+(iv) **Departure Packing Information:** Items you mark as packed and the resulting progress for that outing.
 
-(v) **Return Packing Information:** Items and quantities carried forward for return checking, items marked as returned, and the resulting return progress.
+(v) **Return Packing Information:** Items carried forward for return checking, items marked as returned, and the resulting return progress.
 
 (vi) **User-Entered Notes:** Optional text about where you put an item or where you expect to find it. These fields may contain personal information if you choose to enter it.
 
 (vii) **App Preferences and Local Technical Information:** Language choice, list or illustration view, supported accessibility settings, and local information needed to save and resume progress.
 
-(viii) **Backup and Device Transfer Information:** Android or a device provider may handle eligible data if system backup or transfer applies to the installed version. App-operated cloud backup, synchronization, and manual backup import or export are outside the initial planned configuration.
+(viii) **Manual Backup Information:** The backup file contains lists, archive status, bag styles associated with lists, outing records, item quantities, departure and return progress, return-only additions for each trip, and location notes. You choose where to save it and which file to open for restoration.
 
 (ix) **App Sharing Information:** The localized App description and configured download or testing link when you use the system sharing panel. Your own lists and notes are separate from this payload.
 
-(x) **Customer Service and Feedback Information:** Information you choose to send by email or through an available website contact form. The form uses Formspree when configured and accepts a message and an optional email address. The App does not attach lists, notes, device identifiers, or diagnostics to the form.
+(x) **Customer Service and Feedback Information:** Information you choose to send by email or through the in-app Contact Us form. The form uses Formspree and accepts a message and an optional email address. The App does not attach lists, notes, device identifiers, or diagnostics to the form.
 
-(xi) **Purchase Information:** In-app purchases and purchase restoration are outside the initial planned configuration. If purchases are introduced later, the applicable policy will describe the product, transaction, and entitlement information used by that version.
+(xi) **Purchase Information:** Android uses Google Play Billing and iOS uses Apple StoreKit for the one-time Pro purchase where available. The respective store provides product and price information and a signed purchase or entitlement record. The app uses the store's verification flow on the device and keeps a private last-verified access flag for offline use.
 
-(xii) **Update Check Information:** An enabled update service may receive the App version, platform or release channel as required, and ordinary connection metadata such as an IP address and request headers. The local record of which update prompts were shown stays on your device.
+(xii) **Update Check Information:** If enabled, the App requests release information from the HTTPS address configured for its channel. The host can receive ordinary connection metadata such as an IP address and request headers. Version comparison and prompt counts are processed on your device.
+
+(xiii) **Review Reminders:** The app keeps your reminder preference, attempt count, last attempt time, and last prompted trip ID on the device. Google Play or the App Store handles ratings and reviews you choose to submit. The app does not send trip IDs, item notes, or packing progress in a review request.
 
 2.3 Packing List may use certain device capabilities when necessary to provide its features:
 
-(i) **Local App Storage:** The App saves your lists, item quantities, notes, progress, and preferences in its local storage.
+(i) **Local App Storage:** The App saves your lists, notes, progress, and preferences on your device.
 
 (ii) **Language and Accessibility Settings:** The App can follow the device language and respect supported accessibility preferences such as reduced motion.
 
@@ -86,6 +96,8 @@ An enabled version check uses a configured HTTPS service to determine whether a 
 (v) **App Launch and Update State:** When updates are enabled, the App can check at launch and store local prompt counts for the relevant version and channel. You may also check manually in Settings.
 
 (vi) **Internet Access:** The App uses network access for enabled version checks. External browsers, providers, and store applications use their own network connections and settings. Core packing and return checks are designed to remain available offline.
+
+(vii) **System File Picker:** Android requests local files and locations. On iOS, the Files picker can provide access to the file or destination you select, including storage providers enabled on your device.
 
 2.4 You choose whether to open an external link, use the system sharing interface, or submit support information. You can cancel an optional action before confirming it. You can also use the device's settings to manage storage and any permissions available to your version of the App.
 
@@ -99,15 +111,15 @@ An enabled version check uses a configured HTTPS service to determine whether a 
 
 (i) Creating and displaying packing lists and reusable templates;
 
-(ii) Saving item names and required quantities;
+(ii) Saving item names, quantities, and optional location notes.
 
 (iii) Creating a separate list for each outing;
 
-(iv) Tracking which items and quantities you mark as packed for departure;
+(iv) Tracking which items you mark as packed for departure.
 
-(v) Preparing a return checklist from the items you packed;
+(v) Preparing a return checklist from the quantities you packed and saving any additional items you enter for that return;
 
-(vi) Tracking the items and quantities you confirm on return;
+(vi) Tracking the items you confirm on return.
 
 (vii) Showing any note you entered about where an item can be found;
 
@@ -123,59 +135,63 @@ An enabled version check uses a configured HTTPS service to determine whether a 
 
 (xiii) Checking for updates when configured and keeping local records needed to manage update prompts.
 
+(xiv) Creating a backup when you choose where to save it and previewing a selected backup before restoration.
+
 3.2 We do not sell, rent, or trade your packing lists, item details, notes, or progress records.
 
 3.3 We do not use the contents of your lists for behavioral advertising, third-party marketing, or training a remote AI model operated by us.
 
-3.4 Packing List displays progress based on the items and quantities you record. An item marked as packed reflects your own confirmation. The App cannot check whether a physical item is in your bag or has been returned.
+3.4 Packing List displays progress based on the items you mark. An item marked as packed reflects your own confirmation. The App cannot check whether a physical item is in your bag or has been returned.
 
 3.5 We use support information to respond to your request and handle related issues. Where applicable law requires a legal basis, it depends on the activity and may include providing a service you request, consent where required, maintaining security, or meeting a legal obligation.
 
 ## 4. Data Storage and Security
 
-4.1 Packing lists, item quantities, location notes, departure and return progress, and preferences are intended to be stored in the Android App's private storage on your device. The browser prototype uses its browser's local storage for sample progress.
+4.1 The Android and iOS apps store packing lists, item quantities, location notes, departure and return progress, additions to a trip's return checklist, and preferences in private storage on your device. The browser prototype uses its browser's local storage for sample progress.
 
 4.2 KAI_Q Studio does not operate a remote account service that automatically stores, recovers, or synchronizes your packing lists or progress.
 
-4.3 Local lists, notes, and progress are kept until you use an available delete or reset action, clear App storage, or remove the App. Finishing an outing can leave its records available for later reference or continued use.
+4.3 Local lists, notes, and progress are kept until you delete the corresponding archived list, clear App storage, or remove the App. Archiving a list or finishing an outing keeps its records available for later reference or continued use.
 
 4.4 Reusing a template creates a separate outing. Edits to the template may leave earlier copies and notes in existing outings because those outings record the items available when they were created.
 
-4.5 Where the installed version provides deletion controls, you can remove the selected list or outing. A separate template or outing may still contain information that was copied into it. To remove the same note from those copies, review the separate records or clear the App's local storage.
+4.5 When you confirm permanent deletion of an archived list, the App removes that list and its linked outings from the App's local storage. Other lists can still contain copies of a note or item. You can manage previously exported backups with your file manager or storage provider.
 
-4.6 Manual export, backup import, and restoration are outside the initial planned configuration. If introduced later, this Policy will describe the files, destinations, and restoration behavior for those features.
+4.6 You can export a readable JSON backup through the system file picker. It includes saved lists, archived lists, each list's bag style, trip histories, item quantities, packing and return progress, additions to each trip's return checklist, and location notes. The App keeps Review Access activation in separate private settings. You choose the storage location. The App reads a selected backup for preview before you confirm restoration. It keeps existing lists and trips when records conflict. A backup can replace the built-in example when the example is still untouched, and the preview tells you before it does so. You control access to saved backup files and can remove them through your file manager.
 
 4.7 Private App storage relies on operating-system protections and does not imply that every record has a separate password. Use your device's available security controls to protect local information.
 
 4.8 If you choose to share the App link, the receiving application handles the content you send under its own settings and privacy practices. A support email or message you send may also be retained outside the App.
 
-4.9 Uninstalling Packing List or clearing its Android storage may remove locally saved lists, notes, progress, and preferences. Clearing browser site data can remove prototype progress. Information already provided to an external service is handled separately.
+4.9 Uninstalling Packing List or clearing its app storage through your device settings may remove locally saved lists, notes, progress, and preferences. Clearing browser site data can remove prototype progress. Information already provided to an external service is handled separately.
 
-4.10 Android system backup and device transfer depend on the App's release configuration and the device's settings. The final backup and transfer rules remain to be verified for the Android release. We do not maintain our own remotely recoverable copy of your lists or progress.
+4.10 The Android build keeps its packing library in private storage excluded from Android Auto Backup and declares exclusions for Android cloud backup and device-to-device transfer. The iOS app marks the packing library directory for exclusion from system backup. Use Backup & Restore to export a copy of your lists and progress. KAI_Q Studio does not maintain a remotely recoverable copy of your lists or progress.
 
-4.11 Store transaction records, if a store feature is later enabled, are handled separately from your locally stored packing information. Your packing data is never used as proof of a purchase.
+4.11 The app keeps the local Pro access flag separately from packing information, manual backups, and Review Access. Packing data is never used as proof of a purchase.
 
 4.12 Support submitted by email or through the website is retained under our control only as reasonably necessary to respond, handle follow-up, secure support services, and meet applicable legal obligations. You may request deletion using the contact details in this Policy. Your browser or email service may separately retain a draft or a copy under its settings, and service providers may apply their own retention practices.
 
 4.13 Website, email, support, and enabled update services may retain connection and security logs under their applicable practices. These logs are separate from the packing lists and progress stored by the App.
 
-4.14 Our planned safeguards include private App storage, access controls for support information, and HTTPS for update requests and our website support form. The security of local records also depends on access to your device and the settings you choose.
+4.14 The App uses private storage for its local records and HTTPS for version checks when configured. The security of your records and any backup you export also depends on access to your device and the storage settings you choose.
 
 ## 5. Information Sharing and Disclosure
 
-5.1 Core packing features run on your device. Packing List does not send your packing lists, item quantities, notes, or progress to us or other providers as part of those features.
+5.1 Core packing features run on your device. Packing List keeps your packing lists, notes, and progress on your device while you use those features.
 
 5.2 Information may be transmitted to or processed by other providers in the following circumstances:
 
-(i) **Formspree and Support Email Services:** If the website form is enabled, submitting it sends the message and any optional email address you enter to Formspree and the relevant delivery services. The App does not append your lists, progress, attachments, or diagnostics. Formspree may process ordinary connection information. Information sent directly by email is handled by the relevant email services. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
+(i) **Formspree and Support Email Services:** Submitting the in-app Contact Us form sends the message and any optional email address you enter to Formspree and the relevant delivery services. The App does not append your lists, progress, attachments, or diagnostics. Formspree may process ordinary connection information. Information sent directly by email is handled by the relevant email services. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
-(ii) **Google Play:** If you obtain or update the Android App through Google Play, Google's applicable practices govern those store interactions. If a later version adds purchasing, Google Play would process the store transaction. Local list contents are separate from store interactions. [Google Privacy Policy](https://policies.google.com/privacy)
+(ii) **Google Play:** Google handles installs, store updates, and payments made through Google Play. The Android app uses the Google Play Billing Library to load a purchase offer, check and restore purchases, and acknowledge a completed purchase. Google Play and its SDK may process transaction information and service diagnostics under Google's applicable practices. Google Play also handles in-app ratings and reviews you submit. These may appear publicly or be shared privately with the developer on a closed test track. The app does not send packing lists, notes, or progress to Google Play for these requests. [Google Privacy Policy](https://policies.google.com/privacy) · [Google Play In-App Reviews](https://developer.android.com/guide/playcore/in-app-review#data-safety)
 
-(iii) **System Backup and Device Transfer:** If supported and enabled for your release and device, a platform or device provider may process eligible App data to back up or transfer it. The provider manages the resulting copy under its own settings and practices.
+**Apple App Store:** Apple handles App Store distribution, in-app purchases, refunds, and ratings. The iOS app uses StoreKit to retrieve product offers and verify or restore access. It does not send packing lists, notes, or progress in these requests. [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
+
+(iii) **Manual Backup and Device Transfer:** You choose where to keep a manual backup and how to move it. If you copy that file to a service or another device, that copy is governed by the destination's settings and practices. Platform backup and transfer depend on the installed release and device settings.
 
 (iv) **External Websites and Services:** Opening our website, the Telegram channel, a policy page, or another external link may disclose ordinary connection information to the destination and its host. Information you enter there is handled by that service.
 
-(v) **App Update Services:** If an update service is configured and enabled, the service may process the release information needed to look up the applicable version and ordinary connection metadata. Requests do not include your list names, item details, location notes, or progress.
+(v) **App Update Services:** If enabled, the App sends an HTTPS request to the version service configured for its channel. The host may process ordinary connection metadata. Your lists, notes, and progress stay on the device.
 
 (vi) **Share App:** Where a download or testing link is configured, the system sharing panel gives your selected destination the App description and link. It does not add your packing records. You choose whether and where to send it.
 
@@ -195,7 +211,7 @@ An enabled version check uses a configured HTTPS service to determine whether a 
 
 (ii) Save and reuse a template for a separate outing;
 
-(iii) Enter item names and quantities and leave optional notes blank;
+(iii) Enter item names and leave optional notes blank.
 
 (iv) Mark items as packed for departure and correct a recent action;
 
@@ -203,7 +219,7 @@ An enabled version check uses a configured HTTPS service to determine whether a 
 
 (vi) Switch between illustrated and text checklist views;
 
-(vii) Use available controls to delete a list or outing;
+(vii) Archive a list, move it back to your active lists, or permanently delete it with its linked outings.
 
 (viii) Follow your system language or select a supported language;
 
@@ -213,11 +229,15 @@ An enabled version check uses a configured HTTPS service to determine whether a 
 
 (xi) Clear local App storage or uninstall the App, taking account of the resulting data loss and any separate copies.
 
+(xii) Export your lists and trips to a file, preview a backup before restoration, or manage exported copies through your file manager.
+
 6.2 Core local use does not require an account with us. Checklists are entered or reused within the App. Canceling an optional external action leaves your local data in the App.
 
-6.3 Editing or deleting a template may leave a separate outing unchanged. Clearing local App storage does not remove messages you have sent or copies independently retained by a recipient or backup provider.
+6.3 Editing a template keeps existing outings as they were created. Permanently deleting an archived list also removes its linked outings from the App. Clearing local App storage does not remove your exported files or copies kept independently by a recipient.
 
-6.4 Opening our website or Telegram channel is optional. The destination may receive connection information. The website contact form, when available, sends the information you choose to submit to Formspree. You can leave the email field blank if you do not want to provide a reply address.
+6.4 Opening our website or Telegram channel is optional. The destination may receive connection information. The in-app Contact Us form sends the information you choose to submit to Formspree. You can leave the email field blank if you do not want to provide a reply address.
+
+You can turn off review reminders in the app's Settings. You can manage submitted reviews through the store that received them.
 
 6.5 An update prompt asks whether you want to update now or later. You can continue using the core App if you postpone the update, have no internet connection, or receive an update-check error.
 
@@ -235,15 +255,15 @@ An enabled version check uses a configured HTTPS service to determine whether a 
 
 7.1 Packing List may provide access to the following services when the corresponding feature is available in your version.
 
-**Formspree:** When we enable the website contact form, Formspree receives the message and optional email address you submit. Formspree's practices cover its form processing and delivery. Packing List does not attach your lists, notes, progress, or diagnostics. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
+**Formspree:** Formspree receives the message and optional email address you submit in the in-app Contact Us form. Formspree's practices cover its form processing and delivery. Packing List does not attach your lists, notes, progress, or diagnostics. [Formspree Privacy Policy](https://formspree.io/legal/privacy-policy/)
 
-**Google Play:** Android and Google Play are provided by Google and may process data under Google's applicable practices. Purchases and restoration are outside the initial planned configuration. Your packing data is separate from store interactions. [Google Privacy Policy](https://policies.google.com/privacy)
+**Google Play:** Android and Google Play are provided by Google. The Android app checks Google Play Billing purchase records on the device using the app-specific Google Play public key. Google handles store transactions under its applicable practices. [Google Privacy Policy](https://policies.google.com/privacy)
 
 **Website, Email, and Update Hosting Providers:** Our website, email correspondence, and any enabled App update service may use hosting or email providers. Access to those services may generate connection and security logs. Our providers do not receive your packing lists through a version check.
 
 **Telegram:** Packing List may link to the KAI_Q Studio Telegram channel. Opening or joining it is your choice. Telegram handles your interactions under its applicable terms and privacy practices. [Telegram Privacy Policy](https://telegram.org/privacy)
 
-**System Backup and Sharing Providers:** Android, a device provider, or a sharing destination may handle information according to the applicable platform configuration or the action you choose. Those services apply their own terms and settings.
+**System Backup and Sharing Providers:** Your operating system, storage provider, or sharing destination may handle information according to the platform configuration or the action you choose. Those services apply their own terms and settings.
 
 7.2 External links are opened by a system browser or a compatible external application. KAI_Q Studio does not operate a Telegram account on your behalf or embed the channel as an in-App chat.
 
@@ -251,27 +271,27 @@ An enabled version check uses a configured HTTPS service to determine whether a 
 
 7.4 Review the destination's policy before entering personal information. An external service may retain information you provide directly to it independently of the App.
 
-7.5 This Policy addresses the planned Android App and identifies the browser prototype where its behavior differs. We will describe any future platform-specific processing before a version with different services or permissions is released.
+7.5 This policy covers the Android and iOS app data flows and identifies the browser prototype where its behavior differs.
 
 7.6 We remain responsible for our own handling of information and for our selection and configuration of providers as required by law. Independent external services handle information you give them directly under their own practices.
 
 ## 8. App Access and In-App Purchases
 
-8.1 The initial planned configuration of Packing List does not include in-app purchases or purchase restoration.
+8.1 Pro is offered as a one-time purchase where the corresponding store product is available. The app displays the price supplied by Google Play on Android or the App Store on iOS.
 
-8.2 Any future purchase, subscription, or paid feature would be offered under the applicable store terms and described in the version where it is available.
+8.2 Purchases are subject to the terms presented by the store you use.
 
-8.3 Core local use requires no account with KAI_Q Studio. Access to applicable privacy rights is independent of any future payment or entitlement.
+8.3 Core local use requires no account with KAI_Q Studio. Access to applicable privacy rights is independent of any payment or entitlement.
 
 8.4 The core functions are designed to handle the following information on your device, where available in your version:
 
 (i) **Reusable Packing Lists:** Saved lists and item definitions you can use for another outing.
 
-(ii) **Item Quantities and Notes:** Values you enter to prepare or locate your belongings.
+(ii) **Item Names and Notes:** Text you enter to prepare or locate your belongings.
 
-(iii) **Departure Packing:** Items and quantities you confirm as packed.
+(iii) **Departure Packing:** Items you confirm as packed.
 
-(iv) **Return Checking:** Items and quantities available for return checking and your separate return confirmations.
+(iv) **Return Checking:** Items available for return checking and your separate return confirmations.
 
 (v) **Language and Display Preferences:** Supported settings for language, checklist view, and accessibility.
 
@@ -279,19 +299,19 @@ An enabled version check uses a configured HTTPS service to determine whether a 
 
 Available features depend on the version you use. The browser prototype provides a single example list and stores its progress in the browser.
 
-8.5 If Android store purchasing is introduced, Google Play would handle the transaction. We will not ask you to send payment card credentials, banking passwords, or your Google account password to us.
+8.5 The store handles the transaction. We never ask you to send payment card credentials, banking passwords, or store account passwords to us.
 
-8.6 Before enabling purchasing, we will describe the relevant product, transaction, and entitlement processing, including any information used for purchase restoration.
+8.6 The app checks ownership through the platform's store when it starts and returns to the foreground. You can also select Restore purchases from the Packing List Pro screen. The app verifies the purchase on the device using the store's verification flow. We do not operate a separate purchase verification server.
 
-8.7 The initial planned App has no paid entitlement to restore. Any later offline access rules for a purchase will be described for the version that supports it.
+8.7 The last verified Pro access may remain available when the store cannot confirm ownership. If a later verified check confirms that there is no eligible purchase, the app returns to free access. Pending payments do not unlock Pro.
 
 8.8 Locally stored packing lists, notes, and progress do not establish ownership of a store purchase or transfer an entitlement.
 
-8.9 Cross-platform purchase eligibility is outside the scope of this Policy. If another platform later offers a paid product, its terms and data practices will be described for that platform.
+8.9 The app checks entitlement through the store for the platform you are using. Exporting or restoring a packing backup does not transfer store entitlements.
 
-8.10 If a later version offers purchases, store transaction history and refunds are governed by the store. Clearing local App storage does not delete information the store maintains or request a refund.
+8.10 Google Play and the App Store manage transaction history and refunds for purchases made through their respective services. Clearing local app storage does not delete the store's transaction records or request a refund.
 
-8.11 If paid access is introduced, this Policy will explain how entitlement changes affect feature access and how to manage your local data.
+8.11 Loss of Pro access limits Pro features and leaves your saved packing lists, trips, and progress in place.
 
 ## 9. Children's Privacy
 
@@ -315,7 +335,7 @@ Available features depend on the version you use. The browser prototype provides
 
 10.4 A template and an outing created from it may contain separate copies of the same item or note. Check both records if you want to remove information that appears in both.
 
-10.5 Quantities and progress reflect the values and confirmations saved for an outing. Departure and return records are kept separately.
+10.5 Progress reflects the items you confirm for an outing. Departure and return records are kept separately.
 
 10.6 Location notes describe places you enter yourself, such as a bedside outlet. Packing List does not detect an item's physical location or verify that it has been returned.
 
@@ -331,7 +351,7 @@ Available features depend on the version you use. The browser prototype provides
 
 11.1 We may update this Privacy Policy to reflect changes to Packing List, its features, applicable legal requirements, security practices, or service providers.
 
-11.2 When the Policy is updated, the **Last Updated** date at the top of this document will be revised.
+11.2 When the published Policy is updated, its revision date will be updated.
 
 11.3 We will provide additional notice of material changes through the App, our official website, or another appropriate channel where required by applicable law.
 
