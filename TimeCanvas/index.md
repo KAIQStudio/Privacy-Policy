@@ -5,7 +5,7 @@ Privacy-Policy
 
 # Time Canvas Privacy Policy
 
-**Last Updated: December 1, 2026**
+**Last Updated: December 15, 2026**
 
 ## 1. Introduction
 
@@ -22,6 +22,16 @@ Privacy-Policy
 1.5 A viewer can open a valid canvas link in a supported browser without an app installation or viewer account. Anyone who obtains the valid link can use it according to the applicable viewing rules.
 
 1.6 You can create and edit drafts locally. An internet connection is required to publish a canvas or view a published canvas. Publishing may require verification of the sender or their app installation for security and abuse prevention.
+
+### Android and iOS privacy details
+
+This policy applies to the Android and iOS versions of the App. Features that use Google Play apply to Android. Features that use the Apple App Store or StoreKit apply to iOS. Features and services apply when available in your version.
+
+On iOS and Android, when you publish a supported canvas, the service processes the selected content and associated timing and publication status. Protected media is stored in encrypted form. On iOS, a locally generated installation signing key stays in the device Keychain. The service receives the installation public key and request proofs to authenticate publication requests, enforce viewing and access limits, and prevent abuse. When you verify or restore a StoreKit purchase, the App sends the signed Apple transaction to our service to verify and link the Pro entitlement to the installation. We use these service records to operate publishing and entitlement verification. Link expiration stops access through our viewer, while service records and ciphertext are removed according to the applicable cleanup and operational retention described below. Viewer-made copies remain under the viewer’s control.
+
+For Apple’s payment and App Store services, see the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+
+You can decline optional permissions or revoke them in your device settings. You can manage or delete data held on your device using the App and device controls. For information sent to KAI_Q Studio, email [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com) to request access, correction, deletion, or withdrawal of consent where available. We retain support messages and any optional reply address for as long as reasonably necessary to respond, follow up, maintain security, or meet applicable legal obligations. Formspree and our email providers handle submissions and delivery subject to their applicable practices. Copies managed by a store, file provider, or recipient are managed separately.
 
 ## 2. Information and Data We Process
 
@@ -137,7 +147,7 @@ The app store handles payment credentials. We receive the purchase information n
 
 (i) **Google Cloud:** Our hosting and database services process published canvas content, expiration and access status, and technical request information to deliver and operate the sharing service.
 
-(ii) **App Stores:** Google Play, and the Apple App Store if applicable, process purchases, payment, refunds, and other store operations under their own terms and privacy policies.
+(ii) **App Stores:** Google Play on Android and the Apple App Store on iOS process enabled purchases, payment, refunds, and other store operations under their own terms and privacy policies.
 
 (iii) **Formspree:** When you submit a support message, the form sends your message and any email address you provide to Formspree over HTTPS for delivery to our support team. Formspree may also process connection information, such as your IP address and request time, to operate and protect its service.
 
@@ -199,7 +209,7 @@ The app store handles payment credentials. We receive the purchase information n
 
 **Google Play:** Provides Android distribution and processes optional Pro purchases when available. Google Play handles payment details. Time Canvas uses purchase information to confirm, restore, or manage an entitlement.
 
-**Apple App Store:** If Time Canvas is released for iOS, Apple may provide app distribution and purchase processing under its applicable terms and privacy practices.
+**Apple App Store:** Apple provides iOS distribution and processes enabled purchases under its applicable terms and privacy practices.
 
 **Google Cloud:** Hosts the canvas sharing service and processes the information needed to store, deliver, expire, and remove published canvases and protect the service.
 
@@ -239,7 +249,7 @@ The app store handles payment credentials. We receive the purchase information n
 
 8.6 The App may query the store to check availability and purchase status, confirm a purchase, restore an entitlement, or apply a change after a refund or revocation. If server verification is used for a Pro feature, our service may process the limited purchase information necessary to verify the entitlement.
 
-8.7 If an iOS version offers in-app purchases, Apple processes those transactions through its applicable purchase services.
+8.7 On iOS, Apple processes enabled purchases. Signed Apple transactions used for Pro verification are processed as explained in the iOS section above.
 
 8.8 The applicable store and product determine how an entitlement can be restored. Any cross-platform entitlement will be described when offered.
 
