@@ -1,11 +1,10 @@
-
 ---
 title: Debt Tracker Privacy Policy
 ---
 
 # Debt Tracker Privacy Policy
 
-**Last Updated: December 7, 2026**
+**Last Updated: December 15, 2026**
 
 ## 1. Introduction
 
@@ -22,6 +21,16 @@ title: Debt Tracker Privacy Policy
 1.5 You choose which records and files to enter or import. If a record or attachment contains someone else's information, provide only what you are entitled to use and need for your records.
 
 1.6 The App's core features work offline and require neither a Debt Tracker account nor a bank connection. Recording a payment creates a record on your device. It does not move money.
+
+### Android and iOS privacy details
+
+This policy applies to the Android and iOS versions of the App. Features that use Google Play apply to Android. Features that use the Apple App Store or StoreKit apply to iOS. Features and services apply when available in your version.
+
+On iOS, ledger entries, contact entries, reminders, photos and attached files stay on your device unless you select a sharing, export or backup destination. Notification permission is optional and reminders are scheduled on the device. The App supports password-protected manual backups where available. StoreKit verifies iOS entitlements. Google Play tokens and receipt handling below apply to Android.
+
+For enabled iOS purchases, Apple processes payment and refunds through the App Store. The App uses StoreKit product and transaction information to show prices and check, restore, or revoke Pro access as appropriate. We do not receive your payment card number or App Store password. Refer to the [Apple Privacy Policy](https://www.apple.com/legal/privacy/) for Apple’s processing. Where an iOS update check is offered, the App obtains public version information from the configured service and compares it on the device. The service may process ordinary connection information such as IP address and request time. An update request does not include your private App records.
+
+You can decline optional permissions or revoke them in your device settings. You can manage or delete data held on your device using the App and device controls. For information sent to KAI_Q Studio, email [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com) to request access, correction, deletion, or withdrawal of consent where available. We retain support messages and any optional reply address for as long as reasonably necessary to respond, follow up, maintain security, or meet applicable legal obligations. Formspree and our email providers handle submissions and delivery subject to their applicable practices. Copies managed by a store, file provider, or recipient are managed separately.
 
 ## 2. Information and Data We Process
 
@@ -145,7 +154,7 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 4.10 Debt Tracker disables Android automatic cloud backup for App data. On Android versions that support separate device-to-device transfer rules, the App also configures Android to exclude its data from those transfers. This includes financial records, contacts, attachments, settings, and cached purchase receipts. Device-to-device transfer behavior can vary by Android version and device manufacturer. You can create a manual backup and select the encrypted option. [Android Auto Backup documentation](https://developer.android.com/identity/data/autobackup)
 
-4.11 Manual backups contain ledger data and related settings. The App keeps cached purchase receipts separately. To restore Pro access, use **Restore purchase** with the Google Play account associated with the purchase.
+4.11 Manual backups contain ledger data and related settings. The App keeps cached purchase receipts separately. To restore Pro access, use **Restore purchase** with the same Google Play or Apple Account used for the original purchase.
 
 4.12 We keep support correspondence only as long as reasonably necessary to respond, handle related follow-up, or comply with applicable legal obligations. You may contact us to request deletion.
 
@@ -243,7 +252,7 @@ The App uses dates and reminder settings you enter to display upcoming or overdu
 
 7.4 A file provider or receiving application handles selected files according to its own terms and privacy practices.
 
-7.5 This Policy describes the Android version. We will update the Policy if a later platform release changes how the App handles data.
+7.5 This Policy describes the Android and iOS versions. See the platform-specific sections for differences in purchases, updates, and device settings.
 
 7.6 We remain responsible for the information we handle and the service providers we use for our own functions, as required by applicable law.
 
