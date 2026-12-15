@@ -1,11 +1,10 @@
-
 ---
 Privacy-Policy
 ---
 
 # SpendEase Privacy Policy
 
-**Last Updated: December 1, 2026**
+**Last Updated: December 15, 2026**
 
 ## 1. Introduction
 
@@ -22,6 +21,16 @@ Privacy-Policy
 1.5 SpendEase is intended for personal spending organization and budget planning. It is not a banking service, financial institution, investment platform, or professional financial advisory service.
 
 1.6 SpendEase does not require users to register an account, connect a bank account, or provide income, assets, liabilities, or payment card information to use its core spending management features.
+
+### Android and iOS privacy details
+
+This policy applies to the Android and iOS versions of the App. Features that use Google Play apply to Android. Features that use the Apple App Store or StoreKit apply to iOS. Features and services apply when available in your version.
+
+SpendEase keeps your ledger, budgets, categories, and local trial records on the device. The optional Home Screen widget on iOS reads a limited local projection shared by the App and widget. When an iOS installation is provisioned for managed backup restoration, the recovery service authenticates requests over HTTPS using managed credentials and processes installation and recovery-request identifiers and revision information needed to authorize and protect restoration. Inspecting or exporting a backup file on the device does not upload the file to this service.
+
+For enabled iOS purchases, Apple processes payment and refunds through the App Store. The App uses StoreKit product and transaction information to show prices and check, restore, or revoke Pro access as appropriate. We do not receive your payment card number or App Store password. Refer to the [Apple Privacy Policy](https://www.apple.com/legal/privacy/) for Apple’s processing. Where an iOS update check is offered, the App obtains public version information from the configured service and compares it on the device. The service may process ordinary connection information such as IP address and request time. An update request does not include your private App records.
+
+You can decline optional permissions or revoke them in your device settings. You can manage or delete data held on your device using the App and device controls. For information sent to KAI_Q Studio, email [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com) to request access, correction, deletion, or withdrawal of consent where available. We retain support messages and any optional reply address for as long as reasonably necessary to respond, follow up, maintain security, or meet applicable legal obligations. Formspree and our email providers handle submissions and delivery subject to their applicable practices. Copies managed by a store, file provider, or recipient are managed separately.
 
 ## 2. Information and Data We Process
 
@@ -205,7 +214,7 @@ We do not directly collect or store your payment card number, banking credential
 
 **Google Play:** On Android, Google Play is used for App distribution and may be used to process the optional one-time SpendEase Pro purchase. Payment and transaction processing are handled by Google Play. SpendEase does not directly collect or store your payment card number, banking credentials, or Google account password.
 
-**Apple App Store:** If an iOS version of SpendEase is released, Apple may provide App distribution and process optional in-app purchases through its applicable services. Such transactions will be subject to Apple's applicable terms and privacy practices.
+**Apple App Store:** Apple provides iOS distribution and processes enabled in-app purchases through the App Store. Such transactions will be subject to Apple's applicable terms and privacy practices.
 
 **GitHub Pages:** SpendEase's Privacy Policy or related legal information may be published through GitHub Pages. Access to these pages is subject to GitHub's applicable privacy practices.
 
@@ -245,7 +254,7 @@ We do not directly collect or store your payment card number, banking credential
 
 8.6 SpendEase may communicate with Google Play as necessary to retrieve product information, initiate the purchase process, verify purchase status, acknowledge a completed purchase, restore a previously purchased Pro entitlement, or manage changes to purchase eligibility.
 
-8.7 If an iOS version is released, optional purchases may be processed through Apple's applicable in-app purchase system.
+8.7 On iOS, Apple processes enabled optional purchases through the App Store.
 
 8.8 Purchase entitlements are managed separately by the applicable app store. A purchase made through Google Play does not automatically grant an equivalent entitlement through Apple's App Store, or vice versa.
 
