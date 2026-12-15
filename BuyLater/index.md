@@ -5,19 +5,29 @@ Privacy-Policy
 
 # Buy Later Privacy Policy
 
-**Last Updated: December 2, 2026**
+**Last Updated: December 15, 2026**
 
 ## 1. Introduction
 
 1.1 Buy Later ("the App") is provided by KAIQStudio ("we," "us," or "our"). It helps you keep a list of items you are considering, set cooling-off periods, and record your shopping decisions.
 
-1.2 This Privacy Policy describes how the Android version of Buy Later accesses, uses, stores, and shares information. The sections on support forms, update checks, and Google Play features apply when those features are available in the version you use.
+1.2 This Privacy Policy describes how the Android and iOS versions of Buy Later access, uses, stores, and shares information. The sections on support forms, update checks, and Google Play features apply when those features are available in the version you use.
 
 1.3 Core features, including the waiting list, decision history, and cooling-off periods, work offline and require no Buy Later account. Where Android requires permission for a feature, the App requests it separately.
 
 1.4 For questions about this Policy, contact us by email.
 
 **Email: [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com)**
+
+### Android and iOS privacy details
+
+This policy applies to the Android and iOS versions of the App. Features that use Google Play apply to Android. Features that use the Apple App Store or StoreKit apply to iOS. Features and services apply when available in your version.
+
+On iOS, the waiting list, photos, cooling periods, decisions and local reminders are stored on the device. A Home Screen widget uses a local snapshot of the content needed for its selected style. Opening a product link passes the selected URL to the system browser or an appropriate app. You choose where to send exported images, reports or backups. StoreKit handles iOS purchases and restoration. References to Google Play, Android settings, and the Android review flow below apply to Android.
+
+For enabled iOS purchases, Apple processes payment and refunds through the App Store. The App uses StoreKit product and transaction information to show prices and check, restore, or revoke Pro access as appropriate. We do not receive your payment card number or App Store password. Refer to the [Apple Privacy Policy](https://www.apple.com/legal/privacy/) for Apple’s processing. Where an iOS update check is offered, the App obtains public version information from the configured service and compares it on the device. The service may process ordinary connection information such as IP address and request time. An update request does not include your private App records.
+
+You can decline optional permissions or revoke them in your device settings. You can manage or delete data held on your device using the App and device controls. For information sent to KAI_Q Studio, email [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com) to request access, correction, deletion, or withdrawal of consent where available. We retain support messages and any optional reply address for as long as reasonably necessary to respond, follow up, maintain security, or meet applicable legal obligations. Formspree and our email providers handle submissions and delivery subject to their applicable practices. Copies managed by a store, file provider, or recipient are managed separately.
 
 ## 2. Information and Data We Process
 
@@ -127,7 +137,7 @@ The App stores when an item's cooling-off period starts and ends. If reminders a
 
 ## 8. Buy Later Pro, In-App Purchases, and Reviews
 
-8.1 In versions that offer Buy Later Pro, it is an optional one-time upgrade purchased through Google Play. Google Play processes payments. We do not ask for your card number or Google Account password.
+8.1 In versions that offer Buy Later Pro, it is an optional one-time upgrade purchased through Google Play on Android or the App Store on iOS. The applicable store processes payments. We do not ask for your card number or Google Account password.
 
 8.2 The App uses purchase details from Google Play to check transaction status and activate, update, or restore your Pro entitlement. Item records, photos, and notes are excluded from purchase verification. ZIP backups exclude Pro entitlements.
 
