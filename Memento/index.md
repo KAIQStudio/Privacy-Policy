@@ -1,5 +1,5 @@
 # Memento (Motivational Time) Privacy Policy
-**Last Updated: December 1, 2026**
+**Last Updated: December 15, 2026**
 
 ## 1. Introduction
 
@@ -10,6 +10,16 @@
 1.3 The App is designed with a local-first approach. Personal content is intended to remain on your device unless you choose to export, back up, share, or submit information through a third-party service. Purchases, customer support, and app version checks may involve external providers.
 
 1.4 For privacy questions or requests, contact us at contact@kaiqstudio.com.
+
+### Android and iOS privacy details
+
+This policy applies to the Android and iOS versions of the App. Features that use Google Play apply to Android. Features that use the Apple App Store or StoreKit apply to iOS. Features and services apply when available in your version.
+
+The iOS trial starts when you first reach the home screen after onboarding. Trial timing and the local entitlement state are kept on your device. StoreKit handles the optional lifetime purchase and restoration. On iOS, update checks use the public Apple App Store listing. When you enable a Home Screen widget, the App makes a limited local projection of the profiles or settings needed to display it.
+
+For enabled iOS purchases, Apple processes payment and refunds through the App Store. The App uses StoreKit product and transaction information to show prices and check, restore, or revoke Pro access as appropriate. We do not receive your payment card number or App Store password. Refer to the [Apple Privacy Policy](https://www.apple.com/legal/privacy/) for Apple’s processing. Where an iOS update check is offered, the App obtains public version information from the configured service and compares it on the device. The service may process ordinary connection information such as IP address and request time. An update request does not include your private App records.
+
+You can decline optional permissions or revoke them in your device settings. You can manage or delete data held on your device using the App and device controls. For information sent to KAI_Q Studio, email [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com) to request access, correction, deletion, or withdrawal of consent where available. We retain support messages and any optional reply address for as long as reasonably necessary to respond, follow up, maintain security, or meet applicable legal obligations. Formspree and our email providers handle submissions and delivery subject to their applicable practices. Copies managed by a store, file provider, or recipient are managed separately.
 
 ## 2. Information Processed by the App
 
@@ -37,7 +47,7 @@ The App may process language preferences, appearance settings, reminder preferen
 
 ### 2.5 Purchase and Trial Information
 
-Memento offers a 30-day trial and an optional one-time purchase of lifetime Pro access on Android. Google Play processes the payment.
+Memento offers a 30-day trial and an optional one-time purchase of lifetime Pro access. Google Play processes Android payments and the App Store processes iOS payments.
 
 The App uses purchase status, product identifiers, and a Google Play purchase token to activate, check, and restore Pro access. The App stores the trial timing and may store the last verified Pro status on your device so it can be used offline.
 
@@ -53,7 +63,7 @@ The App does not automatically attach your profiles, wishes, memories, photos, b
 
 Memento checks for updates when you open the App or bring it back to the foreground. You can also check manually in Settings.
 
-The App requests public release information from GitHub over HTTPS and compares it with the installed version on your device. The request does not send your installed version, account information, or personal content. GitHub may process connection information such as your IP address to serve and secure the request. See Section 7.3 for GitHub's privacy statement.
+On Android, the App requests public release information from GitHub over HTTPS and compares it with the installed version on your device. The request does not send your installed version, account information, or personal content. GitHub may process connection information such as your IP address to serve and secure the request. See Section 7.3 for GitHub's privacy statement.
 
 ## 3. How Information Is Used
 
