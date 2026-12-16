@@ -1,5 +1,5 @@
 ---
-Privacy-Policy
+{}
 ---
 
 # SpendEase Privacy Policy

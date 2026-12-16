@@ -1,5 +1,5 @@
 ---
-Privacy-Policy
+{}
 ---
 
 # Expiry Tracker Privacy Policy
