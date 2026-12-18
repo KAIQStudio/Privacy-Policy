@@ -12,7 +12,7 @@ title: Debt Tracker Privacy Policy
 
 1.2 This Privacy Policy explains what information the App handles, how that information is used and protected, and when it may be shared.
 
-1.3 This Policy covers the Android version. Feature availability depends on the version you use. Where an optional feature requires permission or consent, it is requested separately.
+1.3 This Policy covers the Android and iOS versions of Debt Tracker. Features and services apply to the platforms and app versions where they are available. When an optional feature requires permission or consent, the App requests it separately.
 
 1.4 For questions or requests about this Privacy Policy, contact us by email.
 
