@@ -5,7 +5,7 @@ Privacy-Policy
 
 # Pet Passport Privacy Policy
 
-**Last Updated: December 15, 2026**
+**Last Updated: December 19, 2026**
 
 ## 1. Introduction
 
@@ -27,7 +27,7 @@ Privacy-Policy
 
 This policy applies to the Android and iOS versions of the App. Features that use Google Play apply to Android. Features that use the Apple App Store or StoreKit apply to iOS. Features and services apply when available in your version.
 
-On iOS, pet profiles, care history, health records, private letters and selected media are stored locally. Photos or files are accessed when you choose them through the applicable system controls. Authorized care reminders are scheduled on the device and selected pet details may appear in a Home Screen widget you add. You choose where to save or share exports. The iOS app supports password-protected full backups where available. Google Play and Android Sharesheet references below apply to Android.
+On iOS, pet profiles, care history, health records, private letters and selected media are stored locally. Photos or files are accessed when you choose them through the applicable system controls. Authorized care reminders are scheduled on the device and selected pet details may appear in a Home Screen widget you add. You choose where to save or share exports. The iOS app saves full backups as unencrypted ZIP files and restores compatible ZIP backups without asking for a password. Google Play and Android Sharesheet references below apply to Android.
 
 For enabled iOS purchases, Apple processes payment and refunds through the App Store. The App uses StoreKit product and transaction information to show prices and check, restore, or revoke Pro access as appropriate. We do not receive your payment card number or App Store password. Refer to the [Apple Privacy Policy](https://www.apple.com/legal/privacy/) for Apple’s processing. Where an iOS update check is offered, the App obtains public version information from the configured service and compares it on the device. The service may process ordinary connection information such as IP address and request time. An update request does not include your private App records.
 
@@ -153,7 +153,7 @@ Reminders are enabled by choice for individual care tasks. Pet Passport uses And
 
 4.5 Use the deletion controls available in your version to remove particular items. To remove all local Pet Passport data, clear the App's storage in Android settings. Copies in your gallery, external storage, or a third-party service need to be managed where they are stored.
 
-4.6 The App creates a full, unencrypted ZIP backup at the location you choose. It may contain private records, photos, letters, health attachments, and supported preferences. Original photo files retained in the App may carry camera metadata, such as capture dates or location. Backups may also contain photos placed in Trash by an earlier version. Use a destination you control. If a supported full backup from an earlier version is password protected, the App processes the password you provide on your device to open it.
+4.6 The App creates a full, unencrypted ZIP backup at the location you choose. It may contain private records, photos, letters, health attachments, and supported preferences. Original photo files retained in the App may carry camera metadata, such as capture dates or location. Backups may also contain photos placed in Trash by an earlier version. Use a destination you control. On Android, when a supported full backup is password protected, the App processes the password you provide on your device to open it.
 
 When you confirm restoration of a verified full backup, the App replaces its active records and attachments with the contents of the backup. Before switching, the App creates and checks a safety copy in private storage on your device. It keeps the latest verified safety copy for recovery and clears superseded copies and temporary files when it can confirm the active data. Clearing App storage through Android settings also removes these private copies. Android notification permissions and widget settings are managed on the destination device. Previously exported files are managed at the destinations where you saved or shared them.
 
