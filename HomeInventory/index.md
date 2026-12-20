@@ -1,47 +1,46 @@
-
----
-Privacy-Policy
----
-
 # Home Inventory Privacy Policy
 
-**Last Updated: December 3, 2026**
+**Last updated December 20, 2026**
 
 ## 1. Introduction
 
 1.1 Home Inventory (the “App”) is an Android application provided by KAI_Q Studio (“we,” “us,” or “our”). You can create a 3D representation of your rooms, record where you store belongings, and search for their last recorded locations.
 
-1.2 This Policy explains how the App handles local records and how information is processed when you contact support, check for updates, or open an external link. Online features described here apply when enabled in your installed version.
+1.2 Your inventory is stored on your device. Home Inventory does not automatically sync it to a KAI_Q Studio account. If you export a backup, the file is readable without a password, including by anyone with access to the location you choose. Sections 4 and 7 explain backups and purchases. Features vary by installed version.
 
 1.3 You can use the core inventory features offline and without creating an account with us. Privacy questions and requests can be sent to [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com).
 
 ## 2. Information We Process
 
-2.1 The App stores the information you enter and the settings it uses to display and search your inventory on your device. This includes:
+2.1 The App stores the information you enter and the settings it uses to display and search your inventory on your device. The following records are stored locally.
 
-(i) **Room and Object Information:** Room names, shapes and dimensions, furniture and appliance selections, sizes, colors, placement, orientation, and compartment configurations.
+(i) **Room and Object Information** · Room names, shapes and dimensions, furniture and appliance selections, sizes, colors, placement, orientation, and compartment configurations.
 
-(ii) **Inventory Information:** Item names, optional tags and notes, and the room, object, or compartment associated with each item. Searches by name or tag are processed on your device.
+(ii) **Inventory Information** · Item names, optional tags and notes, favorites, temporary locations, recorded storage locations and a movement history that can include names, previous and current locations and times. Searches by name or tag are processed on your device.
 
-(iii) **App Settings:** Preferences such as language and reduced motion, and local information used to track which update notices have been shown.
+(iii) **App Settings** · Language, theme, reduced motion, haptics, favorite models, rating and update prompt history, and local status indicators for Pro and reviewer access.
 
-2.2 **Support Information:** The in-app contact form has a required message field and an optional reply email field. Your submission consists of the information you enter in those fields. Section 5 explains the delivery, use, and retention of that information.
+2.2 **Support Information** · The in-app contact form has a required message field and an optional reply email field. Your submission consists of the information you enter in those fields. Section 5 explains the delivery, use, and retention of that information.
 
-2.3 **Update Check Information:** When the update feature is enabled, the App contacts its configured version service over HTTPS after launch and when you select **Check for updates** in Settings. Section 8 describes these requests and the local prompt history.
+2.3 **Update Check Information** · When the update feature is enabled, the App contacts its configured version service over HTTPS after launch and when you select **Check for updates** in Settings. Section 8 describes these requests and the local prompt history.
+
+2.4 **Demo home**. The furnished demo uses sample rooms and sample items. Changes you make there are held in memory and reset when you leave the demo or restart the App. The demo cannot export or replace your personal inventory. Previous test versions may have left a separate demo file in local App storage until you clear that storage. If you use an online service such as the support form during a demo, that service still processes your request.
 
 ## 3. How Information Is Used
 
-3.1 We process information for the following purposes:
+3.1 We use information to provide the following features.
 
-(i) Displaying rooms and objects, saving their configurations, and linking items to their recorded storage locations;
+(i) Displaying rooms and objects, saving their configurations, and linking items to their recorded storage locations.
 
-(ii) Letting you search, view, edit, move, and delete local records;
+(ii) Letting you search, view, edit, move, and delete local records.
 
-(iii) Delivering support messages, responding when a reply address is available, and handling related follow-up;
+(iii) Delivering support messages, responding when a reply address is available, and handling related follow-up.
 
-(iv) Checking for available versions, presenting optional update notices, and managing how often the App shows them;
+(iv) Checking for available versions, presenting optional update notices, and managing how often the App shows them.
 
-(v) Operating and protecting the services we use and meeting applicable legal obligations.
+(v) Creating or restoring a backup you choose and checking, providing and restoring access to Pro.
+
+(vi) Operating and protecting the services we use and meeting applicable legal obligations.
 
 3.2 We use support submissions for the purposes described in this Policy. Your room layouts, storage paths, and other inventory records are processed locally for the inventory features.
 
@@ -54,6 +53,14 @@ Privacy-Policy
 4.3 We use operating-system protections for App storage and HTTPS for the support and version requests described in this Policy. Take care when choosing what to include in item names and notes, especially information about valuables, sensitive documents, or access to your home.
 
 4.4 We retain support information under our control for the time reasonably needed to respond, manage follow-up, protect the service, and meet applicable legal obligations. Formspree, email services, and hosting providers may keep their own copies or technical logs under their applicable retention practices.
+
+4.5 **Local recovery**. The App keeps a previous valid inventory snapshot in its private storage when saving changes. A deleted record may remain in that snapshot until it is replaced. The App can use the snapshot if the primary file is damaged. Both copies can be lost if you clear storage, uninstall the App or lose your device. The App requests that Android exclude its private data from automatic backup.
+
+4.6 **Optional export**. In Settings, you can use **Backup and restore** to create a JSON file using the Android system file picker. This includes the rooms, archived rooms, objects, compartments, item records, notes, tags, storage locations, movement history and inventory counters in your personal inventory. It excludes App preferences, review credentials, purchase information and Pro access. The App does not request broad storage access to do this.
+
+**The backup has no password and is not encrypted by the App.** Anyone who can open it can read the contents. Choose a private destination. If you select a cloud provider, that provider may upload, store or sync the file under its own terms. The App does not send your backup to KAI_Q Studio. Exported copies can remain after you delete a record, clear App data or uninstall. To remove them, delete the files and any synced copies at the destinations you chose.
+
+4.7 **Restore**. When you choose a file, the App reads and checks it locally. You can review the room and item counts and cancel. Confirming restore replaces your current inventory instead of merging records. Save a separate copy first if you want to keep it. A backup with more than one room requires Pro. Restoring a purchase does not restore inventory records.
 
 ## 5. In-App Customer Support
 
@@ -73,19 +80,25 @@ Privacy-Policy
 
 ## 7. Third-Party Services, Sharing, and External Links
 
-7.1 **Official Website and Other External Links:** Selecting **Website** opens KAI_Q Studio's official website in an external browser. Selecting the Telegram channel or a store link may open a browser or the relevant app. The destination can receive ordinary connection information and process any information you provide there under its own policy. Your local inventory stays in the App when you open these links. [Official Website](https://kaiqstudio.com) · [Telegram Privacy Policy](https://telegram.org/privacy)
+7.1 **Official Website and Other External Links** · Selecting **Website** opens KAI_Q Studio's official website in an external browser. Selecting the Telegram channel or a store link may open a browser or the relevant app. The destination can receive ordinary connection information and process any information you provide there under its own policy. Your local inventory stays in the App when you open these links. [Official Website](https://kaiqstudio.com) · [Telegram Privacy Policy](https://telegram.org/privacy)
 
-7.2 **Support and Version Services:** Formspree and support email providers handle the data described in Section 5. The configured version-service host handles update requests as described in Section 8. Those providers receive the data associated with the relevant service.
+7.2 **Support and Version Services** · Formspree and support email providers handle the data described in Section 5. The configured version-service host handles update requests as described in Section 8. Those providers receive the data associated with the relevant service.
 
-7.3 **Sharing the App:** When available, **Share app** passes the App description and download link to the Android sharing interface. You choose the receiving service.
+7.3 **Sharing the App** · When available, **Share app** passes the App description and download link to the Android sharing interface. You choose the receiving service.
 
 7.4 We may disclose information under our control when required by applicable law or a valid legal request. We use support submissions only for the purposes described in Sections 3 and 5 and for disclosures required by law.
 
+7.5 **Google Play Billing**. Pro is a one-time purchase. Google Play handles checkout, payment details and the purchase history for your Google account. When the App connects at startup, returns to the foreground, processes a purchase or you choose **Restore purchases**, the Google Play Billing library communicates with Google Play to check product availability and purchase status. Google may process account, transaction, device and connection information according to the [Google Privacy Policy](https://policies.google.com/privacy).
+
+The App uses the product identifier, displayed price, package name, purchase status, purchase token and acknowledgement status as needed to display the offer, determine access and acknowledge completed purchases. It stores the last known access state locally so temporary connectivity failures need not remove access. A successful check can update that state. The App does not collect your payment card details or send your inventory to Google Play for these checks. Clearing local data does not erase Google's transaction records.
+
+7.6 **Review codes and ratings**. The review field is optional. The App reads clipboard text when you choose to paste. It checks a submitted code locally, separately from purchases. A local review grant can be cleared in Settings. After you create five objects in your own home, the App can invite you to rate it once. If you follow the link, Google Play handles your rating or review.
+
 ## 8. App Update Checks and Reminders
 
-8.1 In versions with the feature enabled, the App checks for a newer version after launch. You can also select **Check for updates** in Settings. The configured HTTPS version service provides information about available releases and, where applicable, the update link for your distribution channel.
+8.1 In versions with the feature enabled, the App checks for a newer version after launch. You can also select **Check for updates** in Settings. The version file hosted on GitHub provides information about available releases and, where applicable, the update link for your distribution channel.
 
-8.2 The version-service host may receive ordinary network information, such as an IP address, request time, and request headers, to return version information and operate and secure the service. The App compares the available release with your installed version on your device. Room layouts, item names, notes, search terms, and storage locations stay on your device during the check.
+8.2 The version-service host may receive ordinary network information, such as an IP address, request time, and request headers, to return version information and operate and secure the service. The App compares the available release with your installed version on your device. Room layouts, item names, notes, search terms, and storage locations stay on your device during the check. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
 8.3 The App keeps its update notice history locally. It records the platform, distribution channel, and target version so an automatic reminder for the same version appears at most once per launch and on at most two separate launches. Manual checks are still available. The update notice is shown inside the App. You can choose **Later** and continue using the inventory, including when the version service is unavailable.
 
@@ -109,13 +122,13 @@ Privacy-Policy
 
 ## 12. Contact Us
 
-**Developer:** KAI_Q Studio
+**Developer** · KAI_Q Studio
 
-**Application:** Home Inventory
+**Application** · Home Inventory
 
-**Email:** [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com)
+**Email** · [contact@kaiqstudio.com](mailto:contact@kaiqstudio.com)
 
-**Official Website:** [https://kaiqstudio.com](https://kaiqstudio.com)
+**Official Website** · [https://kaiqstudio.com](https://kaiqstudio.com)
 
 ---
 
