@@ -5,7 +5,7 @@ Privacy-Policy
 
 # People Circles Privacy Policy
 
-**Last Updated: December 10, 2026**
+**Last Updated: December 20, 2026**
 
 ## 1. Introduction
 
@@ -25,7 +25,7 @@ Privacy-Policy
 
 ### People, Circles, and Relationships
 
-You can enter names, alternate names, pronunciations, photos, phone numbers, email addresses, work details, locations, preferences, and notes. The App also stores the circles, tags, favorites, groups, introductions, relationship statuses, and map positions you create. Adding people to the same circle groups their profiles. You choose which relationships to record or confirm.
+You can enter names, alternate names, pronunciations, photos, phone numbers, email addresses, work details, locations, preferences, and notes. The App also stores the circles, tags, favorites, groups, introductions, relationship statuses, and any previously saved map positions. The App groups crowded maps and displays a limited number of people at a time. This display does not create relationships. Adding people to the same circle groups their profiles. You choose which relationships to record or confirm.
 
 ### Encounters, Interactions, and Plans
 
@@ -45,7 +45,7 @@ When you enable App lock, Android handles verification using the device credenti
 
 2.2 People Circles may also process the following information when you use the corresponding feature.
 
-(i) **Backup and Restore Data.** An encrypted backup can include profiles, photos, circles, tags, relationships, memories, plans, and other supported local records. The App reads the backup you select when you choose to restore it.
+(i) **Backup and Restore Data.** A backup can include profiles, photos, circles, tags, relationships, memories, plans, and other supported local records, including records in Recently Deleted. The App reads the backup you select when you choose to restore it.
 
 (ii) **Support Correspondence.** If you submit the in-app support form, Formspree receives your message and the reply email address, if you provide one, and delivers them to us. If you email us directly, we receive your address, message, and any attachments you include.
 
@@ -65,7 +65,7 @@ When you enable App lock, Android handles verification using the device credenti
 
 (iv) Managing appointments, promises, important dates, and local reminders.
 
-(v) Creating encrypted backups, validating selected backups for restore, and applying your appearance, language, and accessibility preferences.
+(v) Creating backup files at your request, validating selected backups for restore, and applying your appearance, language, and accessibility preferences.
 
 (vi) Handling support messages, verifying Pro entitlements where purchasing is available, and checking for updates where a version service is configured.
 
@@ -77,7 +77,9 @@ When you enable App lock, Android handles verification using the device credenti
 
 4.2 Local records remain available for as long as you keep them in the App. A profile moved to Recently Deleted can be restored or permanently deleted through the App. You can also clear local records through the App's settings or clear its storage through Android settings.
 
-4.3 You can manually create a backup encrypted with a password you choose. You select where the backup is saved. The App validates the selected backup and asks for confirmation before using it to replace the current working data. Keep your backup file and password secure.
+4.3 In versions that offer backup without a password, **new backup files are unencrypted**. Anyone who obtains the file may read its contents, including contact details, photos, and notes. App lock does not protect an exported file. Choose a private storage location, restrict access to the file, and remove copies you no longer need.
+
+When you select a file to restore, the App checks its format and contents on your device, shows a summary, and asks for confirmation before replacing the current records. These checks cannot verify who created the file. Only restore backups from sources you trust. Older password-encrypted backups still require the original password.
 
 4.4 Copies stored outside the App are managed separately. Clearing local data does not delete an exported backup, erase copies held by recipients, or delete Google Play transaction records.
 
@@ -91,7 +93,7 @@ When you enable App lock, Android handles verification using the device credenti
 
 (ii) **Sharing the App.** The standard share text contains App information and a store link. You choose where to send it and whether to complete the share.
 
-(iii) **Saving or Sharing a Backup.** A file provider, cloud storage service, or recipient you choose may retain, transfer, or synchronize the encrypted backup under its own practices. You choose where the file goes.
+(iii) **Saving or Sharing a Backup.** A file provider, cloud storage service, or recipient you choose may retain, transfer, or synchronize the backup under its own practices. If you choose cloud storage, an unencrypted file may be uploaded to that service. People Circles does not send your backup to KAI_Q Studio.
 
 (iv) **Contacting Us.** The in-app form sends your required message and optional reply email address to Formspree over HTTPS when you press Send. The form does not automatically attach profiles, photos, relationship maps, backups, or diagnostic files. You may leave the email field blank. If we have no way to contact you, we may be unable to reply. The App's core features remain available without submitting a support message.
 
@@ -105,7 +107,7 @@ When you enable App lock, Android handles verification using the device credenti
 
 (ii) Turning reminders off, changing notification permissions, and enabling or disabling App lock.
 
-(iii) Exporting an encrypted backup, choosing its storage location, and deleting copies at the locations where you saved them.
+(iii) Exporting a backup, choosing its storage location, and deleting copies at the locations where you saved them.
 
 (iv) Choosing whether to open an external link, share the App, or submit a support message.
 
@@ -153,7 +155,7 @@ When you enable App lock, Android handles verification using the device credenti
 
 10.1 People Circles organizes the information you enter, import, or confirm. If you keep records involving other people, only use and share information you are entitled to handle.
 
-10.2 An encrypted backup is a separate copy of the records it contains. Restoring a selected backup can replace the current working data. A backup may still contain records that you later edit or delete in the App.
+10.2 A backup is a separate copy of the records it contains. Restoring a selected backup can replace the current working data. A backup may still contain records that you later edit or delete in the App.
 
 10.3 The App's copy of a profile photo is separate from the original in your photo library. Deleting either copy does not necessarily delete the other. Manage exported backups and shared copies at the location where you saved or sent them.
 
