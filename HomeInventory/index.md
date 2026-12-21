@@ -18,7 +18,7 @@
 
 (ii) **Inventory Information** · Item names, optional tags and notes, favorites, temporary locations, recorded storage locations and a movement history that can include names, previous and current locations and times. Searches by name or tag are processed on your device.
 
-(iii) **App Settings** · Language, theme, reduced motion, haptics, favorite models, rating and update prompt history, and local status indicators for Pro and reviewer access.
+(iii) **App Settings** · Language, theme, reduced motion, haptics, favorite models, rating and update prompt history, and the local status of Pro access. Android also stores the status of any reviewer access granted by code.
 
 2.2 **Support Information** · The in-app contact form has a required message field and an optional reply email field. Your submission consists of the information you enter in those fields. Section 5 explains the delivery, use, and retention of that information.
 
@@ -54,9 +54,9 @@
 
 4.4 We retain support information under our control for the time reasonably needed to respond, manage follow-up, protect the service, and meet applicable legal obligations. Formspree, email services, and hosting providers may keep their own copies or technical logs under their applicable retention practices.
 
-4.5 **Local recovery**. The App keeps a previous valid inventory snapshot in its private storage when saving changes. A deleted record may remain in that snapshot until it is replaced. The App can use the snapshot if the primary file is damaged. Both copies can be lost if you clear storage, uninstall the App or lose your device. On Android, the App requests that its private data be excluded from automatic backup. On iOS, device backups may include App data depending on the version and your device and iCloud settings. You can review these settings on your device. [About iCloud Backup](https://support.apple.com/en-us/108770)
+4.5 **Local recovery**. The App keeps a previous valid inventory snapshot in its private storage when saving changes. A deleted record may remain in that snapshot until it is replaced. The App can use the snapshot if the primary file is damaged. Both copies can be lost if you clear storage, uninstall the App or lose your device. On Android and iOS, the App asks the operating system to exclude the working inventory and its recovery snapshot from automatic device backups. On iOS, this setting is a request to the system. It cannot guarantee that a copy will never appear in a backup or on a restored device. To keep a separate copy, export your inventory as described in Section 4.6. [Apple’s guidance on iCloud Backup exclusions](https://developer.apple.com/documentation/foundation/optimizing-your-app-s-data-for-icloud-backup)
 
-4.6 **Optional export**. In Settings, you can use **Backup and restore** to create a JSON file using the system file picker on Android or iOS. This includes the rooms, archived rooms, objects, compartments, item records, notes, tags, storage locations, movement history and inventory counters in your personal inventory. It excludes App preferences, review credentials, purchase information and Pro access. The App does not request broad storage access to do this.
+4.6 **Optional export**. In Settings, you can use **Backup and restore** to create a JSON file using the system file picker on Android or iOS. This includes the rooms, archived rooms, objects, compartments, item records, notes, tags, storage locations, movement history and inventory counters in your personal inventory. It excludes App preferences, Android reviewer credentials, purchase information and Pro access. The App does not request broad storage access to do this.
 
 **The backup has no password and is not encrypted by the App.** Anyone who can open it can read the contents. Choose a private destination. If you select a cloud provider, that provider may upload, store or sync the file under its own terms. The App does not send your backup to KAI_Q Studio. Exported copies can remain after you delete a record, clear App data or uninstall. To remove them, delete the files and any synced copies at the destinations you chose.
 
@@ -96,15 +96,19 @@ On Android, the App uses the product identifier, displayed price, package name, 
 
 **iOS**. Where Pro is offered through the App Store, Apple processes the purchase using your Apple Account. The App uses Apple’s StoreKit to request product details and check purchases. It may receive product identifiers, localized prices, transaction identifiers, and information about purchase, verification, or revocation status. These details are used to determine whether Pro is available on your device and to restore eligible purchases. Apple describes how it handles account, transaction, device, and connection data in [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/app-store/).
 
-7.6 **Review codes and ratings**. Where a reviewer access field is available, using it is optional. The App reads clipboard text when you choose to paste. It checks a submitted code locally, separately from purchases. A local review grant can be cleared in Settings. After you create five objects in your own home, the App can invite you to rate it once. If you choose to rate or review the App, Google Play on Android or the App Store on iOS processes the rating or review under its own terms.
+7.6 **Reviewer access on Android**. The optional reviewer code is available only on Android. The App reads clipboard text when you choose to paste a code and checks the submitted code locally. You can clear a reviewer grant in Settings. This feature is separate from purchases. The iOS version has no reviewer code or related clipboard access.
+
+7.7 **Ratings**. After you create five objects in your own home, the App may invite you to rate it once. On Android, you can choose to open Google Play. On iOS, the App requests Apple’s native rating prompt through StoreKit. Apple decides whether to show the prompt. If you submit a rating or review, Google Play or the App Store processes it under its own terms.
 
 ## 8. App Update Checks and Reminders
 
-8.1 In versions with the feature enabled, the App checks for a newer version after launch. You can also select **Check for updates** in Settings. The version file hosted on GitHub provides information about available releases and, where applicable, the update link for your distribution channel.
+8.1 In-app version checks are disabled for iOS at launch. While disabled, opening the App or selecting **Check for updates** sends no version request to GitHub. This setting does not affect App Store updates.
+
+In versions with the feature enabled, the App checks for a newer version after launch. You can also select **Check for updates** in Settings. The version file hosted on GitHub provides information about available releases and, where applicable, the update link for your distribution channel.
 
 8.2 The version-service host may receive ordinary network information, such as an IP address, request time, and request headers, to return version information and operate and secure the service. The App compares the available release with your installed version on your device. Room layouts, item names, notes, search terms, and storage locations stay on your device during the check. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
-8.3 The App keeps its update notice history locally. It records the platform, distribution channel, and target version so an automatic reminder for the same version appears at most once per launch and on at most two separate launches. Manual checks are still available. The update notice is shown inside the App. You can choose **Later** and continue using the inventory, including when the version service is unavailable.
+8.3 When version checks are enabled, the App keeps its update notice history locally. It records the platform, distribution channel, and target version so an automatic reminder for the same version appears at most once per launch and on at most two separate launches. Manual checks are still available. The update notice is shown inside the App. You can choose **Later** and continue using the inventory, including when the version service is unavailable.
 
 8.4 Choosing **Update now** opens the download or store destination configured for your version. That destination handles your connection and any installation under its own practices. [Google Privacy Policy](https://policies.google.com/privacy) · [App Store & Privacy](https://www.apple.com/legal/privacy/data/en/app-store/)
 
